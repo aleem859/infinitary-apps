@@ -15,7 +15,7 @@ source:
   "#talk-instead-of-typing":
     "3adc744187b46873"
   "#call-your-first-mate":
-    "46c8283e108c757a"
+    "4bbdf339218763b8"
   "#answer-it-on-a-card":
     "677d2fa50dbf1d37"
   "#the-whole-conversation":
@@ -124,6 +124,7 @@ Linux と Windows では、キーは右 Ctrl です。
 
 **通話を終了** を押すか、もう一度 ⌥⌘C を押すと電話が切れ、Esc で通話が終わることはありません。
 通話が切れたり始められなかったりしたときは、メッセージ欄の下の行に理由が表示され、次にすることのためのボタンも付きます。
+設定 → キーボードで **ほかのアプリの上にカードを表示** をオンにすると、カードの下のメッセージ欄からも通話でき、フルスクリーンのゲームの上でも使えます。その通話はカードが消えると終わります。Infinitary のウインドウからの通話は続き、ほかのアプリが前面にある間は画面上部の小さなチップに表示されます。通話中は ⌃⇧M（Windows では Ctrl+Shift+M）でどのアプリからでもミュートと解除ができます。
 iPhone、iPad、Android のアプリも、コンピューターを経由して同じように一等航海士に電話をかけられます（[iPhone と iPad](/ja/iphone-and-ipad/#talk-to-your-first-mate)）。
 通話で何が誰に送られるかは、[コンピューターから送られるもの](/ja/what-leaves-your-computer/#calls-with-your-first-mate)で説明しています。
 

@@ -15,7 +15,7 @@ source:
   "#talk-instead-of-typing":
     "3adc744187b46873"
   "#call-your-first-mate":
-    "46c8283e108c757a"
+    "4bbdf339218763b8"
   "#answer-it-on-a-card":
     "677d2fa50dbf1d37"
   "#the-whole-conversation":
@@ -123,6 +123,7 @@ Während der Anruf läuft:
 
 Drück **Anruf beenden** oder noch einmal ⌥⌘C, um aufzulegen; Esc beendet nie einen Anruf.
 Wenn ein Anruf abbricht oder nicht starten kann, sagt eine Zeile unter dem Nachrichtenfeld, warum, mit einer Schaltfläche für den nächsten Schritt.
+Ist **Karten über anderen Apps zeigen** unter Einstellungen → Tastatur an, kannst du auch aus dem Nachrichtenfeld unter den Karten anrufen, sogar über einem Spiel im Vollbild. Dieser Anruf endet, wenn die Karten verschwinden. Ein Anruf aus dem Infinitary-Fenster geht weiter, und ein kleiner Chip oben am Bildschirm zeigt ihn, solange eine andere App vorne ist. Während eines Anrufs schaltet ⌃⇧M (Strg+Umschalt+M unter Windows) aus jeder App stumm und wieder laut.
 Die Apps für iPhone, iPad und Android rufen deinen ersten Offizier genauso an, über deinen Computer ([iPhone und iPad](/de/iphone-and-ipad/#talk-to-your-first-mate)).
 Was ein Anruf sendet und an wen, steht unter [Was deinen Computer verlässt](/de/what-leaves-your-computer/#calls-with-your-first-mate).
 

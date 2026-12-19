@@ -15,7 +15,7 @@ source:
   "#talk-instead-of-typing":
     "3adc744187b46873"
   "#call-your-first-mate":
-    "46c8283e108c757a"
+    "4bbdf339218763b8"
   "#answer-it-on-a-card":
     "677d2fa50dbf1d37"
   "#the-whole-conversation":
@@ -123,6 +123,7 @@ description: 你的大副是誰、會做什麼和不做什麼、怎麼跟它說�
 
 按「**結束通話**」或再按一次 ⌥⌘C 就能掛斷；按 Esc 絕不會結束通話。
 如果通話中斷或無法開始，訊息框下方會有一行說明原因，並附上下一步該做什麼的按鈕。
+在「設定 → 鍵盤」中開啟 **在其他 App 上方顯示卡片** 後，你也可以從卡片下方的訊息框撥打通話，即使在全螢幕遊戲上方也可以。這樣的通話會在卡片消失時結束。從 Infinitary 視窗撥打的通話會繼續，其他 App 在前景時，螢幕頂端會有一個小標籤顯示它。通話中，⌃⇧M（Windows 上為 Ctrl+Shift+M）可在任何 App 中將通話靜音及取消靜音。
 iPhone、iPad 和 Android App 也用同樣的方式，經由你的電腦呼叫你的大副（[iPhone 和 iPad](/zh-hant/iphone-and-ipad/#talk-to-your-first-mate)）。
 通話會傳送什麼、傳給誰，請參閱[哪些東西會離開你的電腦](/zh-hant/what-leaves-your-computer/#calls-with-your-first-mate)。
 
