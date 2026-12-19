@@ -185,6 +185,7 @@ export function stubCallStage(): void {
         callAudio: async (_id: string, pcm: string) => void stage.computer.spoken.push(pcm),
         callCard: async () => {},
         callEnd: async (id: string) => stage.computer.end(id, "hung-up"),
+        shareCall: async () => ({ ok: true as const }),
         micAccess: async () => "granted",
       },
     },
