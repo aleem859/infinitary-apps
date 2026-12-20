@@ -1382,3 +1382,11 @@ A migration adds `forge_account` to `repos`, null on every existing project, whi
 The project view reads it as an optional `forgeAccount`, so an older build reads past it; undoing the migration drops the column.
 A further account's sign-in sits in its own folder, `forges/<host>+<id>/`, which an older build never lists, so it still reads the host's first account from `forges/<host>/` as before.
 The format revision stays at 1.
+
+## A watch's yes to its read
+
+A migration adds the nullable `schedules.event_read_yes` column, empty on every row, which holds a hash of the read the captain turned a watch on for (`docs/automation.md`, "Watches").
+A rule saved before it carries none: a watch on a read that asks then looks only after the captain saves it in Settings once more, and every other rule reads as before.
+A watch's cursor lives in the existing `schedules.event_cursor` text, so no migration adds it.
+An older build refuses the profile, because its migration history names a migration it does not know ("Before services start").
+Undoing the migration drops the column, which no published view reads, and removes its history row; each watch on a read that asks then waits for a new Turn on.

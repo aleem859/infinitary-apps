@@ -1743,4 +1743,10 @@ export const MIGRATIONS: readonly Migration[] = [
   // account. The project view reads it as `forgeAccount`, optional, so an
   // older version reads past it. Dropping the column reverses it.
   (db) => addColumn(db, "repos", "forge_account", "TEXT"),
+  // The read a watch's rule was turned on for in Settings (docs/automation.md,
+  // "Watches"), as a hash of its filter: null on every existing rule, so a
+  // watch the first mate saved looks only while its read goes without asking.
+  // `ScheduleStore` is the only writer; no published view reads it. Dropping
+  // the column reverses it.
+  (db) => addColumn(db, "schedules", "event_read_yes", "TEXT"),
 ];
