@@ -445,7 +445,9 @@ export class Calls {
     let askId: string | undefined;
     if (text) {
       const at = this.clock(call);
-      this.turn(call, [{ at, kind: "request", id: request.id, text, ...(replaces ? { replaces } : {}) }]);
+      this.turn(call, [
+        { at, kind: "request", id: request.id, text, ...(replaces ? { replaces } : {}) },
+      ]);
       const callTurn = call.turns.turnOf(request.id);
       void this.options.firstMate
         .converse({
@@ -460,7 +462,9 @@ export class Calls {
         })
         .catch(() => this.failed(call, call.bridge.unsent(request.id)));
       this.turn(call, [
-        askId ? { at, kind: "asked", id: request.id, ask: askId } : { at, kind: "unsent", id: request.id },
+        askId
+          ? { at, kind: "asked", id: request.id, ask: askId }
+          : { at, kind: "unsent", id: request.id },
       ]);
     }
     if (askId) call.lastAsk = askId;
@@ -729,7 +733,13 @@ export class Calls {
     const newest = asks.at(-1);
     if (newest)
       this.turn(call, [
-        { at: this.clock(call), kind: "answer", ask: newest, also: asks, spoken: results.some((r) => r.speak) },
+        {
+          at: this.clock(call),
+          kind: "answer",
+          ask: newest,
+          also: asks,
+          spoken: results.some((r) => r.speak),
+        },
       ]);
   }
 
