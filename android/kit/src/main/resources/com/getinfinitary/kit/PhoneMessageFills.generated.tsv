@@ -865,6 +865,10 @@ cardEndedLineCrewmate
 cardEndedLineCrewmateReason	reason	
 cardEndedLineFirstmate		
 cardEndedLineFirstmateReason	reason	
+cardEndedPutOffCloseLine	task	
+cardEndedPutOffEventLine	source	
+cardEndedPutOffTimeLine	time	
+cardEndedPutOffWordLine		
 cardEndedSettledLine	reason	
 cardFileInChange		
 cardFileInFolder	folder	
@@ -3349,6 +3353,7 @@ pastEndingDismissed
 pastEndingDuplicate		
 pastEndingFirstmateChose	label	
 pastEndingHostWithdrawal		
+pastEndingPutOffByReply		
 pastEndingSettledByReply		
 pastEndingTaskRetired		
 pastEndingUnknown		
