@@ -1310,6 +1310,7 @@ export function startConnection(options: ConnectionOptions): HomeConnection {
           options.localDoorRun,
         );
         localPart = { server, door: held.open };
+        options.localDoorOpened?.();
       } catch (error) {
         server?.close();
         onProblem(`could not open the local door: ${(error as Error).message}`);
