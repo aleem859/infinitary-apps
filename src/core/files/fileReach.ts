@@ -453,11 +453,22 @@ export class FileReach {
     return resolved;
   }
 
-  /** Whether a path inside a folder being bundled, relative to it, is one of the app's sign-ins or keys. */
+  /**
+   * Whether a path inside a folder being bundled, relative to it, is one of
+   * the app's sign-ins or keys, held to `isProtected`'s rules. The places'
+   * identities are read once and each folder above is looked at once, since
+   * a folder can hold tens of thousands of files.
+   */
   private async bundlesProtected(folder: string, inside: readonly string[]): Promise<boolean> {
+    this.protectedReal ??= this.keysOf(this.options.protectedPlaces);
+    const keys = await this.protectedReal;
+    const ids = await placeIdentities(this.options.protectedPlaces);
+    const looked = new Map<string, Promise<Stats | undefined>>();
     for (const relative of inside) {
       const full = join(folder, relative);
-      if (SIGN_IN_FILE_NAMES.has(basename(full)) || (await this.isProtected(full))) return true;
+      if (SIGN_IN_FILE_NAMES.has(basename(full)) || this.within(full, keys)) return true;
+      if (await reachesIdentities(full, ids, looked)) return true;
+      if (isDisplayKeyPart(this.key(basename(full))) && (await this.isProtected(full))) return true;
     }
     return false;
   }
@@ -699,13 +710,31 @@ function privateRefusal(path: string): FileRefusal {
  * it is now, so one made since is found too.
  */
 async function reachesPlace(path: string, places: readonly string[]): Promise<boolean> {
+  return reachesIdentities(path, await placeIdentities(places), new Map());
+}
+
+/** The device and inode of each of these places there now. */
+async function placeIdentities(places: readonly string[]): Promise<Set<string>> {
   const looked = new Map<string, Promise<Stats | undefined>>();
   const found = await Promise.all((await placesNow(places)).map((place) => factsOf(place, looked)));
-  const ids = new Set(found.flatMap((facts) => (facts ? [identityOf(facts)] : [])));
+  return new Set(found.flatMap((facts) => (facts ? [identityOf(facts)] : [])));
+}
+
+/** Whether a path, or a folder above it, has one of `ids`; each path is looked at once in `looked`. */
+async function reachesIdentities(
+  path: string,
+  ids: ReadonlySet<string>,
+  looked: Map<string, Promise<Stats | undefined>>,
+): Promise<boolean> {
   if (ids.size === 0) return false;
   for (let at = path; ; at = dirname(at)) {
-    const facts = await stat(at).catch(() => undefined);
-    if (facts && ids.has(identityOf(facts))) return true;
+    let facts = looked.get(at);
+    if (!facts) {
+      facts = stat(at).catch(() => undefined);
+      looked.set(at, facts);
+    }
+    const now = await facts;
+    if (now && ids.has(identityOf(now))) return true;
     if (dirname(at) === at) return false;
   }
 }
