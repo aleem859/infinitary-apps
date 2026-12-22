@@ -130,7 +130,7 @@ const CARD_AUTHORING_PARTS: readonly InstructionPart[] = [
   crewOnly(
     "Ask only for the captain's part: what they want, a consent, a sign-in. What the crew decided or does next is a fact on the card with its owner, never a button.",
   ),
-  "Every body is a semantic HTML fragment rendered in a sandboxed frame with the app stylesheet; no network.",
+  "Every body is semantic HTML rendered in a sandboxed frame with the app stylesheet; no network.",
   // The Firstmate's own cards are static (its prompt's opening), and its fixed
   // context has no room for scripts it does not write (INF-2715).
   crewOnly(
@@ -465,7 +465,7 @@ export const CREWMATE_CARD_ADDENDUM = [
  */
 export const FIRSTMATE_CARD_ADDENDUM = [
   "Your cards are headed first mate. Pass task_id only when the buttons act on that task, as a merge or settle effect needs, or with review_task_id; a decision without it becomes its own decision task waiting on the captain.",
-  "The host runs merge or settle effects and reports the outcome; a dismissed card is not a choice and does not wake you - the next context block lists it.",
+  "The host runs merge or settle effects and reports the outcome; a dismissed card does not wake you - the next context block lists it.",
 ].join(" ");
 
 export function crewmateEmitCardDescription(mode?: AppToolWordsMode): string {
