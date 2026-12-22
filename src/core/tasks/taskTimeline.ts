@@ -235,8 +235,9 @@ export class TaskTimeline {
         if (!record) return { entry, text: null };
         switch (record.source) {
           case "task-event": {
-            // A note its writer saved as a fact reads whole (`eventEntry`), and
-            // its Activity line words it; a summary fact would cut it to one line.
+            // A one-line note its writer saved as a fact reads whole (`eventEntry`),
+            // and its Activity line words it; a note of several lines keeps the cut
+            // summary every reading has, worded from its fact.
             const fact = readsWhole(record.event) ? undefined : lineSaid.get(record.event.id);
             return {
               entry,
@@ -693,12 +694,18 @@ function eventRecord(tasks: TaskService, event: TaskEvent): TimelineRecord {
 }
 
 /**
- * A note its writer saved as a fact, whose summary is its whole text. Any
- * other line saved as a fact, such as a failure naming a long error, keeps
- * the one-line summary every reading has, worded from its fact.
+ * A note its writer saved as a fact whose text is one line, however long,
+ * so its summary is that whole line. Any other line saved as a fact, such as
+ * a note quoting a crewmate's several lines or a failure naming a long error,
+ * keeps the one-line summary every reading has, worded from its fact, and its
+ * whole text below it, as a note saved as words reads.
  */
 function readsWhole(event: TaskEvent): boolean {
-  return event.kind === "note" && savedSaid(event.data?.said) !== undefined;
+  return (
+    event.kind === "note" &&
+    savedSaid(event.data?.said) !== undefined &&
+    !event.text.trim().includes("\n")
+  );
 }
 
 function eventEntry(taskId: string, event: TaskEvent, words?: string): Placed {
@@ -711,7 +718,7 @@ function eventEntry(taskId: string, event: TaskEvent, words?: string): Placed {
       taskId,
       at: event.at,
       actor: { kind: event.actor },
-      // A note saved as a fact reads whole, so the window can word it in its own language.
+      // A one-line note saved as a fact reads whole, so the window can word it in its own language.
       summary: readsWhole(event) ? summary.trim() : timelineSummaryLine(summary),
       content: {
         kind: EVENT_CONTENT[event.kind],
