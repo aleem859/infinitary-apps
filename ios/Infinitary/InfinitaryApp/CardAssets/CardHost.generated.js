@@ -6446,25 +6446,6 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
       return void 0;
     }
   }
-  function resolveLanguage(preferred, available) {
-    const choices = available.filter((tag) => !isPseudoLanguage(tag)).flatMap((tag) => {
-      const subtags = likelySubtags(tag);
-      return subtags ? [{ tag, subtags }] : [];
-    });
-    for (const wanted of preferred) {
-      const want = likelySubtags(wanted);
-      if (!want) continue;
-      const sameScript = choices.filter(
-        ({ subtags }) => subtags.language === want.language && subtags.script === want.script
-      );
-      const exact = sameScript.find(
-        ({ subtags }) => !subtags.namedRegion || subtags.region === want.region
-      );
-      const near = exact ?? sameScript[0];
-      if (near) return near.tag;
-    }
-    return SOURCE_LANGUAGE;
-  }
   function languageFormatTag(tag) {
     if (tag === SOURCE_LANGUAGE) return "en-US";
     if (isPseudoLanguage(tag)) return tag.slice(0, 2);
@@ -6526,7 +6507,6 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     if (items.length <= 1) return items.join("");
     return `${items.slice(0, -1).join(", ")} ${join} ${items.at(-1)}`;
   }
-  const CATALOG_LANGUAGES = ["en", "ar", "de", "es", "fr", "ja", "ko", "pl", "pt-BR", "ru", "vi", "zh-Hans", "zh-Hant", "en-XA", "ar-XB"];
   function accountsAntigravityBusy() {
     switch (currentLanguage()) {
       case "ar":
@@ -304407,10 +304387,6 @@ ${startersHtml()}`;
     return { ...board, tasks, projects: presentProjects(board.projects, tasks) };
   }
   const minimizedRowId = (cardId) => `minimized-card:${cardId}`;
-  function setReadLanguage(language2 = "en") {
-    const tags = CATALOG_LANGUAGES;
-    setCurrentLanguage(tags.includes(language2) ? language2 : resolveLanguage([language2], tags));
-  }
   function phoneReads(ask) {
     const listeners2 = /* @__PURE__ */ new Map();
     const resyncs = /* @__PURE__ */ new Set();
@@ -305249,7 +305225,7 @@ svg { ${pinned} }
   }
   window.phoneCard = {
     async mount(given) {
-      setReadLanguage(given.language);
+      setCurrentLanguage(given.language ?? "en");
       const app = appBodyOf(given.body);
       const worded = app === void 0 ? wordSaidBody(given.body) : { body: app, at: () => 0 };
       const value = worded.body === given.body ? given : { ...given, body: worded.body, ...given.marks ? { marks: given.marks.map(worded.at) } : {} };
@@ -305408,7 +305384,7 @@ svg { ${pinned} }
       return cardStylesheet();
     },
     async preview(value) {
-      setReadLanguage(value.language);
+      setCurrentLanguage(value.language ?? "en");
       previewing = true;
       documentID = void 0;
       voteInput = void 0;

@@ -118,7 +118,7 @@ internal fun ShareSheet(session: PhoneSession, cardId: String, onClose: () -> Un
     var drawn by remember { mutableIntStateOf(0) }
     var selected by remember { mutableStateOf("") }
     var hideNext by remember { mutableStateOf(false) }
-    val language = context.resources.configuration.locales[0].toLanguageTag()
+    val language = context.getString(R.string.catalog_language)
     val view = remember(WebRenderer.generation) { SharePreview(context, CardBody.assets(context, session)) }
     DisposableEffect(view) { onDispose { view.close() } }
 

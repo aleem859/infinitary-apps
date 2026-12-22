@@ -10,6 +10,7 @@ import { cardBodyHtml, cardBodyMarkup, cardStylesheet, expandedStamp } from "../
 import { type CardNote, cardNoteSchema, cardNotesSchema } from "../../../src/shared/cardNotes";
 import { noteTarget, pickedNote } from "../../../src/shared/cardNoteTargets";
 import { cardNavigationParts, type NavigationPart } from "../../../src/shared/cardParts";
+import { setCurrentLanguage } from "../../../src/shared/i18n/current";
 import { wordSaidBody } from "../../../src/shared/i18n/said";
 import { appBodyOf } from "../../../src/shared/welcome";
 import { frameReads } from "../../../src/shared/reads";
@@ -18,7 +19,7 @@ import { cardLinkInputSchema, type CardLinkInput } from "../../../src/shared/car
 import { FRAME_VOTE_AUTHOR_SCRIPT, FRAME_VOTE_AUTHOR_SHA256, frameVoteMessageSchema } from "../../../src/shared/plugins/frameVoteScript";
 import { authorVoteState } from "../../../src/renderer/src/cards/share/authorVotes";
 import { sharePreviewPage } from "../../../src/renderer/src/cards/share/previewPage";
-import { phoneReads, setReadLanguage } from "./phoneReads";
+import { phoneReads } from "./phoneReads";
 import { phonePressRule } from "./pressRule";
 import { phoneTextRule, textScale } from "./textSize";
 import { type PhoneColorTheme, phoneThemeRule } from "./themeRule";
@@ -358,7 +359,7 @@ window.phoneCard = {
   async mount(given) {
     // The Mac's `useWordedBody` (PrototypeBody.tsx): a body the app wrote itself, in the phone's language, or each
     // saved fact worded in it, the change marks moved with the words (docs/i18n.md, "Saved facts").
-    setReadLanguage(given.language);
+    setCurrentLanguage(given.language ?? "en");
     const app = appBodyOf(given.body);
     const worded = app === undefined ? wordSaidBody(given.body) : { body: app, at: () => 0 };
     const value = worded.body === given.body ? given : { ...given, body: worded.body, ...(given.marks ? { marks: given.marks.map(worded.at) } : {}) };
@@ -486,7 +487,7 @@ window.phoneCard = {
   // The look the computer builds a Share preview with: the card stylesheet the Mac's panel sends, from the same source.
   stylesheet() { return cardStylesheet(); },
   async preview(value) {
-    setReadLanguage(value.language);
+    setCurrentLanguage(value.language ?? "en");
     previewing = true;
     documentID = undefined;
     voteInput = undefined;
