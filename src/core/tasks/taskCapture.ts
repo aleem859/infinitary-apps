@@ -38,6 +38,7 @@ import { steerReceipt } from "../storage/sentFiles";
 import type { TaskEvent, TaskEventActor } from "../storage/taskEventStore";
 import type { TaskCoverageFields, TaskRecord } from "../storage/taskRecords";
 import { AskThreads, CARRIED_VIA, type ThreadCoverage } from "./askThreads";
+import { gateKind, isGate } from "./taskHolds";
 import {
   type AutomationOrigin,
   automationLead,
@@ -703,7 +704,7 @@ export class TaskCapture {
       activity: record.activity,
       parentId: record.parentId,
       gate: record.gate
-        ? { kind: record.gate.kind, ...(record.gate.ref ? { ref: record.gate.ref } : {}) }
+        ? { kind: gateKind(record.gate), ...(record.gate.ref ? { ref: record.gate.ref } : {}) }
         : null,
       delivery: delivery
         ? {
@@ -749,7 +750,7 @@ export class TaskCapture {
         (record) =>
           (record.kind === "decision" ||
             (record.kind === "operation" && !record.delivery?.captainAction)) &&
-          record.gate?.kind === "captain" &&
+          isGate(record.gate, "captain") &&
           record.gate.ref === cardId,
       );
     if (waiting) return waiting;

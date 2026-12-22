@@ -37,6 +37,7 @@ import {
   startAtApprovalNotABlocker,
 } from "../tasks/taskFieldEdits";
 import { TaskGraphRefusal } from "../tasks/taskGraph";
+import { gateKind } from "../tasks/taskHolds";
 import type { SavedOrigin } from "../tasks/taskOrigin";
 import { TaskService } from "../tasks/taskService";
 import type { CardService } from "./cardService";
@@ -149,7 +150,7 @@ export function levelGateEnd(gate: TaskGate, allowance: string): string {
 
 /** The waiting phrased for the feed, at queue time. */
 export function gateText(gate: TaskGate): string {
-  switch (gate.kind) {
+  switch (gateKind(gate)) {
     case "quota-reset":
       return gate.ref?.startsWith("bucket:")
         ? `starts when a ${gate.ref.slice(7)} model ${levelGateEnd(gate, "has allowance again")}`

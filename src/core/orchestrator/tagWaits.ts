@@ -3,6 +3,7 @@ import { TAG_LOOK_MINUTES } from "@shared/tagExpression";
 import type { TaskRecord } from "../storage/taskRecords";
 import { spansProjects } from "../tasks/tagProjects";
 import { TaskGraph } from "../tasks/taskGraph";
+import { blockerCleared } from "../tasks/taskHolds";
 import { TaskService } from "../tasks/taskService";
 import { TagReader } from "../workspace/tagReader";
 import type { CrewSupervisorOptions } from "./crewSupervisorOptions";
@@ -92,7 +93,7 @@ export class TagWaits {
         .filter(
           (record) =>
             TaskGraph.startsAtTag(record) &&
-            graph.blockers(record.id).every((wait) => TaskService.blockerCleared(wait)),
+            graph.blockers(record.id).every((wait) => blockerCleared(wait)),
         );
       const answers = await Promise.all(
         waiting.map(async (record) => {

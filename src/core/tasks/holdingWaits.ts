@@ -1,6 +1,6 @@
-import { overridePasses } from "@shared/holds";
 import type { TaskRecord } from "../storage/taskRecords";
 import { type DependencyWait, standingDependencyWaits } from "./dependencyWaits";
+import { liveBlocker as isLive, taskHolds } from "./taskHolds";
 
 /**
  * What a task's Blocked by names: the waits that hold it now, one rule for
@@ -29,14 +29,12 @@ export function holdingWaits(input: {
   if (record.status === "open") return live;
   if (record.status !== "active") return [];
   const delivery = record.delivery;
-  const held = overridePasses(delivery, "waits", delivery?.headSha) ? [] : live;
+  const held = taskHolds(record, "close", { waitingOn: () => live }).blockers;
   const baseline = (input.baseline ?? standingDependencyWaits(tasks, delivery))
     .map((wait) => wait.task)
     .filter((task) => isLive(task) && !isDeliveryChild(task));
   return [...new Map([...held, ...baseline].map((task) => [task.id, task])).values()];
 }
-
-const isLive = (task: TaskRecord) => task.status === "open" || task.status === "active";
 
 const isDeliveryChild = (task: TaskRecord) => task.shape?.kind_source?.startsWith("host:") ?? false;
 
