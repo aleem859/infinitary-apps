@@ -34211,18 +34211,6 @@
                   "state",
                   "name"
                 ]
-              },
-              {
-                "type": "object",
-                "properties": {
-                  "state": {
-                    "type": "string",
-                    "const": "off"
-                  }
-                },
-                "required": [
-                  "state"
-                ]
               }
             ]
           },
@@ -34269,8 +34257,7 @@
         },
         "required": [
           "handle",
-          "expiresAt",
-          "here"
+          "expiresAt"
         ]
       }
     },
@@ -34470,18 +34457,6 @@
                 "required": [
                   "state",
                   "name"
-                ]
-              },
-              {
-                "type": "object",
-                "properties": {
-                  "state": {
-                    "type": "string",
-                    "const": "off"
-                  }
-                },
-                "required": [
-                  "state"
                 ]
               }
             ]
@@ -190892,18 +190867,6 @@
                 "required": [
                   "state",
                   "name"
-                ]
-              },
-              {
-                "type": "object",
-                "properties": {
-                  "state": {
-                    "type": "string",
-                    "const": "off"
-                  }
-                },
-                "required": [
-                  "state"
                 ]
               }
             ]
