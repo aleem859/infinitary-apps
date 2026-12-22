@@ -15,7 +15,7 @@ source:
   "#talk-instead-of-typing":
     "3adc744187b46873"
   "#call-your-first-mate":
-    "905c92cd17ca63f6"
+    "71d25a9449c4c55a"
   "#answer-it-on-a-card":
     "677d2fa50dbf1d37"
   "#the-whole-conversation":
@@ -134,6 +134,7 @@ Durante a ligação:
 
 Pressione **Encerrar ligação**, ou ⌥⌘C de novo, para desligar; Esc nunca encerra uma ligação.
 Se uma ligação cair ou não conseguir começar, uma linha abaixo da caixa de mensagem diz o porquê, com um botão para o que fazer em seguida.
+Toque em **Dispensar** para tirar a linha.
 Os apps de iPhone, iPad e Android ligam para o seu imediato do mesmo jeito, pelo seu computador ([iPhone e iPad](/pt-br/iphone-and-ipad/#talk-to-your-first-mate)).
 O que uma ligação envia, e para quem, está em [O que sai do seu computador](/pt-br/what-leaves-your-computer/#calls-with-your-first-mate).
 

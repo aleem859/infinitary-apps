@@ -15,7 +15,7 @@ source:
   "#talk-instead-of-typing":
     "3adc744187b46873"
   "#call-your-first-mate":
-    "905c92cd17ca63f6"
+    "71d25a9449c4c55a"
   "#answer-it-on-a-card":
     "677d2fa50dbf1d37"
   "#the-whole-conversation":
@@ -134,6 +134,7 @@ description: من هو نائب القبطان، وما الذي يفعله وم
 
 اضغط **إنهاء المكالمة**، أو <bdi dir="ltr">⌥⌘C</bdi> مرة أخرى، لإغلاق الخط؛ ولا يُنهي Esc أي مكالمة أبدًا.
 إذا انقطعت المكالمة أو تعذّر بدؤها، يذكر سطر تحت مربع الرسالة السبب، مع زر لما تفعله بعد ذلك.
+اضغط **تجاهل** لإزالة السطر.
 تتصل تطبيقات iPhone وiPad وAndroid بنائب القبطان بالطريقة نفسها، عبر حاسوبك ([iPhone وiPad](/ar/iphone-and-ipad/#talk-to-your-first-mate)).
 ما ترسله المكالمة، وإلى من، مذكور في [ما الذي يخرج من حاسوبك](/ar/what-leaves-your-computer/#calls-with-your-first-mate).
 
