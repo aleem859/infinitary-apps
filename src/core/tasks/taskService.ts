@@ -1449,7 +1449,11 @@ export class TaskService {
           actor: options.actor ?? "host",
           kind: "note",
           text: saved.text,
-          data: { ...options.data, news: options.news, ...(saved.said ? { said: saved.said } : {}) },
+          data: {
+            ...options.data,
+            news: options.news,
+            ...(saved.said ? { said: saved.said } : {}),
+          },
           feed: options.feed ?? false,
         },
         options.about,
