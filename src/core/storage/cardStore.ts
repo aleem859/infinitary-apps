@@ -39,6 +39,7 @@ import {
   OFFER_OBSERVATION,
   observationOf,
 } from "./cardEvidenceStore";
+import { type CardRowEnded, type CardRowEnding, declaredChoice, rowEnding } from "./cardRowEnding";
 import {
   attachmentOf,
   type CardRevision,
@@ -48,7 +49,6 @@ import {
   revisionOf,
   riskOf,
 } from "./cardRowReaders";
-import { type CardRowEnded, type CardRowEnding, declaredChoice, rowEnding } from "./cardRowEnding";
 import { CardThreadStore, type ThreadSummary } from "./cardThreadStore";
 import type { AppDatabase } from "./db";
 import { presentationRead } from "./presentationReads";
