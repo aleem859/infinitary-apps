@@ -16,6 +16,7 @@ import {
 } from "@shared/tasks";
 import { goesIntoOwnBranch } from "@shared/workingBranch";
 import type { WorkPosture } from "@shared/workPosture";
+import { critiqueHolds } from "../orchestrator/critiqueHold";
 import { withoutReaderMarksIn } from "../orchestrator/readerData";
 import type { ProjectRecord } from "../storage/projectStore";
 import type { ClosedBlocker, TaskLink } from "../storage/taskLinkStore";
@@ -115,7 +116,7 @@ export function cardFactsOf(record: TaskRecord, graph: Graph): string {
  * work), or the rows' own standing waits (`detail`) or none (closed rows).
  */
 export function graphFor(
-  options: Pick<TaskProtocolOptions, "tasks" | "cards">,
+  options: Pick<TaskProtocolOptions, "tasks" | "cards" | "now">,
   rows: readonly TaskRecord[],
   cards: readonly Card[] = options.cards.snapshot(),
 ): Graph {
@@ -138,7 +139,7 @@ export function graphFor(
 }
 
 export function graphOf(
-  options: Pick<TaskProtocolOptions, "tasks" | "cards">,
+  options: Pick<TaskProtocolOptions, "tasks" | "cards" | "now">,
   all: readonly TaskRecord[],
   links: TaskLink[],
   replacedBy: Map<string, string>,
@@ -194,6 +195,12 @@ export function graphOf(
   const durableDecisions = new Set<string>();
   const openCardIds = new Set<string>();
   for (const card of options.cards.listOpen()) {
+    // A plan card away for its critique is not the captain's turn, as its task or a gate naming it, until it returns.
+    if (
+      card.taskId &&
+      critiqueHolds(byId.get(card.taskId), card, false, (options.now ?? Date.now)())
+    )
+      continue;
     openCardIds.add(card.id);
     if (card.actions.length > 0 && card.taskId) durableDecisions.add(card.taskId);
   }
