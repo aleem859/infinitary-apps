@@ -15717,11 +15717,40 @@
                                           }
                                         ]
                                       },
-                                      "displayName": {
-                                        "type": "string",
-                                        "minLength": 1,
-                                        "maxLength": 255,
-                                        "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                                      "panelDisk": {
+                                        "oneOf": [
+                                          {
+                                            "type": "object",
+                                            "properties": {
+                                              "kind": {
+                                                "type": "string",
+                                                "const": "startup"
+                                              }
+                                            },
+                                            "required": [
+                                              "kind"
+                                            ]
+                                          },
+                                          {
+                                            "type": "object",
+                                            "properties": {
+                                              "kind": {
+                                                "type": "string",
+                                                "const": "named"
+                                              },
+                                              "name": {
+                                                "type": "string",
+                                                "minLength": 1,
+                                                "maxLength": 255,
+                                                "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                                              }
+                                            },
+                                            "required": [
+                                              "kind",
+                                              "name"
+                                            ]
+                                          }
+                                        ]
                                       },
                                       "volumeIdentity": {
                                         "type": "string",
@@ -16089,6 +16118,10 @@
                           "items": {
                             "type": "object",
                             "properties": {
+                              "startup": {
+                                "type": "boolean",
+                                "const": true
+                              },
                               "name": {
                                 "type": "string",
                                 "minLength": 1,
@@ -96608,11 +96641,40 @@
                                               }
                                             ]
                                           },
-                                          "displayName": {
-                                            "type": "string",
-                                            "minLength": 1,
-                                            "maxLength": 255,
-                                            "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                                          "panelDisk": {
+                                            "oneOf": [
+                                              {
+                                                "type": "object",
+                                                "properties": {
+                                                  "kind": {
+                                                    "type": "string",
+                                                    "const": "startup"
+                                                  }
+                                                },
+                                                "required": [
+                                                  "kind"
+                                                ]
+                                              },
+                                              {
+                                                "type": "object",
+                                                "properties": {
+                                                  "kind": {
+                                                    "type": "string",
+                                                    "const": "named"
+                                                  },
+                                                  "name": {
+                                                    "type": "string",
+                                                    "minLength": 1,
+                                                    "maxLength": 255,
+                                                    "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                                                  }
+                                                },
+                                                "required": [
+                                                  "kind",
+                                                  "name"
+                                                ]
+                                              }
+                                            ]
                                           },
                                           "volumeIdentity": {
                                             "type": "string",
@@ -96980,6 +97042,10 @@
                               "items": {
                                 "type": "object",
                                 "properties": {
+                                  "startup": {
+                                    "type": "boolean",
+                                    "const": true
+                                  },
                                   "name": {
                                     "type": "string",
                                     "minLength": 1,
@@ -190759,11 +190825,40 @@
                                           }
                                         ]
                                       },
-                                      "displayName": {
-                                        "type": "string",
-                                        "minLength": 1,
-                                        "maxLength": 255,
-                                        "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                                      "panelDisk": {
+                                        "oneOf": [
+                                          {
+                                            "type": "object",
+                                            "properties": {
+                                              "kind": {
+                                                "type": "string",
+                                                "const": "startup"
+                                              }
+                                            },
+                                            "required": [
+                                              "kind"
+                                            ]
+                                          },
+                                          {
+                                            "type": "object",
+                                            "properties": {
+                                              "kind": {
+                                                "type": "string",
+                                                "const": "named"
+                                              },
+                                              "name": {
+                                                "type": "string",
+                                                "minLength": 1,
+                                                "maxLength": 255,
+                                                "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                                              }
+                                            },
+                                            "required": [
+                                              "kind",
+                                              "name"
+                                            ]
+                                          }
+                                        ]
                                       },
                                       "volumeIdentity": {
                                         "type": "string",
@@ -191131,6 +191226,10 @@
                           "items": {
                             "type": "object",
                             "properties": {
+                              "startup": {
+                                "type": "boolean",
+                                "const": true
+                              },
                               "name": {
                                 "type": "string",
                                 "minLength": 1,
@@ -214332,11 +214431,40 @@
                               }
                             ]
                           },
-                          "displayName": {
-                            "type": "string",
-                            "minLength": 1,
-                            "maxLength": 255,
-                            "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                          "panelDisk": {
+                            "oneOf": [
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "startup"
+                                  }
+                                },
+                                "required": [
+                                  "kind"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "named"
+                                  },
+                                  "name": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "maxLength": 255,
+                                    "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "name"
+                                ]
+                              }
+                            ]
                           },
                           "volumeIdentity": {
                             "type": "string",
@@ -215171,11 +215299,40 @@
                               }
                             ]
                           },
-                          "displayName": {
-                            "type": "string",
-                            "minLength": 1,
-                            "maxLength": 255,
-                            "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                          "panelDisk": {
+                            "oneOf": [
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "startup"
+                                  }
+                                },
+                                "required": [
+                                  "kind"
+                                ]
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "kind": {
+                                    "type": "string",
+                                    "const": "named"
+                                  },
+                                  "name": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "maxLength": 255,
+                                    "pattern": "^(?![A-Za-z]:|\\.{1,2}$)[^\\\\/\\0]+$"
+                                  }
+                                },
+                                "required": [
+                                  "kind",
+                                  "name"
+                                ]
+                              }
+                            ]
                           },
                           "volumeIdentity": {
                             "type": "string",
