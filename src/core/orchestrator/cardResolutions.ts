@@ -1,5 +1,6 @@
 import { type CardResolved, withdrawsAsk } from "@shared/cardLeave";
 import type { Card, CardAnswer, ChoiceCarriedRecord } from "@shared/cards";
+import { type CardRowEnding, declaredChoice, readsNote } from "../storage/cardRowEnding";
 import type { CardResolution, DuplicateResult, ResolutionHead } from "../storage/cardStore";
 import type { CardEvidence } from "./cardEvidence";
 import type { CardServiceHost } from "./cardStackTypes";
@@ -36,7 +37,10 @@ export class CardResolutions {
     const result = this.host.tasks.together(() => {
       const result = this.host.cardStore.flagDuplicate(input);
       if (result.status === "flagged" && open) {
-        this.host.cardStore.resolve(open.id, "duplicate");
+        this.host.cardStore.resolve(open.id, "duplicate", undefined, {
+          how: "duplicate",
+          by: "firstmate",
+        });
         // The Firstmate's tool stamps the label the captain confirmed.
         observation = this.evidence.noteExit(open, "firstmate", "tool", {
           reason: "duplicate",
@@ -179,10 +183,10 @@ export class CardResolutions {
 
   /**
    * The cards the captain resolved since `since`, newest first, at most
-   * `limit`: a dismissal (`close`) or one of the card's own actions.
-   * Everything else that resolves a card - an emitter's close_card reason,
-   * a duplicate stamp, a settled task retiring its cards - is the app or an
-   * agent, not the captain.
+   * `limit`: Got it or Done on a note, or their choice of one of the card's
+   * own actions. Everything else that resolves a card - an emitter's
+   * close_card reason, a duplicate stamp, a settled task retiring its cards -
+   * is the app or an agent, not the captain, whatever its row's spelling.
    */
   captainResolutionsSince(since: number, limit: number): CardResolution[] {
     return this.captainResolutionHeadsSince(since)
@@ -198,7 +202,7 @@ export class CardResolutions {
   captainResolutionHeadsSince(since: number): ResolutionHead[] {
     return this.host.cardStore
       .resolutionHeadsSince(since)
-      .filter(({ action, actions }) => byCaptain(action, actions));
+      .filter(({ ending, actions }) => byCaptain(ending, actions));
   }
 
   /** One resolved card whole, words and closing offer included. */
@@ -219,16 +223,22 @@ export class CardResolutions {
     return this.host.cardStore.resolvedSince(
       0,
       1,
-      ({ card, offer, action, by }) =>
+      ({ card, offer, ending }) =>
         (cardId === undefined || card.id === cardId) &&
-        (app || by !== "host") &&
-        byCaptain(action, offer?.actions ?? card.actions),
+        byCaptain(ending, offer?.actions ?? card.actions, app),
       taskId,
     )[0];
   }
 }
 
-/** A row of `close` or an offered action: never an agent's `script:` or the app's raw `host:`. */
-function byCaptain(action: string, actions: Card["actions"]): boolean {
-  return action === "close" || actions.some((entry) => entry.id === action);
+/**
+ * The captain's Got it or Done on a note, or their choice of one of
+ * `actions`; with `app`, the app's choice too. Never an agent's choice or an
+ * ending of the app's, whatever its row's spelling (`rowEnding`).
+ */
+function byCaptain(ending: CardRowEnding, actions: Card["actions"], app = false): boolean {
+  return (
+    readsNote(ending) ||
+    declaredChoice(ending, actions, app ? ["captain", "host"] : ["captain"]) !== undefined
+  );
 }

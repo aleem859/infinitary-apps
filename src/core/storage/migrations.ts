@@ -9,6 +9,7 @@ import {
   addCardLiveReads,
   addCardMessageFiles,
   addCardMessagePictures,
+  addCardRowEndings,
   addCardWriterColumns,
   clearInterimAnswers,
   migrateCardEffects,
@@ -1736,4 +1737,6 @@ export const MIGRATIONS: readonly Migration[] = [
   // `UsageStore` is the only writer; no published view reads it. Dropping
   // the column reverses it.
   (db) => addColumn(db, "usage_events", "question", "TEXT"),
+  // How a card's row ended; its own comment says what and how to undo it.
+  addCardRowEndings,
 ];
