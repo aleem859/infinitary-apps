@@ -23558,6 +23558,13 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
   });
   strictObject({ rule: string().min(1) });
   strictObject({ dates: array(number()) });
+  strictObject({
+    projectId: string().min(1).optional()
+  });
+  strictObject({
+    lines: array(string()),
+    total: number().int().nonnegative()
+  });
   const SCHEDULE_DETAILS = [
     {
       id: "time",
