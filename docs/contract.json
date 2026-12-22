@@ -86655,6 +86655,15 @@
                       "type": "boolean",
                       "const": true
                     },
+                    "critique": {
+                      "type": "object",
+                      "properties": {
+                        "model": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    },
                     "batch": {
                       "type": "string",
                       "enum": [
@@ -89121,6 +89130,15 @@
                 "type": "boolean",
                 "const": true
               },
+              "critique": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
               "batch": {
                 "type": "string",
                 "enum": [
@@ -91491,6 +91509,15 @@
                       "type": "boolean",
                       "const": true
                     },
+                    "critique": {
+                      "type": "object",
+                      "properties": {
+                        "model": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    },
                     "batch": {
                       "type": "string",
                       "enum": [
@@ -93836,6 +93863,15 @@
                     "crashHeld": {
                       "type": "boolean",
                       "const": true
+                    },
+                    "critique": {
+                      "type": "object",
+                      "properties": {
+                        "model": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
                     },
                     "batch": {
                       "type": "string",
@@ -101816,6 +101852,15 @@
                   "type": "boolean",
                   "const": true
                 },
+                "critique": {
+                  "type": "object",
+                  "properties": {
+                    "model": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                },
                 "batch": {
                   "type": "string",
                   "enum": [
@@ -104183,6 +104228,15 @@
                 "crashHeld": {
                   "type": "boolean",
                   "const": true
+                },
+                "critique": {
+                  "type": "object",
+                  "properties": {
+                    "model": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
                 },
                 "batch": {
                   "type": "string",
@@ -168487,6 +168541,15 @@
                                       "type": "boolean",
                                       "const": true
                                     },
+                                    "critique": {
+                                      "type": "object",
+                                      "properties": {
+                                        "model": {
+                                          "type": "string",
+                                          "minLength": 1
+                                        }
+                                      }
+                                    },
                                     "batch": {
                                       "type": "string",
                                       "enum": [
@@ -175663,6 +175726,15 @@
                     "type": "boolean",
                     "const": true
                   },
+                  "critique": {
+                    "type": "object",
+                    "properties": {
+                      "model": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
                   "batch": {
                     "type": "string",
                     "enum": [
@@ -179778,6 +179850,15 @@
                       "type": "boolean",
                       "const": true
                     },
+                    "critique": {
+                      "type": "object",
+                      "properties": {
+                        "model": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    },
                     "batch": {
                       "type": "string",
                       "enum": [
@@ -182194,6 +182275,15 @@
                     "crashHeld": {
                       "type": "boolean",
                       "const": true
+                    },
+                    "critique": {
+                      "type": "object",
+                      "properties": {
+                        "model": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
                     },
                     "batch": {
                       "type": "string",
