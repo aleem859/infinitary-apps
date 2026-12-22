@@ -19,6 +19,7 @@
   "taskBrowserStoppedTaskClosed": "остановлен при закрытии задачи",
   "taskChecksRequiredNotReported": "обязательна, не сообщила",
   "taskChecksWaitingForBatch": "ждёт своего пакета",
+  "taskChecksWaitingInQueue": "ждёт в очереди своей CI",
   "taskFilesListen": "Слушать",
   "taskFilesNone": "Ни в одной карточке этой задачи пока нет файла, изображения, записи или звукового фрагмента.",
   "taskFilesOpenPicture": "Открыть изображение: {alt}",

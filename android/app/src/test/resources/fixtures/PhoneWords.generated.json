@@ -7217,6 +7217,7 @@
   {"said":{"m":"taskBrowserStoppedTaskClosed"},"words":"stopped when the task closed"},
   {"said":{"m":"taskChecksRequiredNotReported"},"words":"required, not reported"},
   {"said":{"m":"taskChecksWaitingForBatch"},"words":"waiting for its batch"},
+  {"said":{"m":"taskChecksWaitingInQueue"},"words":"waiting in its CI's queue"},
   {"said":{"m":"taskFilesListen"},"words":"Listen"},
   {"said":{"m":"taskFilesNone"},"words":"No card of this task holds a file, picture, recording or sound clip yet."},
   {"said":{"m":"taskFilesOpenPicture","a":{"alt":"‹alt›"}},"words":"Open picture: ‹alt›"},

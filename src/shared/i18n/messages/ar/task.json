@@ -19,6 +19,7 @@
   "taskBrowserStoppedTaskClosed": "أُوقف عند إغلاق المهمة",
   "taskChecksRequiredNotReported": "مطلوب، لم يُبلَّغ عنه",
   "taskChecksWaitingForBatch": "بانتظار دفعتها",
+  "taskChecksWaitingInQueue": "بانتظار دوره في طابور CI",
   "taskFilesListen": "استمع",
   "taskFilesNone": "لا تحمل أي بطاقة لهذه المهمة ملفًا أو صورة أو تسجيلًا أو مقطعًا صوتيًا بعد.",
   "taskFilesOpenPicture": "فتح الصورة: {alt}",

@@ -19,6 +19,7 @@
   "taskBrowserStoppedTaskClosed": "タスクの終了とともに停止しました",
   "taskChecksRequiredNotReported": "必須、未報告",
   "taskChecksWaitingForBatch": "一括プルリクエスト待ち",
+  "taskChecksWaitingInQueue": "CI のキューで待機中",
   "taskFilesListen": "聴く",
   "taskFilesNone": "このタスクのカードには、まだファイル、画像、録画、サウンドクリップがありません。",
   "taskFilesOpenPicture": "画像を開く: {alt}",

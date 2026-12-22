@@ -19,6 +19,7 @@
   "taskBrowserStoppedTaskClosed": "se detuvo al cerrarse la tarea",
   "taskChecksRequiredNotReported": "obligatoria, sin informar",
   "taskChecksWaitingForBatch": "esperando su lote",
+  "taskChecksWaitingInQueue": "esperando en la cola de su CI",
   "taskFilesListen": "Escuchar",
   "taskFilesNone": "Ninguna tarjeta de esta tarea tiene todavía un archivo, una imagen, una grabación o un clip de sonido.",
   "taskFilesOpenPicture": "Abrir imagen: {alt}",

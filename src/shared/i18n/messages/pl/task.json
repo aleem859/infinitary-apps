@@ -19,6 +19,7 @@
   "taskBrowserStoppedTaskClosed": "zatrzymana przy zamknięciu zadania",
   "taskChecksRequiredNotReported": "wymagane, niezgłoszone",
   "taskChecksWaitingForBatch": "czekają na swój pakiet",
+  "taskChecksWaitingInQueue": "czeka w kolejce swojego CI",
   "taskFilesListen": "Posłuchaj",
   "taskFilesNone": "Żadna karta tego zadania nie zawiera jeszcze pliku, obrazu, nagrania ani klipu dźwiękowego.",
   "taskFilesOpenPicture": "Otwórz obraz: {alt}",

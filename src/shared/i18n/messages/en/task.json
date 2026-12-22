@@ -19,6 +19,7 @@
   "taskBrowserStoppedTaskClosed": "stopped when the task closed",
   "taskChecksRequiredNotReported": "required, not reported",
   "taskChecksWaitingForBatch": "waiting for its batch",
+  "taskChecksWaitingInQueue": "waiting in its CI's queue",
   "taskFilesListen": "Listen",
   "taskFilesNone": "No card of this task holds a file, picture, recording or sound clip yet.",
   "taskFilesOpenPicture": "Open picture: {alt}",

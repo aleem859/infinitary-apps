@@ -245317,6 +245317,39 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     }
     return `waiting for its batch`;
   }
+  function taskChecksWaitingInQueue() {
+    switch (currentLanguage()) {
+      case "ar":
+        return `بانتظار دوره في طابور CI`;
+      case "de":
+        return `wartet in der Warteschlange seiner CI`;
+      case "es":
+        return `esperando en la cola de su CI`;
+      case "fr":
+        return `en attente dans la file de sa CI`;
+      case "ja":
+        return `CI のキューで待機中`;
+      case "ko":
+        return `CI 대기열에서 대기 중`;
+      case "pl":
+        return `czeka w kolejce swojego CI`;
+      case "pt-BR":
+        return `aguardando na fila do seu CI`;
+      case "ru":
+        return `ждёт в очереди своей CI`;
+      case "vi":
+        return `đang chờ trong hàng đợi CI`;
+      case "zh-Hans":
+        return `在 CI 队列中等待`;
+      case "zh-Hant":
+        return `在 CI 佇列中等待`;
+      case "en-XA":
+        return `[ŵáîţîñĝ îñ îţš ÇÎ'š ǫûéûé ~~~~~~~~~]`;
+      case "ar-XB":
+        return `‮waiting in its CI's queue‬`;
+    }
+    return `waiting in its CI's queue`;
+  }
   function taskFilesListen() {
     switch (currentLanguage()) {
       case "ar":
@@ -270513,6 +270546,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     taskBrowserStoppedTaskClosed,
     taskChecksRequiredNotReported,
     taskChecksWaitingForBatch,
+    taskChecksWaitingInQueue,
     taskFilesListen,
     taskFilesNone,
     taskFilesOpenPicture,
@@ -277657,6 +277691,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     "taskBrowserStoppedTaskClosed": [],
     "taskChecksRequiredNotReported": [],
     "taskChecksWaitingForBatch": [],
+    "taskChecksWaitingInQueue": [],
     "taskFilesListen": [],
     "taskFilesNone": [],
     "taskFilesOpenPicture": ["alt"],
@@ -295123,6 +295158,13 @@ ${startersHtml()}`;
     failed: number().int().nonnegative(),
     /** Checks that are queued or running. */
     running: number().int().nonnegative(),
+    /**
+     * Of `running`, the checks its CI has not started, waiting in its own
+     * queue (`@shared/checkSnapshot`'s `queued`), and since when the first of
+     * them waited. Absent with none, and from an older home.
+     */
+    queued: number().int().nonnegative().optional(),
+    queuedSince: number().optional(),
     /** The failed checks' names, as the host reads them. */
     failedNames: array(string())
   });
@@ -299438,7 +299480,9 @@ ${startersHtml()}`;
     state: checkStateSchema,
     manual: boolean().optional(),
     expected: boolean().optional(),
-    failureAllowed: boolean().optional()
+    failureAllowed: boolean().optional(),
+    queued: literal(true).optional(),
+    queuedAt: number().optional()
   });
   const checkSnapshotSchema = object({
     headSha: string(),

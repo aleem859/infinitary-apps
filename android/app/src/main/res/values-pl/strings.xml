@@ -569,6 +569,8 @@
     <string name="batchesPanelCombining">łączenie</string>
     <string name="batchesPanelCountFailed">niezaliczone: %1$s</string>
     <string name="batchesPanelCountPassed">zaliczone: %1$s</string>
+    <string name="batchesPanelCountQueued">%1$s czeka w kolejce swojego CI</string>
+    <string name="batchesPanelCountQueuedFor">czeka w kolejce swojego CI od %1$s</string>
     <string name="batchesPanelCountRunning">w toku: %1$s</string>
     <string name="batchesPanelEmpty">Brak pakietów w tym projekcie</string>
     <string name="batchesPanelEndedTook">%1$s · trwało %2$s</string>
@@ -9397,6 +9399,7 @@
     <string name="taskBrowserStoppedTaskClosed">zatrzymana przy zamknięciu zadania</string>
     <string name="taskChecksRequiredNotReported">wymagane, niezgłoszone</string>
     <string name="taskChecksWaitingForBatch">czekają na swój pakiet</string>
+    <string name="taskChecksWaitingInQueue">czeka w kolejce swojego CI</string>
     <string name="taskFilesListen">Posłuchaj</string>
     <string name="taskFilesNone">Żadna karta tego zadania nie zawiera jeszcze pliku, obrazu, nagrania ani klipu dźwiękowego.</string>
     <string name="taskFilesOpenPicture">Otwórz obraz: %1$s</string>

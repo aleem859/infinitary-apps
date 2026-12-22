@@ -554,6 +554,8 @@
     <string name="batchesPanelCombining">combinando</string>
     <string name="batchesPanelCountFailed">%1$s com falha</string>
     <string name="batchesPanelCountPassed">%1$s aprovadas</string>
+    <string name="batchesPanelCountQueued">%1$s aguardando na fila do seu CI</string>
+    <string name="batchesPanelCountQueuedFor">aguardando na fila do seu CI há %1$s</string>
     <string name="batchesPanelCountRunning">%1$s rodando</string>
     <string name="batchesPanelEmpty">Nenhum lote neste projeto</string>
     <string name="batchesPanelEndedTook">%1$s · levou %2$s</string>
@@ -9122,6 +9124,7 @@
     <string name="taskBrowserStoppedTaskClosed">parou quando a tarefa foi encerrada</string>
     <string name="taskChecksRequiredNotReported">obrigatória, não relatada</string>
     <string name="taskChecksWaitingForBatch">aguardando seu lote</string>
+    <string name="taskChecksWaitingInQueue">aguardando na fila do seu CI</string>
     <string name="taskFilesListen">Ouvir</string>
     <string name="taskFilesNone">Nenhum cartão desta tarefa tem ainda um arquivo, imagem, gravação ou clipe de som.</string>
     <string name="taskFilesOpenPicture">Abrir imagem: %1$s</string>

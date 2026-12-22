@@ -490,6 +490,8 @@ batchesPanelColumnWhy
 batchesPanelCombining		
 batchesPanelCountFailed	count	
 batchesPanelCountPassed	count	
+batchesPanelCountQueued	count	
+batchesPanelCountQueuedFor	duration	
 batchesPanelCountRunning	count	
 batchesPanelEmpty		
 batchesPanelEndedTook	time,took	
@@ -8018,6 +8020,7 @@ taskBrowserStoppedQuit
 taskBrowserStoppedTaskClosed		
 taskChecksRequiredNotReported		
 taskChecksWaitingForBatch		
+taskChecksWaitingInQueue		
 taskFilesListen		
 taskFilesNone		
 taskFilesOpenPicture	alt	
