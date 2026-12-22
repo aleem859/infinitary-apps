@@ -181,7 +181,7 @@
   "src/core/placed/loadLine.ts": 4,
   "src/core/placed/loadRestartPlaces.ts": 4,
   "src/core/placed/placedCallbacks.ts": 9,
-  "src/core/placed/placedCopies.ts": 9,
+  "src/core/placed/placedCopies.ts": 6,
   "src/core/placed/placedLedger.ts": 31,
   "src/core/placed/placedMoves.ts": 2,
   "src/core/placed/placedSessions.ts": 3,
