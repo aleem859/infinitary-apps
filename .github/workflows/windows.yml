@@ -29,6 +29,11 @@ name: windows
 on:
   workflow_dispatch:
     inputs:
+      tests:
+        description: Test files to run on Windows alone, separated by spaces (a short-lived check branch's request)
+        required: false
+        type: string
+        default: ''
       ref:
         description: Branch, tag or SHA to package (default - the selected ref)
         required: false
