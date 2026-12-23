@@ -2050,6 +2050,10 @@
     <string name="devicesJoinStaysBeside">Một thuyền phó được khởi chạy bên ngoài cửa sổ này đang chạy ở đây. Hãy dừng nó trước để tham gia một máy tính khác từ cửa sổ này.</string>
     <string name="devicesJoinTakeWork">Nhận công việc cho thuyền phó</string>
     <string name="devicesJoinTryAgain">Thử lại</string>
+    <string name="devicesJoinVersionExit">mã thoát %1$s</string>
+    <string name="devicesJoinVersionFailed">Không thể đọc phiên bản tiến trình làm việc từ %1$s (%2$s).</string>
+    <string name="devicesJoinVersionFound">Đã tìm thấy Infinitary %2$s tại %1$s.</string>
+    <string name="devicesJoinVersionUnclear">thiếu phiên bản hoặc phiên bản không rõ ràng</string>
     <string name="devicesJoinWorkOnly">Liên kết này cho phép %3$s nhận công việc cho thuyền phó trên %2$s tại %1$s. Máy này không thể điều khiển thuyền phó đó.</string>
     <string name="devicesJoinWorkOnlySay">Máy chỉ chạy các dự án bạn giao, với các đăng nhập riêng.</string>
     <string name="devicesJoinYourAccount">Tài khoản của bạn</string>

@@ -2302,6 +2302,10 @@
     <string name="devicesJoinStaysBeside">Działa tu pierwszy oficer uruchomiony poza tym oknem. Najpierw go zatrzymaj, aby połączyć się z innym komputerem z tego okna.</string>
     <string name="devicesJoinTakeWork">Przyjmuj dla niego pracę</string>
     <string name="devicesJoinTryAgain">Spróbuj ponownie</string>
+    <string name="devicesJoinVersionExit">kod wyjścia %1$s</string>
+    <string name="devicesJoinVersionFailed">Nie można odczytać wersji procesu roboczego z %1$s (%2$s).</string>
+    <string name="devicesJoinVersionFound">Znaleziono Infinitary %2$s w %1$s.</string>
+    <string name="devicesJoinVersionUnclear">brak wersji lub wersja niejednoznaczna</string>
     <string name="devicesJoinWorkOnly">Dzięki temu linkowi %3$s przyjmuje pracę dla pierwszego oficera, którego ma %2$s pod adresem %1$s. Nie może nim sterować.</string>
     <string name="devicesJoinWorkOnlySay">Uruchamia tylko projekty, które mu przydzielisz, z własnymi logowaniami.</string>
     <string name="devicesJoinYourAccount">Twoje konto</string>

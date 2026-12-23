@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "这里运行着一个在此窗口之外启动的大副。要从此窗口加入另一台电脑，请先停止它。";
 "devicesJoinTakeWork" = "为它接工作";
 "devicesJoinTryAgain" = "重试";
+"devicesJoinVersionExit" = "退出代码 %1$@";
+"devicesJoinVersionFailed" = "无法从 %1$@ 读取工作进程版本（%2$@）。";
+"devicesJoinVersionFound" = "在 %1$@ 找到 Infinitary %2$@。";
+"devicesJoinVersionUnclear" = "版本缺失或不明确";
 "devicesJoinWorkOnly" = "此链接让 %3$@ 为位于 %1$@ 的 %2$@ 上的大副接工作。它无法控制该大副。";
 "devicesJoinWorkOnlySay" = "它只运行你交给它的项目，使用它自己的登录。";
 "devicesJoinYourAccount" = "你的账户";

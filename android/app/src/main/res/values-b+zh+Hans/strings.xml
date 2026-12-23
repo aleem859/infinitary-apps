@@ -2050,6 +2050,10 @@
     <string name="devicesJoinStaysBeside">这里运行着一个在此窗口之外启动的大副。要从此窗口加入另一台电脑，请先停止它。</string>
     <string name="devicesJoinTakeWork">为它接工作</string>
     <string name="devicesJoinTryAgain">重试</string>
+    <string name="devicesJoinVersionExit">退出代码 %1$s</string>
+    <string name="devicesJoinVersionFailed">无法从 %1$s 读取工作进程版本（%2$s）。</string>
+    <string name="devicesJoinVersionFound">在 %1$s 找到 Infinitary %2$s。</string>
+    <string name="devicesJoinVersionUnclear">版本缺失或不明确</string>
     <string name="devicesJoinWorkOnly">此链接让 %3$s 为位于 %1$s 的 %2$s 上的大副接工作。它无法控制该大副。</string>
     <string name="devicesJoinWorkOnlySay">它只运行你交给它的项目，使用它自己的登录。</string>
     <string name="devicesJoinYourAccount">你的账户</string>

@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "Un second démarré hors de cette fenêtre fonctionne ici. Arrêtez-le d’abord pour rejoindre un autre ordinateur depuis cette fenêtre.";
 "devicesJoinTakeWork" = "Prendre du travail pour lui";
 "devicesJoinTryAgain" = "Réessayer";
+"devicesJoinVersionExit" = "code de sortie %1$@";
+"devicesJoinVersionFailed" = "Impossible de lire la version du processus de travail depuis %1$@ (%2$@).";
+"devicesJoinVersionFound" = "Infinitary %2$@ trouvé à %1$@.";
+"devicesJoinVersionUnclear" = "version absente ou ambiguë";
 "devicesJoinWorkOnly" = "Ce lien permet à %3$@ de prendre du travail pour le second de l’%2$@ à l’adresse %1$@. Il ne peut pas le contrôler.";
 "devicesJoinWorkOnlySay" = "Il n’exécute que les projets que vous lui confiez, avec ses propres connexions.";
 "devicesJoinYourAccount" = "Votre compte";

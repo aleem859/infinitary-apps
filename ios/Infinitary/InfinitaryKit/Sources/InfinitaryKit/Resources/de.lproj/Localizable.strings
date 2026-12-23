@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "Hier läuft ein erster Offizier, der außerhalb dieses Fensters gestartet wurde. Beende ihn zuerst, um von diesem Fenster aus einem anderen Computer beizutreten.";
 "devicesJoinTakeWork" = "Arbeit für ihn übernehmen";
 "devicesJoinTryAgain" = "Erneut versuchen";
+"devicesJoinVersionExit" = "Exitcode %1$@";
+"devicesJoinVersionFailed" = "Die Worker-Version von %1$@ konnte nicht gelesen werden (%2$@).";
+"devicesJoinVersionFound" = "Infinitary %2$@ wurde unter %1$@ gefunden.";
+"devicesJoinVersionUnclear" = "Version fehlt oder ist mehrdeutig";
 "devicesJoinWorkOnly" = "Über diesen Link kann %3$@ Arbeit für den ersten Offizier auf dem %2$@ unter %1$@ übernehmen. Steuern kann er ihn nicht.";
 "devicesJoinWorkOnlySay" = "Er führt nur die Projekte aus, die du ihm gibst, mit eigenen Anmeldungen.";
 "devicesJoinYourAccount" = "Dein Konto";

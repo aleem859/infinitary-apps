@@ -2134,6 +2134,10 @@
     <string name="devicesJoinStaysBeside">A first mate started outside this window runs here. Stop it first to join another computer from this window.</string>
     <string name="devicesJoinTakeWork">Take work for it</string>
     <string name="devicesJoinTryAgain">Try again</string>
+    <string name="devicesJoinVersionExit">exit %1$s</string>
+    <string name="devicesJoinVersionFailed">Could not read the worker version from %1$s (%2$s).</string>
+    <string name="devicesJoinVersionFound">Found Infinitary %2$s at %1$s.</string>
+    <string name="devicesJoinVersionUnclear">missing or ambiguous version</string>
     <string name="devicesJoinWorkOnly">This link lets %3$s take work for the first mate on the %2$s at %1$s. It cannot control it.</string>
     <string name="devicesJoinWorkOnlySay">It runs only the projects you give it, with sign-ins of its own.</string>
     <string name="devicesJoinYourAccount">Your account</string>

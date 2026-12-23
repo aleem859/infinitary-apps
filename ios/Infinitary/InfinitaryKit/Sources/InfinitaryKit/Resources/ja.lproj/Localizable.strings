@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "このウインドウの外で起動した一等航海士がここで動いています。このウインドウから別のコンピューターに参加するには、先にそれを停止してください。";
 "devicesJoinTakeWork" = "作業を引き受ける";
 "devicesJoinTryAgain" = "もう一度試す";
+"devicesJoinVersionExit" = "終了コード %1$@";
+"devicesJoinVersionFailed" = "%1$@ からワーカーのバージョンを読み取れませんでした（%2$@）。";
+"devicesJoinVersionFound" = "%1$@ に Infinitary %2$@ が見つかりました。";
+"devicesJoinVersionUnclear" = "バージョンがないか不明確";
 "devicesJoinWorkOnly" = "このリンクで、%3$@ は %1$@ の %2$@ 上の一等航海士の作業を引き受けられます。一等航海士を操作することはできません。";
 "devicesJoinWorkOnlySay" = "渡したプロジェクトだけを、専用のサインインで実行します。";
 "devicesJoinYourAccount" = "アカウント";

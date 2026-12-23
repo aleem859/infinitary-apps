@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "يعمل هنا نائب قبطان بدأ تشغيله خارج هذه النافذة. أوقفه أولًا للانضمام إلى حاسوب آخر من هذه النافذة.";
 "devicesJoinTakeWork" = "أخذ العمل له";
 "devicesJoinTryAgain" = "المحاولة مرة أخرى";
+"devicesJoinVersionExit" = "رمز الخروج %1$@";
+"devicesJoinVersionFailed" = "تعذّر قراءة إصدار عامل التشغيل من %1$@ (%2$@).";
+"devicesJoinVersionFound" = "عُثر على Infinitary %2$@ في %1$@.";
+"devicesJoinVersionUnclear" = "الإصدار مفقود أو غير واضح";
 "devicesJoinWorkOnly" = "يتيح هذا الرابط لـ %3$@ أن يأخذ العمل لنائب القبطان على %2$@ على %1$@. ولا يمكنه التحكم فيه.";
 "devicesJoinWorkOnlySay" = "لا يشغّل إلا المشاريع التي تعطيها له، بتسجيلات دخول خاصة به.";
 "devicesJoinYourAccount" = "حسابك";

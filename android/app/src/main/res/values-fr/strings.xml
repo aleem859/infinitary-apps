@@ -2218,6 +2218,10 @@
     <string name="devicesJoinStaysBeside">Un second démarré hors de cette fenêtre fonctionne ici. Arrêtez-le d’abord pour rejoindre un autre ordinateur depuis cette fenêtre.</string>
     <string name="devicesJoinTakeWork">Prendre du travail pour lui</string>
     <string name="devicesJoinTryAgain">Réessayer</string>
+    <string name="devicesJoinVersionExit">code de sortie %1$s</string>
+    <string name="devicesJoinVersionFailed">Impossible de lire la version du processus de travail depuis %1$s (%2$s).</string>
+    <string name="devicesJoinVersionFound">Infinitary %2$s trouvé à %1$s.</string>
+    <string name="devicesJoinVersionUnclear">version absente ou ambiguë</string>
     <string name="devicesJoinWorkOnly">Ce lien permet à %3$s de prendre du travail pour le second de l’%2$s à l’adresse %1$s. Il ne peut pas le contrôler.</string>
     <string name="devicesJoinWorkOnlySay">Il n’exécute que les projets que vous lui confiez, avec ses propres connexions.</string>
     <string name="devicesJoinYourAccount">Votre compte</string>

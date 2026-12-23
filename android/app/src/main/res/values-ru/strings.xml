@@ -2302,6 +2302,10 @@
     <string name="devicesJoinStaysBeside">Здесь работает старпом, запущенный не из этого окна. Чтобы подключиться из этого окна к другому компьютеру, сначала остановите его.</string>
     <string name="devicesJoinTakeWork">Брать для него работу</string>
     <string name="devicesJoinTryAgain">Попробовать снова</string>
+    <string name="devicesJoinVersionExit">код выхода %1$s</string>
+    <string name="devicesJoinVersionFailed">Не удалось прочитать версию рабочего процесса из %1$s (%2$s).</string>
+    <string name="devicesJoinVersionFound">Infinitary %2$s найден по пути %1$s.</string>
+    <string name="devicesJoinVersionUnclear">версия отсутствует или неоднозначна</string>
     <string name="devicesJoinWorkOnly">С этой ссылкой %3$s берёт работу для старпома, который живёт по адресу %1$s (%2$s). Управлять им отсюда нельзя.</string>
     <string name="devicesJoinWorkOnlySay">Он выполняет только проекты, которые вы ему дадите, и входит в собственные подписки.</string>
     <string name="devicesJoinYourAccount">Ваш аккаунт</string>

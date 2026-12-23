@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "Tady běží první důstojník spuštěný mimo toto okno. Chcete-li se z tohoto okna připojit k jinému počítači, nejdřív ho zastavte.";
 "devicesJoinTakeWork" = "Přijímat pro něj práci";
 "devicesJoinTryAgain" = "Zkusit znovu";
+"devicesJoinVersionExit" = "kód ukončení %1$@";
+"devicesJoinVersionFailed" = "Verzi pracovního procesu z %1$@ nelze přečíst (%2$@).";
+"devicesJoinVersionFound" = "Infinitary %2$@ nalezen v %1$@.";
+"devicesJoinVersionUnclear" = "verze chybí nebo není jednoznačná";
 "devicesJoinWorkOnly" = "Díky tomuto odkazu bude %3$@ přijímat práci pro prvního důstojníka, kterého má %2$@ na adrese %1$@. Ovládat ho nemůže.";
 "devicesJoinWorkOnlySay" = "Spouští jen projekty, které mu svěříte, a používá vlastní přihlášení.";
 "devicesJoinYourAccount" = "Váš účet";

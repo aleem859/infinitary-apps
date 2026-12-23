@@ -15,6 +15,7 @@ import {
   splitDialAddress,
 } from "@shared/devices";
 import { settingFrom } from "@shared/envSettings";
+import * as m from "@shared/i18n/messages.generated";
 import { LINUX_NEEDS, type LinuxInstaller } from "@shared/remoteLogin";
 import type { UpdateDownload } from "@shared/workUpdate";
 import {
@@ -207,7 +208,31 @@ export function joinCommand(input: JoinCommandInput): string {
     updateArm64,
     ...targets.slice(1),
   ];
-  return ["/bin/sh", "-c", MAC_SCRIPT, "firstmate", ...values].map(shellWord).join(" ");
+  const script = MAC_SCRIPT.replace(
+    PROBE_FAILED,
+    say([
+      m.devicesJoinVersionFailed({
+        path: PROGRAM,
+        reason: m.devicesJoinVersionExit({ code: CODE }),
+      }),
+      NOTHING_CHANGED,
+    ]),
+  )
+    .replace(
+      PROBE_UNCLEAR,
+      say([
+        m.devicesJoinVersionFailed({ path: PROGRAM, reason: m.devicesJoinVersionUnclear() }),
+        NOTHING_CHANGED,
+      ]),
+    )
+    .replace(
+      PROBE_FOUND,
+      say([
+        m.devicesJoinVersionFound({ version: DETECTED, path: PROGRAM }),
+        ...OTHER_VERSION.slice(0, 1),
+      ]),
+    );
+  return ["/bin/sh", "-c", script, "firstmate", ...values].map(shellWord).join(" ");
 }
 
 /** A line of words for `printf` in the script, with `$N` and `$U` standing for this Mac's name and the user. */
@@ -221,7 +246,10 @@ function line(text: string): string {
     .replaceAll(USER, shellValue("U"))
     .replaceAll(HOST, shellValue("H"))
     .replaceAll(VERSION, shellValue("V"))
-    .replaceAll(WHAT, shellValue("Z"));
+    .replaceAll(WHAT, shellValue("Z"))
+    .replaceAll(PROGRAM, shellValue("I"))
+    .replaceAll(CODE, shellValue("e"))
+    .replaceAll(DETECTED, shellValue("B"));
   return `"${quoted}"`;
 }
 
@@ -245,6 +273,12 @@ const HOST = "\u0000host\u0000";
 const VERSION = "\u0000version\u0000";
 /** What a Linux line names at run time: the packages it lacks, or the line that installs them. */
 const WHAT = "\u0000what\u0000";
+const PROGRAM = "\u0000program\u0000";
+const CODE = "\u0000code\u0000";
+const DETECTED = "\u0000detected\u0000";
+const PROBE_FAILED = "\u0000probe-failed\u0000";
+const PROBE_UNCLEAR = "\u0000probe-unclear\u0000";
+const PROBE_FOUND = "\u0000probe-found\u0000";
 
 const NOTHING_CHANGED = `Nothing changed on ${HERE.this}.`;
 
@@ -372,7 +406,7 @@ const MAC_SCRIPT = [
   // from this computer; one of another version stops with the line that
   // updates it (captain's picks on INF-1181).
   'I=""; if [ "$W" = linux ]; then if [ -x "$O" ]; then I="$O"; else I="$(command -v infinitary 2>/dev/null)"; fi; fi',
-  `if [ -n "$I" ]; then v="$("$I" work version 2>/dev/null | head -n 1)"; v="\${v#Infinitary }"; v="\${v%% *}"; if [ "$v" != "$V" ]; then ${say(OTHER_VERSION.slice(0, 1))}; if [ -n "$Q" ] && command -v dpkg-query >/dev/null 2>&1 && dpkg-query -W infinitary >/dev/null 2>&1; then Z="$Q"; ${say(OTHER_VERSION.slice(1, -1))}; else ${say(otherVersion(NAME, VERSION, null).slice(1, -1))}; fi; ${say(OTHER_VERSION.slice(-1))}; exit 1; fi; j "$I" work join; exit "$r"; fi`,
+  `if [ -n "$I" ]; then p="$("$I" work version 2>/dev/null)"; e=$?; if [ "$e" != 0 ]; then ${PROBE_FAILED}; exit 1; fi; v="$(printf '%s\\n' "$p" | sed -n 's/^Infinitary \\([^ ][^ ]*\\) · contract [^ ][^ ]*$/\\1/p')"; n="$(printf '%s\\n' "$v" | wc -l | tr -d ' ')"; if [ -z "$v" ] || [ "$n" != 1 ]; then ${PROBE_UNCLEAR}; exit 1; fi; if [ "$v" != "$V" ]; then B="$(printf '%.120s' "$v")"; ${PROBE_FOUND}; if [ -n "$Q" ] && command -v dpkg-query >/dev/null 2>&1 && dpkg-query -W infinitary >/dev/null 2>&1; then Z="$Q"; ${say(OTHER_VERSION.slice(1, -1))}; else ${say(otherVersion(NAME, VERSION, null).slice(1, -1))}; fi; ${say(OTHER_VERSION.slice(-1))}; exit 1; fi; j "$I" work join; exit "$r"; fi`,
   // Ubuntu 24.04 and 26.04 with none get the Ubuntu package, which keeps the
   // sandbox on and brings git and Xvfb, and install it with sudo, as adding
   // the computer by its address does; an account that may not stops here.

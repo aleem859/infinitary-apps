@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "這裡執行著一個在此視窗之外啟動的大副。要從此視窗加入另一台電腦，請先停止它。";
 "devicesJoinTakeWork" = "為它接工作";
 "devicesJoinTryAgain" = "再試一次";
+"devicesJoinVersionExit" = "結束代碼 %1$@";
+"devicesJoinVersionFailed" = "無法從 %1$@ 讀取工作程序版本（%2$@）。";
+"devicesJoinVersionFound" = "在 %1$@ 找到 Infinitary %2$@。";
+"devicesJoinVersionUnclear" = "版本缺失或不明確";
 "devicesJoinWorkOnly" = "這個連結讓 %3$@ 為位於 %1$@ 的 %2$@ 上的大副接工作。它無法控制該大副。";
 "devicesJoinWorkOnlySay" = "它只執行你交給它的專案，使用它自己的登入。";
 "devicesJoinYourAccount" = "你的帳號";

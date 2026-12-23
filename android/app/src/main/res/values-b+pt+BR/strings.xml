@@ -2218,6 +2218,10 @@
     <string name="devicesJoinStaysBeside">Um imediato iniciado fora desta janela está rodando aqui. Pare-o primeiro para entrar em outro computador a partir desta janela.</string>
     <string name="devicesJoinTakeWork">Aceitar trabalho para ele</string>
     <string name="devicesJoinTryAgain">Tentar de novo</string>
+    <string name="devicesJoinVersionExit">código de saída %1$s</string>
+    <string name="devicesJoinVersionFailed">Não foi possível ler a versão do processo de trabalho em %1$s (%2$s).</string>
+    <string name="devicesJoinVersionFound">Infinitary %2$s encontrado em %1$s.</string>
+    <string name="devicesJoinVersionUnclear">versão ausente ou ambígua</string>
     <string name="devicesJoinWorkOnly">Este link permite que %3$s aceite trabalho para o imediato do %2$s em %1$s. Ele não pode controlá-lo.</string>
     <string name="devicesJoinWorkOnlySay">Ele executa só os projetos que você der a ele, com logins próprios.</string>
     <string name="devicesJoinYourAccount">Sua conta</string>

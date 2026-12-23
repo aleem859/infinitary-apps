@@ -2050,6 +2050,10 @@
     <string name="devicesJoinStaysBeside">이 창 밖에서 시작한 일등항해사가 여기서 실행 중이에요. 이 창에서 다른 컴퓨터에 참여하려면 먼저 그것을 중지하세요.</string>
     <string name="devicesJoinTakeWork">작업 맡기</string>
     <string name="devicesJoinTryAgain">다시 시도</string>
+    <string name="devicesJoinVersionExit">종료 코드 %1$s</string>
+    <string name="devicesJoinVersionFailed">%1$s에서 작업 프로세스 버전을 읽을 수 없습니다 (%2$s).</string>
+    <string name="devicesJoinVersionFound">%1$s에서 Infinitary %2$s을 찾았습니다.</string>
+    <string name="devicesJoinVersionUnclear">버전이 없거나 모호함</string>
     <string name="devicesJoinWorkOnly">이 링크로 %3$s이(가) %1$s의 %2$s에 있는 일등항해사의 작업을 맡을 수 있어요. 일등항해사를 조작할 수는 없어요.</string>
     <string name="devicesJoinWorkOnlySay">맡긴 프로젝트만 전용 로그인으로 실행해요.</string>
     <string name="devicesJoinYourAccount">내 계정</string>

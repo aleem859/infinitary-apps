@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "Một thuyền phó được khởi chạy bên ngoài cửa sổ này đang chạy ở đây. Hãy dừng nó trước để tham gia một máy tính khác từ cửa sổ này.";
 "devicesJoinTakeWork" = "Nhận công việc cho thuyền phó";
 "devicesJoinTryAgain" = "Thử lại";
+"devicesJoinVersionExit" = "mã thoát %1$@";
+"devicesJoinVersionFailed" = "Không thể đọc phiên bản tiến trình làm việc từ %1$@ (%2$@).";
+"devicesJoinVersionFound" = "Đã tìm thấy Infinitary %2$@ tại %1$@.";
+"devicesJoinVersionUnclear" = "thiếu phiên bản hoặc phiên bản không rõ ràng";
 "devicesJoinWorkOnly" = "Liên kết này cho phép %3$@ nhận công việc cho thuyền phó trên %2$@ tại %1$@. Máy này không thể điều khiển thuyền phó đó.";
 "devicesJoinWorkOnlySay" = "Máy chỉ chạy các dự án bạn giao, với các đăng nhập riêng.";
 "devicesJoinYourAccount" = "Tài khoản của bạn";

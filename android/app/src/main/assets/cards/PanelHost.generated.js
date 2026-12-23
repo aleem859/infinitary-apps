@@ -73551,6 +73551,151 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     }
     return `Try again`;
   }
+  function devicesJoinVersionExit(input2) {
+    const code = input2.code;
+    switch (currentLanguage()) {
+      case "ar":
+        return `رمز الخروج ${code}`;
+      case "cs":
+        return `kód ukončení ${code}`;
+      case "de":
+        return `Exitcode ${code}`;
+      case "es":
+        return `código de salida ${code}`;
+      case "fr":
+        return `code de sortie ${code}`;
+      case "ja":
+        return `終了コード ${code}`;
+      case "ko":
+        return `종료 코드 ${code}`;
+      case "pl":
+        return `kod wyjścia ${code}`;
+      case "pt-BR":
+        return `código de saída ${code}`;
+      case "ru":
+        return `код выхода ${code}`;
+      case "vi":
+        return `mã thoát ${code}`;
+      case "zh-Hans":
+        return `退出代码 ${code}`;
+      case "zh-Hant":
+        return `結束代碼 ${code}`;
+      case "en-XA":
+        return `[éẋîţ ${code} ~~]`;
+      case "ar-XB":
+        return `‮exit ‬${code}`;
+    }
+    return `exit ${code}`;
+  }
+  function devicesJoinVersionFailed(input2) {
+    const path = input2.path;
+    const reason = input2.reason;
+    switch (currentLanguage()) {
+      case "ar":
+        return `تعذّر قراءة إصدار عامل التشغيل من ${path} (${reason}).`;
+      case "cs":
+        return `Verzi pracovního procesu z ${path} nelze přečíst (${reason}).`;
+      case "de":
+        return `Die Worker-Version von ${path} konnte nicht gelesen werden (${reason}).`;
+      case "es":
+        return `No se pudo leer la versión del proceso de trabajo desde ${path} (${reason}).`;
+      case "fr":
+        return `Impossible de lire la version du processus de travail depuis ${path} (${reason}).`;
+      case "ja":
+        return `${path} からワーカーのバージョンを読み取れませんでした（${reason}）。`;
+      case "ko":
+        return `${path}에서 작업 프로세스 버전을 읽을 수 없습니다 (${reason}).`;
+      case "pl":
+        return `Nie można odczytać wersji procesu roboczego z ${path} (${reason}).`;
+      case "pt-BR":
+        return `Não foi possível ler a versão do processo de trabalho em ${path} (${reason}).`;
+      case "ru":
+        return `Не удалось прочитать версию рабочего процесса из ${path} (${reason}).`;
+      case "vi":
+        return `Không thể đọc phiên bản tiến trình làm việc từ ${path} (${reason}).`;
+      case "zh-Hans":
+        return `无法从 ${path} 读取工作进程版本（${reason}）。`;
+      case "zh-Hant":
+        return `無法從 ${path} 讀取工作程序版本（${reason}）。`;
+      case "en-XA":
+        return `[Çöûļð ñöţ ŕéáð ţĥé ŵöŕķéŕ ṽéŕšîöñ ƒŕöɱ ${path} (${reason}). ~~~~~~~~~~~~~~~]`;
+      case "ar-XB":
+        return `‮Could not read the worker version from ‬${path}‮ (‬${reason}‮).‬`;
+    }
+    return `Could not read the worker version from ${path} (${reason}).`;
+  }
+  function devicesJoinVersionFound(input2) {
+    const path = input2.path;
+    const version2 = input2.version;
+    switch (currentLanguage()) {
+      case "ar":
+        return `عُثر على Infinitary ${version2} في ${path}.`;
+      case "cs":
+        return `Infinitary ${version2} nalezen v ${path}.`;
+      case "de":
+        return `Infinitary ${version2} wurde unter ${path} gefunden.`;
+      case "es":
+        return `Se encontró Infinitary ${version2} en ${path}.`;
+      case "fr":
+        return `Infinitary ${version2} trouvé à ${path}.`;
+      case "ja":
+        return `${path} に Infinitary ${version2} が見つかりました。`;
+      case "ko":
+        return `${path}에서 Infinitary ${version2}을 찾았습니다.`;
+      case "pl":
+        return `Znaleziono Infinitary ${version2} w ${path}.`;
+      case "pt-BR":
+        return `Infinitary ${version2} encontrado em ${path}.`;
+      case "ru":
+        return `Infinitary ${version2} найден по пути ${path}.`;
+      case "vi":
+        return `Đã tìm thấy Infinitary ${version2} tại ${path}.`;
+      case "zh-Hans":
+        return `在 ${path} 找到 Infinitary ${version2}。`;
+      case "zh-Hant":
+        return `在 ${path} 找到 Infinitary ${version2}。`;
+      case "en-XA":
+        return `[Ƒöûñð Îñƒîñîţáŕý ${version2} áţ ${path}. ~~~~~~~~]`;
+      case "ar-XB":
+        return `‮Found Infinitary ‬${version2}‮ at ‬${path}‮.‬`;
+    }
+    return `Found Infinitary ${version2} at ${path}.`;
+  }
+  function devicesJoinVersionUnclear() {
+    switch (currentLanguage()) {
+      case "ar":
+        return `الإصدار مفقود أو غير واضح`;
+      case "cs":
+        return `verze chybí nebo není jednoznačná`;
+      case "de":
+        return `Version fehlt oder ist mehrdeutig`;
+      case "es":
+        return `versión ausente o ambigua`;
+      case "fr":
+        return `version absente ou ambiguë`;
+      case "ja":
+        return `バージョンがないか不明確`;
+      case "ko":
+        return `버전이 없거나 모호함`;
+      case "pl":
+        return `brak wersji lub wersja niejednoznaczna`;
+      case "pt-BR":
+        return `versão ausente ou ambígua`;
+      case "ru":
+        return `версия отсутствует или неоднозначна`;
+      case "vi":
+        return `thiếu phiên bản hoặc phiên bản không rõ ràng`;
+      case "zh-Hans":
+        return `版本缺失或不明确`;
+      case "zh-Hant":
+        return `版本缺失或不明確`;
+      case "en-XA":
+        return `[ɱîššîñĝ öŕ áɱƀîĝûöûš ṽéŕšîöñ ~~~~~~~~~~]`;
+      case "ar-XB":
+        return `‮missing or ambiguous version‬`;
+    }
+    return `missing or ambiguous version`;
+  }
   function devicesJoinWorkOnly(input2) {
     const address = input2.address;
     const computer = input2.computer;
@@ -289444,6 +289589,10 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     devicesJoinStaysBeside,
     devicesJoinTakeWork,
     devicesJoinTryAgain,
+    devicesJoinVersionExit,
+    devicesJoinVersionFailed,
+    devicesJoinVersionFound,
+    devicesJoinVersionUnclear,
     devicesJoinWorkOnly,
     devicesJoinWorkOnlySay,
     devicesJoinYourAccount,
@@ -296755,6 +296904,10 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     "devicesJoinStaysBeside": [],
     "devicesJoinTakeWork": [],
     "devicesJoinTryAgain": [],
+    "devicesJoinVersionExit": ["code"],
+    "devicesJoinVersionFailed": ["path", "reason"],
+    "devicesJoinVersionFound": ["path", "version"],
+    "devicesJoinVersionUnclear": [],
     "devicesJoinWorkOnly": ["address", "computer", "here"],
     "devicesJoinWorkOnlySay": [],
     "devicesJoinYourAccount": [],

@@ -2302,6 +2302,10 @@
     <string name="devicesJoinStaysBeside">Tady běží první důstojník spuštěný mimo toto okno. Chcete-li se z tohoto okna připojit k jinému počítači, nejdřív ho zastavte.</string>
     <string name="devicesJoinTakeWork">Přijímat pro něj práci</string>
     <string name="devicesJoinTryAgain">Zkusit znovu</string>
+    <string name="devicesJoinVersionExit">kód ukončení %1$s</string>
+    <string name="devicesJoinVersionFailed">Verzi pracovního procesu z %1$s nelze přečíst (%2$s).</string>
+    <string name="devicesJoinVersionFound">Infinitary %2$s nalezen v %1$s.</string>
+    <string name="devicesJoinVersionUnclear">verze chybí nebo není jednoznačná</string>
     <string name="devicesJoinWorkOnly">Díky tomuto odkazu bude %3$s přijímat práci pro prvního důstojníka, kterého má %2$s na adrese %1$s. Ovládat ho nemůže.</string>
     <string name="devicesJoinWorkOnlySay">Spouští jen projekty, které mu svěříte, a používá vlastní přihlášení.</string>
     <string name="devicesJoinYourAccount">Váš účet</string>

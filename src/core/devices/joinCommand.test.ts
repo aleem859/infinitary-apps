@@ -16,6 +16,7 @@ import {
   PAIRING_LINK_ALSO_MAX,
   parsePairingLink,
 } from "@shared/devices";
+import { inLanguage } from "@shared/i18n/current";
 import { LINUX_NEEDS } from "@shared/remoteLogin";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { claimedPort } from "../../../tests/helpers/claimedPort";
@@ -1009,6 +1010,96 @@ describe("the command run on a Linux computer", () => {
     },
   );
 
+  // INA-4: startup notes, failed probes, and ambiguous answers must not become version mismatches.
+  it.each([
+    ["installed executable after a startup note", "package", "note", 0, true],
+    ["PATH launcher after a startup note", "path", "note", 0, true],
+    ["failed probe with a matching line", "package", "match", 133, false],
+    ["ambiguous version output", "path", "ambiguous", 0, false],
+    ["missing version output", "package", "missing", 0, false],
+  ] as const)(
+    "checks the worker version through the %s",
+    async (_, location, output, exit, joins) => {
+      const at = await home({
+        bundle: standInBundle(join(scratchDir("infinitary-command-x-"), "x")),
+      });
+      const invite = await at.invite();
+      const files = linuxFiles();
+      const tools = linuxTools({ dpkg: true, record: files.record });
+      const program =
+        location === "package" ? files.linux.packageBin : join(tools.slice(0, -1), "infinitary");
+      const version = `Infinitary ${VERSION} · contract 11.0.0`;
+      const lines =
+        output === "note"
+          ? ["Infinitary: keyring unavailable", version]
+          : output === "ambiguous"
+            ? [version, "Infinitary 0.12.0 · contract 11.0.0"]
+            : output === "missing"
+              ? ["Infinitary: keyring unavailable"]
+              : [version];
+      const appDir = join(files.linux.packageBin, "..", "launcher-app");
+      if (location === "path") {
+        mkdirSync(appDir);
+        const launcher = readFileSync(
+          new URL("../../../packaging/linux/launcher/infinitary", import.meta.url),
+          "utf8",
+        );
+        writeFileSync(
+          program,
+          launcher.replace("DIR=/opt/infinitary", `DIR=${shellWord(appDir)}`),
+          { mode: 0o755 },
+        );
+      }
+      writeFileSync(
+        location === "path" ? join(appDir, "infinitary") : program,
+        [
+          "#!/bin/sh",
+          `if [ "$1 $2" = "work version" ]; then printf '%s\\n' ${lines.map(shellWord).join(" ")}; exit ${exit}; fi`,
+          recordWords(join(files.record, "joined"), "none"),
+          'echo "Joined (stand-in)."',
+          "",
+        ].join("\n"),
+        { mode: 0o755 },
+      );
+      const { out, code } = await run(
+        joinCommand({
+          ...MAC,
+          link: invite.link,
+          linux: files.linux,
+          update: { x64: UPDATE_LINE },
+        }),
+        "",
+        tools,
+      );
+      expect(code).toBe(joins ? 0 : 1);
+      expect(recorded(files.record, "joined")).toEqual(joins ? ["work", "join", invite.link] : []);
+      if (!joins) {
+        expect(out).toContain(program);
+        expect(out).toContain(exit ? `exit ${exit}` : "ambiguous");
+        expect(out).not.toContain("Update it with this line");
+      }
+      expect(at.fetched()).toBe(0);
+    },
+  );
+
+  it("uses the selected language when explaining a failed version probe", async () => {
+    const at = await home({
+      bundle: standInBundle(join(scratchDir("infinitary-command-x-"), "x")),
+    });
+    const invite = await at.invite();
+    const files = linuxFiles();
+    writeFileSync(files.linux.packageBin, "#!/bin/sh\nexit 133\n", { mode: 0o755 });
+    const command = inLanguage("es", () =>
+      joinCommand({ ...MAC, link: invite.link, linux: files.linux }),
+    );
+    const { out, code } = await run(command, "", linuxTools({ record: files.record }));
+    expect(code).toBe(1);
+    expect(out).toContain(
+      `No se pudo leer la versión del proceso de trabajo desde ${files.linux.packageBin} (código de salida 133).`,
+    );
+    expect(at.fetched()).toBe(0);
+  });
+
   // INF-1181, the captain's "version" pick: stop and print the one line that updates the package.
   it.each([
     ["the line that updates its Ubuntu package", true],
@@ -1034,7 +1125,11 @@ describe("the command run on a Linux computer", () => {
       );
       expect(code).toBe(1);
       expect(out).toBe(
-        [...otherVersion("MacBook Pro", VERSION, dpkg ? update : null), ""].join("\n"),
+        [
+          `Found Infinitary 0.12.0 at ${files.linux.packageBin}.`,
+          ...otherVersion("MacBook Pro", VERSION, dpkg ? update : null),
+          "",
+        ].join("\n"),
       );
       expect(existsSync(join(files.record, "joined"))).toBe(false);
       expect(at.fetched()).toBe(0);
@@ -1168,7 +1263,13 @@ describe("the command run on a Linux computer", () => {
         linuxTools({ arch: "aarch64", dpkg: true, record: files.record }),
       );
       expect(arm.code).toBe(1);
-      expect(arm.out).toBe([...otherVersion("MacBook Pro", VERSION, updateArm64), ""].join("\n"));
+      expect(arm.out).toBe(
+        [
+          `Found Infinitary 0.12.0 at ${files.linux.packageBin}.`,
+          ...otherVersion("MacBook Pro", VERSION, updateArm64),
+          "",
+        ].join("\n"),
+      );
 
       const x64 = await run(
         command,
@@ -1176,7 +1277,13 @@ describe("the command run on a Linux computer", () => {
         linuxTools({ arch: "x86_64", dpkg: true, record: files.record }),
       );
       expect(x64.code).toBe(1);
-      expect(x64.out).toBe([...otherVersion("MacBook Pro", VERSION, updateX64), ""].join("\n"));
+      expect(x64.out).toBe(
+        [
+          `Found Infinitary 0.12.0 at ${files.linux.packageBin}.`,
+          ...otherVersion("MacBook Pro", VERSION, updateX64),
+          "",
+        ].join("\n"),
+      );
 
       const unsupported = await run(
         command,

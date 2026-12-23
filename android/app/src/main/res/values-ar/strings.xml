@@ -2470,6 +2470,10 @@
     <string name="devicesJoinStaysBeside">يعمل هنا نائب قبطان بدأ تشغيله خارج هذه النافذة. أوقفه أولًا للانضمام إلى حاسوب آخر من هذه النافذة.</string>
     <string name="devicesJoinTakeWork">أخذ العمل له</string>
     <string name="devicesJoinTryAgain">المحاولة مرة أخرى</string>
+    <string name="devicesJoinVersionExit">رمز الخروج %1$s</string>
+    <string name="devicesJoinVersionFailed">تعذّر قراءة إصدار عامل التشغيل من %1$s (%2$s).</string>
+    <string name="devicesJoinVersionFound">عُثر على Infinitary %2$s في %1$s.</string>
+    <string name="devicesJoinVersionUnclear">الإصدار مفقود أو غير واضح</string>
     <string name="devicesJoinWorkOnly">يتيح هذا الرابط لـ %3$s أن يأخذ العمل لنائب القبطان على %2$s على %1$s. ولا يمكنه التحكم فيه.</string>
     <string name="devicesJoinWorkOnlySay">لا يشغّل إلا المشاريع التي تعطيها له، بتسجيلات دخول خاصة به.</string>
     <string name="devicesJoinYourAccount">حسابك</string>

@@ -2218,6 +2218,10 @@
     <string name="devicesJoinStaysBeside">Aquí se ejecuta un primer oficial iniciado fuera de esta ventana. Detenlo primero para unirte a otra computadora desde esta ventana.</string>
     <string name="devicesJoinTakeWork">Aceptar trabajo para él</string>
     <string name="devicesJoinTryAgain">Volver a intentarlo</string>
+    <string name="devicesJoinVersionExit">código de salida %1$s</string>
+    <string name="devicesJoinVersionFailed">No se pudo leer la versión del proceso de trabajo desde %1$s (%2$s).</string>
+    <string name="devicesJoinVersionFound">Se encontró Infinitary %2$s en %1$s.</string>
+    <string name="devicesJoinVersionUnclear">versión ausente o ambigua</string>
     <string name="devicesJoinWorkOnly">Este enlace permite que %3$s acepte trabajo para el primer oficial de la %2$s en %1$s. No puede controlarlo.</string>
     <string name="devicesJoinWorkOnlySay">Solo ejecuta los proyectos que le des, con sus propios inicios de sesión.</string>
     <string name="devicesJoinYourAccount">Tu cuenta</string>

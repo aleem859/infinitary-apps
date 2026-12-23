@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "이 창 밖에서 시작한 일등항해사가 여기서 실행 중이에요. 이 창에서 다른 컴퓨터에 참여하려면 먼저 그것을 중지하세요.";
 "devicesJoinTakeWork" = "작업 맡기";
 "devicesJoinTryAgain" = "다시 시도";
+"devicesJoinVersionExit" = "종료 코드 %1$@";
+"devicesJoinVersionFailed" = "%1$@에서 작업 프로세스 버전을 읽을 수 없습니다 (%2$@).";
+"devicesJoinVersionFound" = "%1$@에서 Infinitary %2$@을 찾았습니다.";
+"devicesJoinVersionUnclear" = "버전이 없거나 모호함";
 "devicesJoinWorkOnly" = "이 링크로 %3$@이(가) %1$@의 %2$@에 있는 일등항해사의 작업을 맡을 수 있어요. 일등항해사를 조작할 수는 없어요.";
 "devicesJoinWorkOnlySay" = "맡긴 프로젝트만 전용 로그인으로 실행해요.";
 "devicesJoinYourAccount" = "내 계정";

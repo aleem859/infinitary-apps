@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "id": "linux-join-version-probe",
+      "kind": "fix",
+      "area": "devices",
+      "title": "Linux join commands distinguish a failed version check",
+      "body": "A Linux join command no longer recommends reinstalling the same version when it cannot read the installed copy's version. It names the program and the failure instead, and recognizes the version when a startup note appears first.",
+      "noPicture": "The change affects the result of a command in a terminal, not an app view.",
+      "provenance": { "origin": "change" }
+    }
+  ],
+  "exclusions": []
+}

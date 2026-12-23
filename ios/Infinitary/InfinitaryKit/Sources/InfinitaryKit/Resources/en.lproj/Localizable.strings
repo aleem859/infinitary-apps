@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "A first mate started outside this window runs here. Stop it first to join another computer from this window.";
 "devicesJoinTakeWork" = "Take work for it";
 "devicesJoinTryAgain" = "Try again";
+"devicesJoinVersionExit" = "exit %1$@";
+"devicesJoinVersionFailed" = "Could not read the worker version from %1$@ (%2$@).";
+"devicesJoinVersionFound" = "Found Infinitary %2$@ at %1$@.";
+"devicesJoinVersionUnclear" = "missing or ambiguous version";
 "devicesJoinWorkOnly" = "This link lets %3$@ take work for the first mate on the %2$@ at %1$@. It cannot control it.";
 "devicesJoinWorkOnlySay" = "It runs only the projects you give it, with sign-ins of its own.";
 "devicesJoinYourAccount" = "Your account";

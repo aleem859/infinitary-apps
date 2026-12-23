@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "Aquí se ejecuta un primer oficial iniciado fuera de esta ventana. Detenlo primero para unirte a otra computadora desde esta ventana.";
 "devicesJoinTakeWork" = "Aceptar trabajo para él";
 "devicesJoinTryAgain" = "Volver a intentarlo";
+"devicesJoinVersionExit" = "código de salida %1$@";
+"devicesJoinVersionFailed" = "No se pudo leer la versión del proceso de trabajo desde %1$@ (%2$@).";
+"devicesJoinVersionFound" = "Se encontró Infinitary %2$@ en %1$@.";
+"devicesJoinVersionUnclear" = "versión ausente o ambigua";
 "devicesJoinWorkOnly" = "Este enlace permite que %3$@ acepte trabajo para el primer oficial de la %2$@ en %1$@. No puede controlarlo.";
 "devicesJoinWorkOnlySay" = "Solo ejecuta los proyectos que le des, con sus propios inicios de sesión.";
 "devicesJoinYourAccount" = "Tu cuenta";

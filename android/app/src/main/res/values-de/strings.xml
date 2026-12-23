@@ -2134,6 +2134,10 @@
     <string name="devicesJoinStaysBeside">Hier läuft ein erster Offizier, der außerhalb dieses Fensters gestartet wurde. Beende ihn zuerst, um von diesem Fenster aus einem anderen Computer beizutreten.</string>
     <string name="devicesJoinTakeWork">Arbeit für ihn übernehmen</string>
     <string name="devicesJoinTryAgain">Erneut versuchen</string>
+    <string name="devicesJoinVersionExit">Exitcode %1$s</string>
+    <string name="devicesJoinVersionFailed">Die Worker-Version von %1$s konnte nicht gelesen werden (%2$s).</string>
+    <string name="devicesJoinVersionFound">Infinitary %2$s wurde unter %1$s gefunden.</string>
+    <string name="devicesJoinVersionUnclear">Version fehlt oder ist mehrdeutig</string>
     <string name="devicesJoinWorkOnly">Über diesen Link kann %3$s Arbeit für den ersten Offizier auf dem %2$s unter %1$s übernehmen. Steuern kann er ihn nicht.</string>
     <string name="devicesJoinWorkOnlySay">Er führt nur die Projekte aus, die du ihm gibst, mit eigenen Anmeldungen.</string>
     <string name="devicesJoinYourAccount">Dein Konto</string>

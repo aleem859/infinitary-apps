@@ -2050,6 +2050,10 @@
     <string name="devicesJoinStaysBeside">このウインドウの外で起動した一等航海士がここで動いています。このウインドウから別のコンピューターに参加するには、先にそれを停止してください。</string>
     <string name="devicesJoinTakeWork">作業を引き受ける</string>
     <string name="devicesJoinTryAgain">もう一度試す</string>
+    <string name="devicesJoinVersionExit">終了コード %1$s</string>
+    <string name="devicesJoinVersionFailed">%1$s からワーカーのバージョンを読み取れませんでした（%2$s）。</string>
+    <string name="devicesJoinVersionFound">%1$s に Infinitary %2$s が見つかりました。</string>
+    <string name="devicesJoinVersionUnclear">バージョンがないか不明確</string>
     <string name="devicesJoinWorkOnly">このリンクで、%3$s は %1$s の %2$s 上の一等航海士の作業を引き受けられます。一等航海士を操作することはできません。</string>
     <string name="devicesJoinWorkOnlySay">渡したプロジェクトだけを、専用のサインインで実行します。</string>
     <string name="devicesJoinYourAccount">アカウント</string>

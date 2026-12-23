@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "Здесь работает старпом, запущенный не из этого окна. Чтобы подключиться из этого окна к другому компьютеру, сначала остановите его.";
 "devicesJoinTakeWork" = "Брать для него работу";
 "devicesJoinTryAgain" = "Попробовать снова";
+"devicesJoinVersionExit" = "код выхода %1$@";
+"devicesJoinVersionFailed" = "Не удалось прочитать версию рабочего процесса из %1$@ (%2$@).";
+"devicesJoinVersionFound" = "Infinitary %2$@ найден по пути %1$@.";
+"devicesJoinVersionUnclear" = "версия отсутствует или неоднозначна";
 "devicesJoinWorkOnly" = "С этой ссылкой %3$@ берёт работу для старпома, который живёт по адресу %1$@ (%2$@). Управлять им отсюда нельзя.";
 "devicesJoinWorkOnlySay" = "Он выполняет только проекты, которые вы ему дадите, и входит в собственные подписки.";
 "devicesJoinYourAccount" = "Ваш аккаунт";

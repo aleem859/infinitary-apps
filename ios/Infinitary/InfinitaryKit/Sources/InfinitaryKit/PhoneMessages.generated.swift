@@ -1884,6 +1884,10 @@ public enum PhoneMessages {
     public static func `devicesJoinStaysBeside`() -> String { PhoneWords.format("devicesJoinStaysBeside", []) }
     public static func `devicesJoinTakeWork`() -> String { PhoneWords.format("devicesJoinTakeWork", []) }
     public static func `devicesJoinTryAgain`() -> String { PhoneWords.format("devicesJoinTryAgain", []) }
+    public static func `devicesJoinVersionExit`(`code`: String) -> String { PhoneWords.format("devicesJoinVersionExit", [`code`]) }
+    public static func `devicesJoinVersionFailed`(`path`: String, `reason`: String) -> String { PhoneWords.format("devicesJoinVersionFailed", [`path`, `reason`]) }
+    public static func `devicesJoinVersionFound`(`path`: String, `version`: String) -> String { PhoneWords.format("devicesJoinVersionFound", [`path`, `version`]) }
+    public static func `devicesJoinVersionUnclear`() -> String { PhoneWords.format("devicesJoinVersionUnclear", []) }
     public static func `devicesJoinWorkOnly`(`address`: String, `computer`: String, `here`: String) -> String { PhoneWords.format("devicesJoinWorkOnly", [`address`, `computer`, `here`]) }
     public static func `devicesJoinWorkOnlySay`() -> String { PhoneWords.format("devicesJoinWorkOnlySay", []) }
     public static func `devicesJoinYourAccount`() -> String { PhoneWords.format("devicesJoinYourAccount", []) }
@@ -10595,6 +10599,10 @@ extension PhoneWords {
         "devicesJoinStaysBeside": [],
         "devicesJoinTakeWork": [],
         "devicesJoinTryAgain": [],
+        "devicesJoinVersionExit": ["code"],
+        "devicesJoinVersionFailed": ["path", "reason"],
+        "devicesJoinVersionFound": ["path", "version"],
+        "devicesJoinVersionUnclear": [],
         "devicesJoinWorkOnly": ["address", "computer", "here"],
         "devicesJoinWorkOnlySay": [],
         "devicesJoinYourAccount": [],

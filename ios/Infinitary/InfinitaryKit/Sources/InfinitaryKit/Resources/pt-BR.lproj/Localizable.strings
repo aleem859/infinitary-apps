@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "Um imediato iniciado fora desta janela está rodando aqui. Pare-o primeiro para entrar em outro computador a partir desta janela.";
 "devicesJoinTakeWork" = "Aceitar trabalho para ele";
 "devicesJoinTryAgain" = "Tentar de novo";
+"devicesJoinVersionExit" = "código de saída %1$@";
+"devicesJoinVersionFailed" = "Não foi possível ler a versão do processo de trabalho em %1$@ (%2$@).";
+"devicesJoinVersionFound" = "Infinitary %2$@ encontrado em %1$@.";
+"devicesJoinVersionUnclear" = "versão ausente ou ambígua";
 "devicesJoinWorkOnly" = "Este link permite que %3$@ aceite trabalho para o imediato do %2$@ em %1$@. Ele não pode controlá-lo.";
 "devicesJoinWorkOnlySay" = "Ele executa só os projetos que você der a ele, com logins próprios.";
 "devicesJoinYourAccount" = "Sua conta";

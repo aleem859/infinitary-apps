@@ -1878,6 +1878,10 @@ devicesJoinShows	computer,here
 devicesJoinStaysBeside		
 devicesJoinTakeWork		
 devicesJoinTryAgain		
+devicesJoinVersionExit	code	
+devicesJoinVersionFailed	path,reason	
+devicesJoinVersionFound	path,version	
+devicesJoinVersionUnclear		
 devicesJoinWorkOnly	address,computer,here	
 devicesJoinWorkOnlySay		
 devicesJoinYourAccount		

@@ -1795,6 +1795,10 @@
 "devicesJoinStaysBeside" = "Działa tu pierwszy oficer uruchomiony poza tym oknem. Najpierw go zatrzymaj, aby połączyć się z innym komputerem z tego okna.";
 "devicesJoinTakeWork" = "Przyjmuj dla niego pracę";
 "devicesJoinTryAgain" = "Spróbuj ponownie";
+"devicesJoinVersionExit" = "kod wyjścia %1$@";
+"devicesJoinVersionFailed" = "Nie można odczytać wersji procesu roboczego z %1$@ (%2$@).";
+"devicesJoinVersionFound" = "Znaleziono Infinitary %2$@ w %1$@.";
+"devicesJoinVersionUnclear" = "brak wersji lub wersja niejednoznaczna";
 "devicesJoinWorkOnly" = "Dzięki temu linkowi %3$@ przyjmuje pracę dla pierwszego oficera, którego ma %2$@ pod adresem %1$@. Nie może nim sterować.";
 "devicesJoinWorkOnlySay" = "Uruchamia tylko projekty, które mu przydzielisz, z własnymi logowaniami.";
 "devicesJoinYourAccount" = "Twoje konto";
