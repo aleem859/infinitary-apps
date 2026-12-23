@@ -1,4 +1,4 @@
-import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync } from "node:fs";
+import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, rmSync } from "node:fs";
 import { Session } from "node:inspector";
 import { join } from "node:path";
 import { expect, test } from "@playwright/test";
@@ -21,7 +21,7 @@ import { fakeBinding, fakeSessionFactory } from "../helpers/fakeSession";
 import { readFreezes } from "../helpers/freezeRecord";
 import { scratchDir } from "../helpers/scratchDirs";
 import { seedCaptainSizedRecord } from "./captainSizedRecord";
-import { launchApp, SHORT_TICK } from "./launch";
+import { builtAppDir, launchApp, SHORT_TICK } from "./launch";
 
 // Diagnostic only (a tmp branch): where the freeze journey's start stalls spend
 // their processor time on the captain-sized record.
@@ -129,6 +129,70 @@ function busySpans(profile: Profile, gapUs: number) {
     else spans.push({ from: at, to: end });
   }
   return spans;
+}
+
+const sources = new Map<string, string[]>();
+function snippet(node: ProfileNode): string {
+  const url = node.callFrame.url;
+  if (!url.includes("/out/main/")) return "";
+  const path = url.replace(/^file:\/\//, "");
+  let lines = sources.get(path);
+  if (!lines) {
+    try {
+      lines = readFileSync(path, "utf8").split("\n");
+    } catch {
+      lines = [];
+    }
+    sources.set(path, lines);
+  }
+  const line = lines[node.callFrame.lineNumber] ?? "";
+  const column = (node.callFrame as { columnNumber?: number }).columnNumber ?? 0;
+  return line.slice(Math.max(0, column - 10), column + 150).replace(/\s+/g, " ");
+}
+
+/** For the top self frames between two stamps: the heaviest full path to each, with its app frames' source. */
+function hotPaths(profile: Profile, fromUs: number, toUs: number): string[] {
+  const { times, stackOf } = indexProfile(profile);
+  const bySelf = new Map<string, number>();
+  const byPath = new Map<string, { ms: number; stack: ProfileNode[] }>();
+  for (let index = 0; index < profile.samples.length; index += 1) {
+    const at = times[index] as number;
+    if (at < fromUs || at > toUs) continue;
+    const ms = ((times[index + 1] ?? at) - at) / 1000;
+    const stack = stackOf(profile.samples[index] as number);
+    const inner = stack[0];
+    if (!inner) continue;
+    const self = frameName(inner);
+    bySelf.set(self, (bySelf.get(self) ?? 0) + ms);
+    const key = `${self}|${stack.map((node) => node.id).join(",")}`;
+    const entry = byPath.get(key) ?? { ms: 0, stack };
+    entry.ms += ms;
+    byPath.set(key, entry);
+  }
+  const out: string[] = [];
+  const shown = new Set<string>();
+  for (const [self, ms] of [...bySelf.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)) {
+    if (ms < 3) continue;
+    const heaviest = [...byPath.entries()]
+      .filter(([key]) => key.startsWith(`${self}|`))
+      .sort((a, b) => b[1].ms - a[1].ms)[0];
+    if (!heaviest) continue;
+    const frames = heaviest[1].stack.slice(0, -1).slice(0, 22);
+    out.push(
+      `[diag]   hot ${ms.toFixed(1)} ms ${self} (path ${heaviest[1].ms.toFixed(1)} ms): ${frames
+        .map((node) => frameName(node))
+        .join(" <- ")}`,
+    );
+    for (const node of frames) {
+      const name = frameName(node);
+      if (shown.has(name)) continue;
+      const text = snippet(node);
+      if (!text) continue;
+      shown.add(name);
+      out.push(`[diag]     src ${name}: ${text}`);
+    }
+  }
+  return out;
 }
 
 function wrapCounts(targets: [string, { prototype: object }][]) {
@@ -312,7 +376,10 @@ test("diagnostic: where the start stalls spend their time on a captain-sized rec
       profile: Profile;
     };
     const { wallAtStart, monoAtStart, profile } = saved;
-    await test.info().attach("main.cpuprofile", { path: profilePath });
+    const evidence = test.info().outputPath("evidence");
+    mkdirSync(evidence, { recursive: true });
+    copyFileSync(profilePath, join(evidence, "main.cpuprofile.json"));
+    cpSync(join(builtAppDir(), "out", "main"), join(evidence, "out-main"), { recursive: true });
     const monoOf = (wall: number) => monoAtStart + (wall - wallAtStart) * 1000;
     const wallOf = (mono: number) => wallAtStart + (mono - monoAtStart) / 1000;
     console.log(
@@ -337,6 +404,12 @@ test("diagnostic: where the start stalls spend their time on a captain-sized rec
         monoOf(fromWall) - 5_000,
         monoOf(fromWall + line.wallMs) + 5_000,
         `profile within stall ${line.at}`,
+      ))
+        console.log(out);
+      for (const out of hotPaths(
+        profile,
+        monoOf(fromWall) - 5_000,
+        monoOf(fromWall + line.wallMs) + 5_000,
       ))
         console.log(out);
     }
