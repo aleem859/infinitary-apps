@@ -128242,6 +128242,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تمت الإجابة - تستمر إجابتها في ${key} «${title}»`;
+      case "cs":
+        return `zodpovězen – jeho odpověď pokračuje v úkolu ${key} „${title}“`;
       case "de":
         return `beantwortet – ihre Antwort wird in ${key} „${title}“ fortgeführt`;
       case "es":
@@ -128275,6 +128277,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تمت الإجابة - قدّم فرد طاقمها الإجابة`;
+      case "cs":
+        return `zodpovězen – jeho člen posádky odpověď ohlásil`;
       case "de":
         return `beantwortet – ihr Crewmitglied hat die Antwort berichtet`;
       case "es":
@@ -128308,6 +128312,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهت بناءً على كلمة القبطان`;
+      case "cs":
+        return `dokončen na pokyn kapitána`;
       case "de":
         return `auf das Wort des Kapitäns hin abgeschlossen`;
       case "es":
@@ -128342,6 +128348,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${line2}.`;
+      case "cs":
+        return `${line2}.`;
       case "de":
         return `${line2}.`;
       case "es":
@@ -128375,6 +128383,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تمت الإجابة - لم يقدّم فرد طاقمها أي إجابة`;
+      case "cs":
+        return `zodpovězen – jeho člen posádky neohlásil žádnou odpověď`;
       case "de":
         return `beantwortet – ihr Crewmitglied hat keine Antwort berichtet`;
       case "es":
@@ -128409,6 +128419,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُصدرت خارج هذه المهمة: ${evidence}`;
+      case "cs":
+        return `vydán mimo tento úkol: ${evidence}`;
       case "de":
         return `außerhalb dieser Aufgabe veröffentlicht: ${evidence}`;
       case "es":
@@ -128442,6 +128454,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تمت الإجابة - مُرّرت النتيجة التي قدّمتها`;
+      case "cs":
+        return `zodpovězen – jeho ohlášený výsledek byl předán dál`;
       case "de":
         return `beantwortet – ihr berichtetes Ergebnis wurde weitergegeben`;
       case "es":
@@ -128688,6 +128702,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حُفظ التوجيه وأُعيدت قراءته`;
+      case "cs":
+        return `zásada byla uložena a ověřena zpětným načtením`;
       case "de":
         return `die Vorgabe wurde gespeichert und zurückgelesen`;
       case "es":
@@ -128863,6 +128879,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${change} مدموج بالفعل على ${place}.`;
+      case "cs":
+        return `Změna ${change} je už sloučena ve službě ${place}.`;
       case "de":
         return `${change} ist auf ${place} bereits zusammengeführt.`;
       case "es":
@@ -128897,6 +128915,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${change} مدموج بالفعل على مستضيف المشروع.`;
+      case "cs":
+        return `Změna ${change} je už sloučena u hostitele projektu.`;
       case "de":
         return `${change} ist beim Host des Projekts bereits zusammengeführt.`;
       case "es":
@@ -128930,6 +128950,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `المجلد محدَّث بآخر التغييرات`;
+      case "cs":
+        return `složka je aktuální`;
       case "de":
         return `der Ordner ist auf dem neuesten Stand`;
       case "es":
@@ -128963,6 +128985,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     const line2 = input2.line;
     switch (currentLanguage()) {
       case "ar":
+        return `${line2}.`;
+      case "cs":
         return `${line2}.`;
       case "de":
         return `${line2}.`;
@@ -128998,6 +129022,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     const url = input2.url;
     switch (currentLanguage()) {
       case "ar":
+        return `${line2}. ${url}`;
+      case "cs":
         return `${line2}. ${url}`;
       case "de":
         return `${line2}. ${url}`;
@@ -129035,6 +129061,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${line2}. ${url} ${told}`;
+      case "cs":
+        return `${line2}. ${url} ${told}`;
       case "de":
         return `${line2}. ${url} ${told}`;
       case "es":
@@ -129069,6 +129097,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     const told = input2.told;
     switch (currentLanguage()) {
       case "ar":
+        return `${line2}. ${told}`;
+      case "cs":
         return `${line2}. ${told}`;
       case "de":
         return `${line2}. ${told}`;
@@ -129105,6 +129135,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج ${change} على ${place}.`;
+      case "cs":
+        return `Změna ${change} sloučena ve službě ${place}.`;
       case "de":
         return `${change} auf ${place} zusammengeführt.`;
       case "es":
@@ -129139,6 +129171,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج ${change} على مستضيف المشروع.`;
+      case "cs":
+        return `Změna ${change} sloučena u hostitele projektu.`;
       case "de":
         return `${change} beim Host des Projekts zusammengeführt.`;
       case "es":
@@ -129174,6 +129208,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج ${change} على مستضيف المشروع. ${told}`;
+      case "cs":
+        return `Změna ${change} sloučena u hostitele projektu. ${told}`;
       case "de":
         return `${change} beim Host des Projekts zusammengeführt. ${told}`;
       case "es":
@@ -129210,6 +129246,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج ${change} على ${place}. ${told}`;
+      case "cs":
+        return `Změna ${change} sloučena ve službě ${place}. ${told}`;
       case "de":
         return `${change} auf ${place} zusammengeführt. ${told}`;
       case "es":
@@ -129243,6 +129281,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `طلب السحب مغلق`;
+      case "cs":
+        return `pull request je uzavřen`;
       case "de":
         return `der Pull Request ist geschlossen`;
       case "es":
@@ -129278,6 +129318,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمجت «${title}» على ${place}.`;
+      case "cs":
+        return `Sloučeno „${title}“ ve službě ${place}.`;
       case "de":
         return `„${title}“ auf ${place} zusammengeführt.`;
       case "es":
@@ -129312,6 +129354,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمجت «${title}» حيث يُستضاف المشروع.`;
+      case "cs":
+        return `Sloučeno „${title}“ tam, kde projekt sídlí.`;
       case "de":
         return `„${title}“ dort zusammengeführt, wo das Projekt liegt.`;
       case "es":
@@ -129664,6 +129708,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `المراجعة ناجحة - ${title}`;
+      case "cs":
+        return `posouzení prošlo – ${title}`;
       case "de":
         return `Review bestanden – ${title}`;
       case "es":
@@ -129697,6 +129743,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `متعذّر`;
+      case "cs":
+        return `blokováno`;
       case "de":
         return `blockiert`;
       case "es":
@@ -129730,6 +129778,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سليمة`;
+      case "cs":
+        return `bez výhrad`;
       case "de":
         return `ohne Befund`;
       case "es":
@@ -129764,6 +129814,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتقدت الخطة: ${verdict}`;
+      case "cs":
+        return `kritika plánu: ${verdict}`;
       case "de":
         return `Plan kritisiert: ${verdict}`;
       case "es":
@@ -129797,6 +129849,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توجد ملاحظات`;
+      case "cs":
+        return `zjištění`;
       case "de":
         return `mit Befunden`;
       case "es":
@@ -129830,6 +129884,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بلا حكم`;
+      case "cs":
+        return `bez verdiktu`;
       case "de":
         return `kein Urteil`;
       case "es":
@@ -129864,6 +129920,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `قيّمت الإصلاح: ${verdict}`;
+      case "cs":
+        return `posouzení opravy: ${verdict}`;
       case "de":
         return `Reparatur bewertet: ${verdict}`;
       case "es":
@@ -129897,6 +129955,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `غيّر العمل`;
+      case "cs":
+        return `změněná práce`;
       case "de":
         return `Arbeit geändert`;
       case "es":
@@ -129930,6 +129990,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لا أثر`;
+      case "cs":
+        return `žádné`;
       case "de":
         return `keine Auswirkung`;
       case "es":
@@ -129963,6 +130025,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `غير معروف`;
+      case "cs":
+        return `neznámé`;
       case "de":
         return `unklar`;
       case "es":
@@ -129996,6 +130060,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `غير مذكور`;
+      case "cs":
+        return `neuvedeno`;
       case "de":
         return `nicht angegeben`;
       case "es":
@@ -130029,6 +130095,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم تعد لازمة - حلّ إصلاح أحدث محل الإصلاح الذي قرأته`;
+      case "cs":
+        return `nahrazen – novější oprava nahradila tu, kterou četl`;
       case "de":
         return `ersetzt – eine neuere Reparatur hat die gelesene abgelöst`;
       case "es":
@@ -130062,6 +130130,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم تعد لازمة - تجاوزت وقتها المحدد`;
+      case "cs":
+        return `nahrazen – překročil svůj čas`;
       case "de":
         return `ersetzt – sie hat ihre Zeit überschritten`;
       case "es":
@@ -130236,6 +130306,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تحقّق منها نائب القبطان`;
+      case "cs":
+        return `Zkontroloval váš první důstojník`;
       case "de":
         return `Von deinem ersten Offizier geprüft`;
       case "es":
@@ -130269,6 +130341,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أكّدتَها بنفسك`;
+      case "cs":
+        return `Potvrzeno vámi`;
       case "de":
         return `Von dir bestätigt`;
       case "es":
@@ -130302,6 +130376,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نُفّذت في الطرفية لديك`;
+      case "cs":
+        return `Spuštěno ve vašem terminálu`;
       case "de":
         return `In deinem Terminal ausgeführt`;
       case "es":
@@ -130383,6 +130459,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `طُوي ${count} حدثًا سابقًا`;
           default:
             return `طُوي ${count} حدث سابق`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `${count} dřívější událost sbalena`;
+          case "few":
+            return `${count} dřívější události sbaleny`;
+          case "many":
+            return `${count} dřívější události sbaleno`;
+          default:
+            return `${count} dřívějších událostí sbaleno`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -131135,6 +131222,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `المحاولة ${attempt} بنموذج أقوى (${tier})، بعد ${key}`;
+      case "cs":
+        return `pokus ${attempt} se silnějším modelem (${tier}), po úkolu ${key}`;
       case "de":
         return `Versuch ${attempt} mit einem stärkeren Modell (Stufe ${tier}), nach ${key}`;
       case "es":
@@ -131168,6 +131257,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صعبة`;
+      case "cs":
+        return `těžká`;
       case "de":
         return `Schwer`;
       case "es":
@@ -131201,6 +131292,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بسيطة`;
+      case "cs":
+        return `jednoduchá`;
       case "de":
         return `Einfach`;
       case "es":
@@ -131234,6 +131327,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `عادية`;
+      case "cs":
+        return `běžná`;
       case "de":
         return `Normal`;
       case "es":
@@ -131267,6 +131362,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `عند الطلب`;
+      case "cs":
+        return `na vyžádání`;
       case "de":
         return `Auf Abruf`;
       case "es":
@@ -131302,6 +131399,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نُقلت إلى نموذج أقوى (${tier}) بعد مراجعة القبطان - تستمر باسم ${key}`;
+      case "cs":
+        return `přesunut na silnější model (${tier}) po posouzení kapitánem – pokračuje jako ${key}`;
       case "de":
         return `nach dem Review des Kapitäns zu einem stärkeren Modell (Stufe ${tier}) gewechselt – geht weiter als ${key}`;
       case "es":
@@ -134829,6 +134928,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انضمت إلى ${project}، واحتفظت بـ ${key}`;
+      case "cs":
+        return `přidán do projektu ${project}, zůstává úkolem ${key}`;
       case "de":
         return `in ${project} übernommen, behält ${key}`;
       case "es":
@@ -134865,6 +134966,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انضمت إلى ${project} ومعها ${repository}، واحتفظت بـ ${key}`;
+      case "cs":
+        return `přidán do projektu ${project} s repozitářem ${repository}, zůstává úkolem ${key}`;
       case "de":
         return `mit ${repository} in ${project} übernommen, behält ${key}`;
       case "es":
@@ -134898,6 +135001,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم تعد تحت مهمة أم`;
+      case "cs":
+        return `už není pod nadřazeným úkolem`;
       case "de":
         return `nicht mehr unter einer übergeordneten Aufgabe`;
       case "es":
@@ -134970,6 +135075,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نُقلت إلى ${project} باسم ${key} (كانت ${was})`;
+      case "cs":
+        return `přesunut do projektu ${project} jako ${key} (dříve ${was})`;
       case "de":
         return `als ${key} in ${project} verschoben (vorher ${was})`;
       case "es":
@@ -135005,6 +135112,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أصبحت تحت «${title}» (${key})`;
+      case "cs":
+        return `nyní pod úkolem „${title}“ (${key})`;
       case "de":
         return `jetzt unter „${title}“ (${key})`;
       case "es":
@@ -135038,6 +135147,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حاسوب آخر`;
+      case "cs":
+        return `jiný počítač`;
       case "de":
         return `einem anderen Computer`;
       case "es":
@@ -135073,6 +135184,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ردّ التطبيق على ${tool} بـ «اسأل مجددًا» نيابةً عن فرد الطاقم: بقي بلا إجابة طوال ${waited}`;
+      case "cs":
+        return `za člena posádky odpověděl na ${tool} „zeptat se znovu“: po dobu ${waited} neměl žádnou odpověď`;
       case "de":
         return `${tool} für das Crewmitglied mit „erneut fragen“ beantwortet: seit ${waited} ohne Antwort`;
       case "es":
@@ -135119,6 +135232,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `جارٍ الرد من جديد بعد ${count} محاولةً فاشلةً لدى مزوّده`;
           default:
             return `جارٍ الرد من جديد بعد ${count} محاولة فاشلة لدى مزوّده`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `Odpovídá znovu po ${count} neúspěšném pokusu u svého poskytovatele`;
+          case "few":
+            return `Odpovídá znovu po ${count} neúspěšných pokusech u svého poskytovatele`;
+          case "many":
+            return `Odpovídá znovu po ${count} neúspěšného pokusu u svého poskytovatele`;
+          default:
+            return `Odpovídá znovu po ${count} neúspěšných pokusech u svého poskytovatele`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -135228,6 +135352,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئ الإيداع ${sha} في مساحة العمل الشخصية`;
+      case "cs":
+        return `vytvořen commit ${sha} v osobním pracovním prostoru`;
       case "de":
         return `${sha} im persönlichen Arbeitsbereich committet`;
       case "es":
@@ -135263,6 +135389,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئ الإيداع ${sha} في مساحة العمل الشخصية (${files})`;
+      case "cs":
+        return `vytvořen commit ${sha} v osobním pracovním prostoru (${files})`;
       case "de":
         return `${sha} im persönlichen Arbeitsbereich committet (${files})`;
       case "es":
@@ -135296,6 +135424,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بلغت محادثتها حد سياق النموذج، لذا تستمر في محادثة جديدة؛ المحادثة السابقة محفوظة`;
+      case "cs":
+        return `jeho konverzace dosáhla limitu kontextu modelu, takže pokračuje v nové; ta dřívější zůstává uložena`;
       case "de":
         return `ihre Unterhaltung hat das Kontextfenster des Modells gefüllt, deshalb geht es in einer neuen weiter; die frühere bleibt erhalten`;
       case "es":
@@ -135331,6 +135461,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${copy}، بدءًا من ${ref}`;
+      case "cs":
+        return `${copy}, výchozí bod: ${ref}`;
       case "de":
         return `${copy}, ausgehend von ${ref}`;
       case "es":
@@ -135365,6 +135497,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${copy}، بدءًا من الإيداع الحالي للمشروع`;
+      case "cs":
+        return `${copy}, výchozí bod: aktuální commit projektu`;
       case "de":
         return `${copy}, ausgehend vom aktuellen Commit des Projekts`;
       case "es":
@@ -135400,6 +135534,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${copy}، بدءًا من أحدث نسخة من ${ref}`;
+      case "cs":
+        return `${copy}, výchozí bod: nejnovější ${ref}`;
       case "de":
         return `${copy}, ausgehend vom neuesten Stand von ${ref}`;
       case "es":
@@ -135436,6 +135572,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${copy}؛ تعذّر تحديث ${ref} (${error2})، لذا تبدأ من آخر نسخة منه رآها هذا الحاسوب`;
+      case "cs":
+        return `${copy}; ${ref} se nepodařilo obnovit (${error2}), takže začíná od posledního stavu, který tento počítač viděl`;
       case "de":
         return `${copy}; ${ref} ließ sich nicht aktualisieren (${error2}), deshalb beginnt sie beim Stand, den der Computer zuletzt gesehen hat`;
       case "es":
@@ -135471,6 +135609,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${copy}؛ تعذّر تحديث ${ref} (خطأ غير معروف)، لذا تبدأ من آخر نسخة منه رآها هذا الحاسوب`;
+      case "cs":
+        return `${copy}; ${ref} se nepodařilo obnovit (neznámá chyba), takže začíná od posledního stavu, který tento počítač viděl`;
       case "de":
         return `${copy}; ${ref} ließ sich nicht aktualisieren (unbekannter Fehler), deshalb beginnt sie beim Stand, den der Computer zuletzt gesehen hat`;
       case "es":
@@ -135504,6 +135644,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توقفت عند حد التكلفة: نُقلت إلى المهام المؤجلة`;
+      case "cs":
+        return `zastaven na limitu nákladů: přesunut do backlogu`;
       case "de":
         return `an ihrer Kostengrenze gestoppt: in den Backlog verschoben`;
       case "es":
@@ -135537,6 +135679,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `يتبع حد تكلفتها من جديد العمل الذي فوقها أو مشروعها أو التطبيق`;
+      case "cs":
+        return `jeho limit nákladů se opět řídí prací nad ním, jeho projektem nebo aplikací`;
       case "de":
         return `ihre Kostengrenze folgt wieder der Arbeit darüber, ihrem Projekt oder der App`;
       case "es":
@@ -135570,6 +135714,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لا حد تكلفة لهذه المهمة`;
+      case "cs":
+        return `tento úkol nemá limit nákladů`;
       case "de":
         return `keine Kostengrenze für diese Aufgabe`;
       case "es":
@@ -135604,6 +135750,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حد تكلفتها الآن ${limit}`;
+      case "cs":
+        return `jeho limit nákladů je nyní ${limit}`;
       case "de":
         return `ihre Kostengrenze liegt jetzt bei ${limit}`;
       case "es":
@@ -135639,6 +135787,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تجاوزت حد التكلفة ${limit} عند نحو ${spent}: توقف طاقمها عند نقطة آمنة وينتظر إجابتك`;
+      case "cs":
+        return `překročil svůj limit nákladů ${limit} zhruba při ${spent}: jeho posádka se zastavila v bezpečném bodě a čeká na vaši odpověď`;
       case "de":
         return `hat ihre Kostengrenze von ${limit} bei etwa ${spent} überschritten: ihre Crew hat an einer sicheren Stelle angehalten und wartet auf deine Antwort`;
       case "es":
@@ -135673,6 +135823,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر تثبيت تبعيات المشروع - ${error2}؛ يستطيع فرد الطاقم القيام بذلك بنفسه`;
+      case "cs":
+        return `závislosti projektu se nepodařilo nainstalovat – ${error2}; člen posádky to může udělat sám`;
       case "de":
         return `konnte die Abhängigkeiten des Projekts nicht installieren – ${error2}; das Crewmitglied kann das selbst tun`;
       case "es":
@@ -135707,6 +135859,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ثُبّتت التبعيات؛ كانت حزم ناقصة في مخزن pnpm المشترك، لذا جُلبت (${seconds})`;
+      case "cs":
+        return `závislosti nainstalovány; ve sdíleném úložišti pnpm chyběly balíčky, takže byly staženy (${seconds})`;
       case "de":
         return `Abhängigkeiten installiert; im gemeinsamen pnpm-Store fehlten Pakete, deshalb wurden sie heruntergeladen (${seconds})`;
       case "es":
@@ -135741,6 +135895,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تبعيات المشروع مثبّتة (${seconds})`;
+      case "cs":
+        return `závislosti projektu jsou nainstalovány (${seconds})`;
       case "de":
         return `die Abhängigkeiten des Projekts sind installiert (${seconds})`;
       case "es":
@@ -135774,6 +135930,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّرت إعادة فتح محادثتها السابقة، لذا تبدأ محادثة جديدة`;
+      case "cs":
+        return `jeho dřívější konverzaci se nepodařilo znovu otevřít, takže začíná novou`;
       case "de":
         return `ihre frühere Unterhaltung ließ sich nicht wieder öffnen, deshalb beginnt sie eine neue`;
       case "es":
@@ -135808,6 +135966,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أسقط نائب القبطان إرشادات كانت تنتظر فرد طاقمها: ${messages}`;
+      case "cs":
+        return `První důstojník zahodil usměrnění čekající na člena posádky: ${messages}`;
       case "de":
         return `Der erste Offizier hat wartende Hinweise für ihr Crewmitglied verworfen: ${messages}`;
       case "es":
@@ -135843,6 +136003,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `إرشادات لم تُسلَّم قط - ${why}: ${guidance}`;
+      case "cs":
+        return `usměrnění nebylo doručeno – ${why}: ${guidance}`;
       case "de":
         return `Hinweise nie zugestellt – ${why}: ${guidance}`;
       case "es":
@@ -135890,6 +136052,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `تدقيق الشيفرة عند الإيداع: ${count} مخالفةً - ${summary}`;
           default:
             return `تدقيق الشيفرة عند الإيداع: ${count} مخالفة - ${summary}`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `lint při commitu: ${count} nález – ${summary}`;
+          case "few":
+            return `lint při commitu: ${count} nálezy – ${summary}`;
+          case "many":
+            return `lint při commitu: ${count} nálezu – ${summary}`;
+          default:
+            return `lint při commitu: ${count} nálezů – ${summary}`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -135999,6 +136172,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّرت إعادة فتحها بعد نقلها: ${message}`;
+      case "cs":
+        return `přesun ho nedokázal znovu otevřít: ${message}`;
       case "de":
         return `der Umzug konnte sie nicht wieder öffnen: ${message}`;
       case "es":
@@ -136033,6 +136208,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتقلت إلى محادثة جديدة على ${computer}، الذي لا يستطيع إعادة فتح محادثتها السابقة؛ المحادثة السابقة محفوظة`;
+      case "cs":
+        return `přesunul se do nové konverzace na počítači ${computer}, která tu dřívější nemůže znovu otevřít; ta dřívější zůstává uložena`;
       case "de":
         return `sie ist auf ${computer} in eine neue Unterhaltung umgezogen, weil sich ihre frühere dort nicht wieder öffnen lässt; die frühere bleibt erhalten`;
       case "es":
@@ -136067,6 +136244,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتقلت، لكن تعذّرت إعادة فتحها حتى الآن: ${error2}`;
+      case "cs":
+        return `přesunul se, ale zatím se nemohl znovu otevřít: ${error2}`;
       case "de":
         return `sie ist umgezogen, ließ sich aber noch nicht wieder öffnen: ${error2}`;
       case "es":
@@ -136101,6 +136280,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر فتح محادثتها الجديدة: ${message}`;
+      case "cs":
+        return `jeho novou konverzaci se nepodařilo otevřít: ${message}`;
       case "de":
         return `ihre neue Unterhaltung ließ sich nicht öffnen: ${message}`;
       case "es":
@@ -136134,6 +136315,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت نسخة عمل جديدة`;
+      case "cs":
+        return `byla vytvořena nová pracovní kopie`;
       case "de":
         return `eine neue Arbeitskopie wurde angelegt`;
       case "es":
@@ -136168,6 +136351,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت نسخة عمل جديدة على ${computer}`;
+      case "cs":
+        return `na počítači ${computer} byla vytvořena nová pracovní kopie`;
       case "de":
         return `eine neue Arbeitskopie wurde auf ${computer} angelegt`;
       case "es":
@@ -136202,6 +136387,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توقفت مؤقتًا ريثما يُعاد تشغيل Infinitary على ${computer}`;
+      case "cs":
+        return `pozastaven, zatímco se Infinitary na počítači ${computer} restartuje`;
       case "de":
         return `pausiert, während Infinitary auf ${computer} neu gestartet wird`;
       case "es":
@@ -136235,6 +136422,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توقفت مؤقتًا ريثما يُحدَّث Infinitary`;
+      case "cs":
+        return `pozastaven, zatímco se Infinitary aktualizuje`;
       case "de":
         return `pausiert, während Infinitary aktualisiert wird`;
       case "es":
@@ -136269,6 +136458,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توقفت مؤقتًا ريثما يُحدَّث Infinitary على ${computer}`;
+      case "cs":
+        return `pozastaven, zatímco se Infinitary na počítači ${computer} aktualizuje`;
       case "de":
         return `pausiert, während Infinitary auf ${computer} aktualisiert wird`;
       case "es":
@@ -136303,6 +136494,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر إيداع مساحة العمل الشخصية، لذا حُفظت تغييراتها هناك غير مودَعة: ${reason}`;
+      case "cs":
+        return `osobní pracovní prostor se nepodařilo commitnout, takže jeho změny jsou v něm uloženy bez commitu: ${reason}`;
       case "de":
         return `konnte den persönlichen Arbeitsbereich nicht committen, deshalb bleiben seine Änderungen dort ohne Commit gespeichert: ${reason}`;
       case "es":
@@ -136338,6 +136531,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `قُرئت التعليمات والمهارات العامة، النسخة ${version2}، على ${computer}.`;
+      case "cs":
+        return `Načteny osobní pokyny a dovednosti, verze ${version2}, počítač: ${computer}.`;
       case "de":
         return `Globale Anweisungen und Skills in Version ${version2} auf ${computer} gelesen.`;
       case "es":
@@ -136372,6 +136567,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `الوضع على الشريط: ${placed}`;
+      case "cs":
+        return `umístěn na lištu: ${placed}`;
       case "de":
         return `auf der Leiste platziert: ${placed}`;
       case "es":
@@ -136407,6 +136604,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأت أثناء العمل على «${title}» (${key})`;
+      case "cs":
+        return `spuštěn při práci na úkolu „${title}“ (${key})`;
       case "de":
         return `bei der Arbeit an „${title}“ (${key}) gestartet`;
       case "es":
@@ -136440,6 +136639,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سُلّمت إرشادات انتظرت انتهاء دورها`;
+      case "cs":
+        return `Doručeno usměrnění, které čekalo na konec jeho kola`;
       case "de":
         return `Hinweise zugestellt, die auf das Ende ihres Durchgangs gewartet haben`;
       case "es":
@@ -136474,6 +136675,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بلا نشاط منذ ${minutes} دقيقة`;
+      case "cs":
+        return `bez aktivity ${minutes} min`;
       case "de":
         return `seit ${minutes} Minuten still`;
       case "es":
@@ -136509,6 +136712,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `داخل ${tool} منذ ${waited}`;
+      case "cs":
+        return `v nástroji ${tool} po dobu ${waited}`;
       case "de":
         return `seit ${waited} in ${tool}`;
       case "es":
@@ -136543,6 +136748,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بلا نشاط منذ ${minutes} دقيقة؛ قد تكون عالقة`;
+      case "cs":
+        return `bez aktivity ${minutes} min; možná se zasekl`;
       case "de":
         return `seit ${minutes} Minuten still; steckt vielleicht fest`;
       case "es":
@@ -136578,6 +136785,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بلا نشاط منذ ${minutes} دقيقة؛ قد تكون عالقة؛ ${waits}`;
+      case "cs":
+        return `bez aktivity ${minutes} min; možná se zasekl; ${waits}`;
       case "de":
         return `seit ${minutes} Minuten still; steckt vielleicht fest; ${waits}`;
       case "es":
@@ -136624,6 +136833,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `${count} إرشادًا غير مقروء`;
           default:
             return `${count} إرشاد غير مقروء`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `${count} nepřečtené nasměrování`;
+          case "few":
+            return `${count} nepřečtená nasměrování`;
+          case "many":
+            return `${count} nepřečteného nasměrování`;
+          default:
+            return `${count} nepřečtených nasměrování`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -136735,6 +136955,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ردّ التطبيق على ${tool} نيابةً عن فرد الطاقم بعد ${waited} دون تقدم؛ آخر خطواته: ${step}`;
+      case "cs":
+        return `za člena posádky odpověděl na ${tool} po ${waited} bez postupu; jeho poslední krok: ${step}`;
       case "de":
         return `${tool} für das Crewmitglied nach ${waited} ohne Fortschritt beantwortet; letzter Schritt: ${step}`;
       case "es":
@@ -136768,6 +136990,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعاد نائب القبطان تشغيلها في محادثة جديدة، لأن التطبيق توقّف فجأة مرتين متتاليتين أثناء دورها؛ المحادثة السابقة محفوظة`;
+      case "cs":
+        return `první důstojník ho restartoval v nové konverzaci, protože se aplikace během jeho kola dvakrát po sobě neočekávaně ukončila; ta dřívější zůstává uložena`;
       case "de":
         return `der erste Offizier hat sie in einer neuen Unterhaltung neu gestartet, weil die App zweimal hintereinander unerwartet beendet wurde, während ihr Durchgang lief; die frühere bleibt erhalten`;
       case "es":
@@ -136801,6 +137025,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعاد نائب القبطان تشغيلها في محادثة جديدة، لأن المزوّد ظل يرفض طلباتها بالطريقة نفسها؛ المحادثة السابقة محفوظة`;
+      case "cs":
+        return `první důstojník ho restartoval v nové konverzaci, protože poskytovatel opakovaně stejným způsobem odmítal jeho požadavky; ta dřívější zůstává uložena`;
       case "de":
         return `der erste Offizier hat sie in einer neuen Unterhaltung neu gestartet, weil der Anbieter ihre Anfragen immer wieder auf dieselbe Weise abgelehnt hat; die frühere bleibt erhalten`;
       case "es":
@@ -136834,6 +137060,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حُذفت الأتمتة التي خدمتها هذه المهمة، لذا لم تُحفظ الملاحظات التي قدّمتها`;
+      case "cs":
+        return `Automatizace, které tento úkol sloužil, byla smazána, takže poznámky, které úkol ohlásil, nebyly zachovány`;
       case "de":
         return `Die Automatisierung, für die diese Aufgabe lief, wurde gelöscht, deshalb wurden die berichteten Notizen nicht aufbewahrt`;
       case "es":
@@ -136869,6 +137097,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حُفظت ملاحظات الأتمتة «${rule}» (النسخة ${version2})`;
+      case "cs":
+        return `Uloženy poznámky automatizace „${rule}“ (verze ${version2})`;
       case "de":
         return `Notizen der Automatisierung „${rule}“ gespeichert (Version ${version2})`;
       case "es":
@@ -136904,6 +137134,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأت مراقبة ${name} (التشغيل ${run}).`;
+      case "cs":
+        return `Zahájeno sledování: ${name} (běh ${run}).`;
       case "de":
         return `Beobachtung von ${name} gestartet (Lauf ${run}).`;
       case "es":
@@ -136938,6 +137170,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأت مراقبة التشغيل ${run} (التشغيل ${run}).`;
+      case "cs":
+        return `Zahájeno sledování: Běh ${run} (běh ${run}).`;
       case "de":
         return `Beobachtung von Lauf ${run} gestartet (Lauf ${run}).`;
       case "es":
@@ -136973,6 +137207,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توقفت مراقبة ${name} (التشغيل ${run}).`;
+      case "cs":
+        return `Ukončeno sledování: ${name} (běh ${run}).`;
       case "de":
         return `Beobachtung von ${name} beendet (Lauf ${run}).`;
       case "es":
@@ -137008,6 +137244,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توقفت مراقبة ${name} (التشغيل ${run}): قرأ فرد الطاقم نتيجته.`;
+      case "cs":
+        return `Ukončeno sledování: ${name} (běh ${run}): člen posádky si přečetl jeho výsledek.`;
       case "de":
         return `Beobachtung von ${name} beendet (Lauf ${run}): Das Crewmitglied hat sein Ergebnis gelesen.`;
       case "es":
@@ -137043,6 +137281,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${lead}. أكّد المزوّد ${confirmed}.`;
+      case "cs":
+        return `${lead}. Poskytovatel potvrdil: ${confirmed}.`;
       case "de":
         return `${lead}. Der Anbieter hat ${confirmed} bestätigt.`;
       case "es":
@@ -137077,6 +137317,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سرعة الطاقم: طُلبت ${speed}`;
+      case "cs":
+        return `Rychlost posádky: požadováno ${speed}`;
       case "de":
         return `Crew-Tempo: ${speed} angefordert`;
       case "es":
@@ -137112,6 +137354,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${model}: طُلبت ${speed}`;
+      case "cs":
+        return `${model}: požadováno ${speed}`;
       case "de":
         return `${model}: ${speed} angefordert`;
       case "es":
@@ -137147,6 +137391,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${lead}؛ أُرسلت ${sent}، ولم يؤكدها المزوّد بعد.`;
+      case "cs":
+        return `${lead}; odesláno ${sent}, poskytovatel zatím nepotvrdil.`;
       case "de":
         return `${lead}; ${sent} gesendet, vom Anbieter noch nicht bestätigt.`;
       case "es":
@@ -137182,6 +137428,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${lead}. تُستخدم السرعة القياسية على النموذج والحساب نفسيهما لأن ${reason}.`;
+      case "cs":
+        return `${lead}. Používá se Standard na stejném modelu a účtu, protože ${reason}.`;
       case "de":
         return `${lead}. Die Arbeit nutzt Standard mit demselben Modell und Konto, denn ${reason}.`;
       case "es":
@@ -137218,6 +137466,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${lead}. تُستخدم السرعة القياسية على النموذج والحساب نفسيهما لأن ${reason}. أكّد المزوّد ${confirmed}.`;
+      case "cs":
+        return `${lead}. Používá se Standard na stejném modelu a účtu, protože ${reason}. Poskytovatel potvrdil: ${confirmed}.`;
       case "de":
         return `${lead}. Die Arbeit nutzt Standard mit demselben Modell und Konto, denn ${reason}. Der Anbieter hat ${confirmed} bestätigt.`;
       case "es":
@@ -137252,6 +137502,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأت دون تطبيق توجيهاتك الدائمة: ${why}`;
+      case "cs":
+        return `spuštěn bez uplatnění vašich trvalých zásad: ${why}`;
       case "de":
         return `gestartet, ohne deine dauerhaften Vorgaben anzuwenden: ${why}`;
       case "es":
@@ -137285,6 +137537,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `كان دورها قد انتهى حيث جرى، لكن خبر انتهائه لم يصل قط؛ أُنهي هنا على أنه منقطع`;
+      case "cs":
+        return `jeho kolo už tam, kde běželo, skončilo, ale zpráva o konci nikdy nedorazila; zde ukončeno jako přerušené`;
       case "de":
         return `ihr Durchgang war dort, wo er lief, schon zu Ende, aber dieses Ende kam nie an; hier als unterbrochen beendet`;
       case "es":
@@ -137319,6 +137573,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تنتظر تحديث Infinitary على ${computer}`;
+      case "cs":
+        return `čeká, až se Infinitary na počítači ${computer} aktualizuje`;
       case "de":
         return `wartet darauf, dass Infinitary auf ${computer} aktualisiert wird`;
       case "es":
@@ -137352,6 +137608,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُعيد استخدام نسخة عمل جاهزة`;
+      case "cs":
+        return `byla znovu použita připravená pracovní kopie`;
       case "de":
         return `eine bereitgehaltene Arbeitskopie wurde wiederverwendet`;
       case "es":
@@ -137386,6 +137644,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُعيد استخدام نسخة عمل جاهزة على ${computer}`;
+      case "cs":
+        return `na počítači ${computer} byla znovu použita připravená pracovní kopie`;
       case "de":
         return `eine bereitgehaltene Arbeitskopie wurde auf ${computer} wiederverwendet`;
       case "es":
@@ -137419,6 +137679,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أنهى نائب القبطان دوره دون أن يبدأها`;
+      case "cs":
+        return `váš první důstojník dokončil své kolo, aniž ho spustil`;
       case "de":
         return `dein erster Offizier hat seinen Durchgang beendet, ohne sie zu starten`;
       case "es":
@@ -137452,6 +137714,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ضاع طلب نائب القبطان لها`;
+      case "cs":
+        return `požadavek vašeho prvního důstojníka na jeho spuštění se ztratil`;
       case "de":
         return `die Anfrage deines ersten Offiziers dafür ging verloren`;
       case "es":
@@ -137485,6 +137749,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انقطع دور نائب القبطان`;
+      case "cs":
+        return `kolo vašeho prvního důstojníka se přerušilo`;
       case "de":
         return `der Durchgang deines ersten Offiziers ist abgebrochen`;
       case "es":
@@ -137518,6 +137784,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `فشل دور نائب القبطان`;
+      case "cs":
+        return `kolo vašeho prvního důstojníka selhalo`;
       case "de":
         return `der Durchgang deines ersten Offiziers ist fehlgeschlagen`;
       case "es":
@@ -137551,6 +137819,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `كانت تعمل باشتراك لم يعد Infinitary يقدّمه`;
+      case "cs":
+        return `běžel na předplatném, které Infinitary teď nenabízí`;
       case "de":
         return `sie lief über ein Abo, das Infinitary jetzt nicht mehr anbietet`;
       case "es":
@@ -137584,6 +137854,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُلغيت المهمة أولًا`;
+      case "cs":
+        return `úkol byl nejdřív zrušen`;
       case "de":
         return `die Aufgabe wurde vorher abgebrochen`;
       case "es":
@@ -137617,6 +137889,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `فشلت المهمة أولًا`;
+      case "cs":
+        return `úkol nejdřív selhal`;
       case "de":
         return `die Aufgabe ist vorher fehlgeschlagen`;
       case "es":
@@ -137650,6 +137924,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم تعد المهمة موجودة`;
+      case "cs":
+        return `úkol už neexistuje`;
       case "de":
         return `die Aufgabe gibt es nicht mehr`;
       case "es":
@@ -137683,6 +137959,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعدتَ التحكم في متصفحها`;
+      case "cs":
+        return `ovládání jeho prohlížeče bylo vámi vráceno`;
       case "de":
         return `du hast die Kontrolle über ihren Browser zurückgegeben`;
       case "es":
@@ -137716,6 +137994,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تولّيتَ التحكم في متصفحها`;
+      case "cs":
+        return `ovládání jeho prohlížeče bylo vámi převzato`;
       case "de":
         return `du hast die Kontrolle über ihren Browser übernommen`;
       case "es":
@@ -137751,6 +138031,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نزّل متصفحها ${file} من ${site}`;
+      case "cs":
+        return `jeho prohlížeč stáhl ${file} z webu ${site}`;
       case "de":
         return `ihr Browser hat ${file} von ${site} heruntergeladen`;
       case "es":
@@ -137784,6 +138066,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `طلبت صفحتها ملفًا، ولا يمكنك إرفاق ملف بمتصفح على حاسوب آخر؛ أعِد التحكم ليتمكن فرد طاقمها من إرفاق ملف من نسخة العمل الخاصة بها`;
+      case "cs":
+        return `jeho stránka požádala o soubor, který k prohlížeči na jiném počítači připojit nemůžete; vraťte ovládání a jeho člen posádky může připojit soubor ze své pracovní kopie`;
       case "de":
         return `ihre Seite hat nach einer Datei gefragt, die du einem Browser auf einem anderen Computer nicht anhängen kannst; gib die Kontrolle zurück, dann kann ihr Crewmitglied eine aus ihrer Arbeitskopie anhängen`;
       case "es":
@@ -137817,6 +138101,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توقف متصفحها عن العمل وأُغلق`;
+      case "cs":
+        return `jeho prohlížeč přestal fungovat a byl zavřen`;
       case "de":
         return `ihr Browser funktionierte nicht mehr und wurde geschlossen`;
       case "es":
@@ -137850,6 +138136,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر على متصفحها فتح ملف التعريف المحفوظ، لذا لن يبقى تسجيل الدخول هذا للمهام اللاحقة`;
+      case "cs":
+        return `jeho prohlížeč nemohl otevřít uložený profil, takže toto přihlášení pro pozdější úkoly nezůstane`;
       case "de":
         return `ihr Browser konnte das aufbewahrte Profil nicht öffnen, deshalb bleibt diese Anmeldung für spätere Aufgaben nicht erhalten`;
       case "es":
@@ -137884,6 +138172,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `فتحت متصفحها على ${origin}`;
+      case "cs":
+        return `otevřel svůj prohlížeč na adrese ${origin}`;
       case "de":
         return `hat ihren Browser auf ${origin} geöffnet`;
       case "es":
@@ -137918,6 +138208,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعدتَ فتح متصفحها على ${origin}`;
+      case "cs":
+        return `jeho prohlížeč byl vámi znovu otevřen na adrese ${origin}`;
       case "de":
         return `du hast ihren Browser erneut auf ${origin} geöffnet`;
       case "es":
@@ -137951,6 +138243,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أغلقتَ الصفحة التي فتحتَها في متصفحها`;
+      case "cs":
+        return `vámi otevřená stránka v jeho prohlížeči byla zavřena`;
       case "de":
         return `du hast die Seite geschlossen, die du in ihrem Browser geöffnet hattest`;
       case "es":
@@ -137986,6 +138280,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صوّرت صفحة متصفحها على ${site} بعد أن أعدتَ التحكم: ${reason}`;
+      case "cs":
+        return `pořídil snímek stránky svého prohlížeče na webu ${site} poté, co bylo ovládání vráceno: ${reason}`;
       case "de":
         return `hat ein Bildschirmfoto der Seite ihres Browsers auf ${site} aufgenommen, nachdem du die Kontrolle zurückgegeben hattest: ${reason}`;
       case "es":
@@ -138021,6 +138317,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صوّرت صفحة متصفحها على ${site} أثناء استخدامها تسجيل دخولك المحفوظ: ${reason}`;
+      case "cs":
+        return `pořídil snímek stránky svého prohlížeče na webu ${site}, zatímco používal vaše uložené přihlášení: ${reason}`;
       case "de":
         return `hat ein Bildschirmfoto der Seite ihres Browsers auf ${site} aufgenommen, während der Browser deine gespeicherte Anmeldung nutzte: ${reason}`;
       case "es":
@@ -138055,6 +138353,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `فتحتَ ${path} من مشروعها في متصفحها`;
+      case "cs":
+        return `v jeho prohlížeči byl vámi otevřen soubor ${path} z jeho projektu`;
       case "de":
         return `du hast ${path} aus ihrem Projekt in ihrem Browser geöffnet`;
       case "es":
@@ -138089,6 +138389,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ذكرت أن تسجيل دخولك في ${site} لم يُدخل صفحتها`;
+      case "cs":
+        return `ohlásil, že vaše přihlášení na webu ${site} jeho stránku nepřihlásilo`;
       case "de":
         return `hat gemeldet, dass deine Anmeldung bei ${site} ihre Seite nicht angemeldet hat`;
       case "es":
@@ -138124,6 +138426,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ذكرت أن تسجيل دخولك في ${site} لم يُدخل صفحتها على ${page}`;
+      case "cs":
+        return `ohlásil, že vaše přihlášení na webu ${site} nepřihlásilo jeho stránku ${page}`;
       case "de":
         return `hat gemeldet, dass deine Anmeldung bei ${site} ihre Seite unter ${page} nicht angemeldet hat`;
       case "es":
@@ -138158,6 +138462,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سمحتَ لها باستخدام تسجيل دخولك في ${site}`;
+      case "cs":
+        return `dostal od vás povolení použít vaše přihlášení na webu ${site}`;
       case "de":
         return `du hast sie deine Anmeldung bei ${site} nutzen lassen`;
       case "es":
@@ -138193,6 +138499,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سمحتَ لها باستخدام تسجيل دخولك في ${site} على صفحتها في ${page}`;
+      case "cs":
+        return `dostal od vás povolení použít vaše přihlášení na webu ${site} na své stránce ${page}`;
       case "de":
         return `du hast sie deine Anmeldung bei ${site} auf ihrer Seite unter ${page} nutzen lassen`;
       case "es":
@@ -138227,6 +138535,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُزيل تسجيل دخولك في ${site}، وسجّل متصفحها الخروج منه`;
+      case "cs":
+        return `vaše přihlášení na webu ${site} bylo odebráno a jeho prohlížeč se z něj odhlásil`;
       case "de":
         return `deine Anmeldung bei ${site} wurde entfernt, und ihr Browser hat sich dort abgemeldet`;
       case "es":
@@ -138261,6 +138571,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `استخدمت تسجيل دخولك في ${site}، كما تسمح قاعدتك الخاصة به`;
+      case "cs":
+        return `použil vaše přihlášení na webu ${site}, jak to povoluje vaše pravidlo`;
       case "de":
         return `hat deine Anmeldung bei ${site} genutzt, wie deine Regel dafür es erlaubt`;
       case "es":
@@ -138294,6 +138606,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُزيلت تسجيلات دخولك، وسجّل متصفحها الخروج منها`;
+      case "cs":
+        return `vaše přihlášení byla odebrána a jeho prohlížeč se z nich odhlásil`;
       case "de":
         return `deine Anmeldungen wurden entfernt, und ihr Browser hat sich überall dort abgemeldet`;
       case "es":
@@ -138327,6 +138641,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أوقفتَ متصفحها`;
+      case "cs":
+        return `jeho prohlížeč byl vámi zastaven`;
       case "de":
         return `du hast ihren Browser gestoppt`;
       case "es":
@@ -138361,6 +138677,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توقف متصفحها بعد ${minutes} دقيقة دون استخدام`;
+      case "cs":
+        return `jeho prohlížeč se zastavil po ${minutes} min nečinnosti`;
       case "de":
         return `ihr Browser wurde nach ${minutes} Minuten ohne Nutzung gestoppt`;
       case "es":
@@ -138395,6 +138713,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `طلبت منك تولّي متصفحها على ${site}`;
+      case "cs":
+        return `požádal vás o převzetí svého prohlížeče na webu ${site}`;
       case "de":
         return `hat dich gebeten, ihren Browser auf ${site} zu übernehmen`;
       case "es":
@@ -138429,6 +138749,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سحبت طلبها أن تتولى متصفحها على ${site}`;
+      case "cs":
+        return `stáhl svou žádost o převzetí svého prohlížeče na webu ${site}`;
       case "de":
         return `hat die Bitte zurückgezogen, dass du ihren Browser auf ${site} übernimmst`;
       case "es":
@@ -138462,6 +138784,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُبقيت نسخة العمل - تعذّر حفظ عملها أولًا؛ اختر «تجاهل» لإزالتها`;
+      case "cs":
+        return `pracovní kopie zachována – jeho práci se nepodařilo nejdřív uložit; zahozením ji odstraníte`;
       case "de":
         return `Arbeitskopie behalten – ihre Arbeit ließ sich vorher nicht sichern; Verwerfen entfernt sie`;
       case "es":
@@ -138496,6 +138820,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بقيت نسخة العمل على ${computer} - أُزيل الحاسوب وهو خارج المتناول، لذا يبقى هناك أي عمل لم يُدمج`;
+      case "cs":
+        return `pracovní kopie ponechána na počítači ${computer} – byla odstraněna, když byl mimo dosah, takže nesloučená práce tam zůstává`;
       case "de":
         return `Arbeitskopie auf ${computer} zurückgelassen – der Computer wurde entfernt, während er außer Reichweite war, deshalb bleibt nicht zusammengeführte Arbeit dort`;
       case "es":
@@ -138530,6 +138856,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُزيلت نسخة العمل - بعد حفظ ${saved} أولًا`;
+      case "cs":
+        return `pracovní kopie odstraněna – nejdřív uloženo: ${saved}`;
       case "de":
         return `Arbeitskopie entfernt – ${saved} vorher gesichert`;
       case "es":
@@ -138565,6 +138893,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُزيلت نسخة العمل على ${computer} - بعد حفظ ${saved} هنا أولًا`;
+      case "cs":
+        return `pracovní kopie na počítači ${computer} odstraněna – nejdřív uloženo sem: ${saved}`;
       case "de":
         return `Arbeitskopie auf ${computer} entfernt – ${saved} vorher hier gesichert`;
       case "es":
@@ -138599,6 +138929,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `طلب جعل المسودة جاهزة معلّق: ${problem}`;
+      case "cs":
+        return `Označení konceptu jako připraveného je zadrženo: ${problem}`;
       case "de":
         return `Der Entwurf wird noch nicht als bereit markiert: ${problem}`;
       case "es":
@@ -138632,6 +138964,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ما زال مستضيف المشروع يُظهر طلب السحب مسودة؛ لم يسرِ طلب الجاهزية السابق.`;
+      case "cs":
+        return `Hostitel stále hlásí koncept; dřívější žádost o označení jako připravený se neuplatnila.`;
       case "de":
         return `Der Host meldet weiterhin einen Entwurf; die frühere Anfrage, ihn als bereit zu markieren, wurde nicht angewendet.`;
       case "es":
@@ -138668,6 +139002,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نُسخ ${path} من ${computer} إلى مجلد التسليم الخاص بها (${size})`;
+      case "cs":
+        return `soubor ${path} zkopírován z počítače ${computer} do jeho složky pro předání (${size})`;
       case "de":
         return `${path} von ${computer} in ihren Übergabeordner kopiert (${size})`;
       case "es":
@@ -138702,6 +139038,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `توقف ${connection} ليسأل أولًا، لذا ينتظر بطاقة القبطان.`;
+      case "cs":
+        return `Připojení ${connection} se zastavilo, aby se nejdřív zeptalo, takže čeká na kartu kapitána.`;
       case "de":
         return `${connection} hat angehalten, um vorher zu fragen, deshalb wartet der Aufruf auf die Karte des Kapitäns.`;
       case "es":
@@ -138743,6 +139081,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أجرى نموذج قرارات الاستدعاء ${action} على ${connection} (${method} ${project} ${path}) ضمن العمل الذي سمح به القبطان في البطاقة ${card} من أجل ${words2}؛ ${ended}`;
+      case "cs":
+        return `Model pro rozhodování umístil akci ${action} na připojení ${connection} (${method} ${project} ${path}) v rámci úlohy, kterou kapitán povolil na kartě ${card} pro ${words2}; ${ended}`;
       case "de":
         return `Ein Entscheidungsmodell hat ${action} bei ${connection} (${method} ${project} ${path}) aufgerufen, im Rahmen des Auftrags, den der Kapitän auf Karte ${card} für ${words2} erlaubt hat; ${ended}`;
       case "es":
@@ -138776,6 +139116,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نُفّذ مرة واحدة دون بطاقة.`;
+      case "cs":
+        return `jednou proběhla bez karty.`;
       case "de":
         return `der Aufruf lief einmal ohne Karte.`;
       case "es":
@@ -138809,6 +139151,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `رُفض ولم يُنفَّذ شيء.`;
+      case "cs":
+        return `byla odmítnuta a nic neproběhlo.`;
       case "de":
         return `der Aufruf wurde abgelehnt, und nichts lief.`;
       case "es":
@@ -138842,6 +139186,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُرسل مرة واحدة دون بطاقة ونتيجته غير معروفة؛ ولن يُرسل مرة أخرى.`;
+      case "cs":
+        return `jednou byla odeslána bez karty a její výsledek není znám; znovu se neodešle.`;
       case "de":
         return `der Aufruf wurde einmal ohne Karte gesendet, und sein Ergebnis ist unbekannt; er wird nicht erneut gesendet.`;
       case "es":
@@ -138888,6 +139234,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `${count} إيداعًا لها لم تُدمج بعد`;
           default:
             return `${count} إيداع لها لم يُدمج بعد`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `jeho ${count} commit, který ještě není sloučený`;
+          case "few":
+            return `jeho ${count} commity, které ještě nejsou sloučené`;
+          case "many":
+            return `jeho ${count} commitu, které ještě nejsou sloučené`;
+          default:
+            return `jeho ${count} commitů, které ještě nejsou sloučené`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -139010,6 +139367,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
           default:
             return `${count} إيداع لها لم يُدمج بعد وتعديلاتها غير المودَعة`;
         }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `jeho ${count} commit, který ještě není sloučený, a necommitnuté úpravy`;
+          case "few":
+            return `jeho ${count} commity, které ještě nejsou sloučené, a necommitnuté úpravy`;
+          case "many":
+            return `jeho ${count} commitu, které ještě nejsou sloučené, a necommitnuté úpravy`;
+          default:
+            return `jeho ${count} commitů, které ještě nejsou sloučené, a necommitnuté úpravy`;
+        }
       case "de":
         switch (pluralCategory(input2.count)) {
           case "one":
@@ -139117,6 +139485,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعديلاتها غير المودَعة`;
+      case "cs":
+        return `jeho necommitnuté úpravy`;
       case "de":
         return `ihre nicht übernommenen Änderungen`;
       case "es":
@@ -139150,6 +139520,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `عملها`;
+      case "cs":
+        return `jeho práce`;
       case "de":
         return `ihre Arbeit`;
       case "es":
@@ -139185,6 +139557,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تتجاوز كلماتك ${holds} طوال ما تبقّى من هذه المهمة: «${words2}»`;
+      case "cs":
+        return `Vaše slova po zbytek tohoto úkolu propouštějí: ${holds} – „${words2}“`;
       case "de":
         return `Wegen deiner Worte halten diese Punkte die Aufgabe für den Rest ihrer Laufzeit nicht mehr zurück: ${holds}. Sie lauten: „${words2}“`;
       case "es":
@@ -139220,6 +139594,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تتجاوز كلماتك ${holds} في هذه النسخة: «${words2}»`;
+      case "cs":
+        return `Vaše slova pro tuto verzi propouštějí: ${holds} – „${words2}“`;
       case "de":
         return `Wegen deiner Worte halten diese Punkte diese Version nicht mehr zurück: ${holds}. Sie lauten: „${words2}“`;
       case "es":
@@ -139254,6 +139630,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سحبتَ كلماتك بشأن ${holds}: صارت تُعلّق المهمة من جديد.`;
+      case "cs":
+        return `Vaše slova byla vzata zpět: ${holds} – znovu platí.`;
       case "de":
         return `Du hast deine Worte zurückgenommen, daher halten diese Punkte die Aufgabe wieder zurück: ${holds}.`;
       case "es":
@@ -139288,6 +139666,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سأل البرنامج: ${prompt}`;
+      case "cs":
+        return `dotaz: ${prompt}`;
       case "de":
         return `gefragt: ${prompt}`;
       case "es":
@@ -139322,6 +139702,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `عُلّق البرنامج عند حدّه البالغ ${bound} من الأجزاء`;
+      case "cs":
+        return `zadržen na své mezi – části: ${bound}`;
       case "de":
         return `an ihrer Obergrenze von ${bound} Teilen zurückgehalten`;
       case "es":
@@ -139357,6 +139739,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `وافق التطبيق على دمج ${change} عند ${head2}، لأن هذه المهمة تدمج تلقائيًا.`;
+      case "cs":
+        return `Aplikace schválila sloučení změny ${change} ve verzi ${head2}, protože se tento úkol slučuje sám.`;
       case "de":
         return `Die App hat das Zusammenführen von ${change} bei ${head2} bestätigt, weil diese Aufgabe selbst zusammenführt.`;
       case "es":
@@ -139393,6 +139777,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `وافق التطبيق على دمج ${change} عند ${head2}، لأن هذه المهمة تدمج تلقائيًا. ويمضي مستقلًا إلى جانب الموافقة على دمج ${other}.`;
+      case "cs":
+        return `Aplikace schválila sloučení změny ${change} ve verzi ${head2}, protože se tento úkol slučuje sám. Pokračuje sám vedle schválení změny ${other}.`;
       case "de":
         return `Die App hat das Zusammenführen von ${change} bei ${head2} bestätigt, weil diese Aufgabe selbst zusammenführt. Das Zusammenführen geht eigenständig voran, neben der Bestätigung von ${other}.`;
       case "es":
@@ -139428,6 +139814,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `وافق القبطان على دمج ${change} عند ${head2}.`;
+      case "cs":
+        return `Kapitán schválil sloučení změny ${change} ve verzi ${head2}.`;
       case "de":
         return `Der Kapitän hat das Zusammenführen von ${change} bei ${head2} bestätigt.`;
       case "es":
@@ -139464,6 +139852,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `وافق القبطان على دمج ${change} عند ${head2}. ويمضي مستقلًا إلى جانب الموافقة على دمج ${other}.`;
+      case "cs":
+        return `Kapitán schválil sloučení změny ${change} ve verzi ${head2}. Pokračuje sám vedle schválení změny ${other}.`;
       case "de":
         return `Der Kapitän hat das Zusammenführen von ${change} bei ${head2} bestätigt. Das Zusammenführen geht eigenständig voran, neben der Bestätigung von ${other}.`;
       case "es":
@@ -139498,6 +139888,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     const source = input2.source;
     switch (currentLanguage()) {
       case "ar":
+        return `${source} (${head2})`;
+      case "cs":
         return `${source} (${head2})`;
       case "de":
         return `${source} (${head2})`;
@@ -139535,6 +139927,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${source} (${head2}). ويمضي مستقلًا إلى جانب الموافقة على دمج ${other}.`;
+      case "cs":
+        return `${source} (${head2}) Pokračuje sám vedle schválení změny ${other}.`;
       case "de":
         return `${source} (${head2}). Das Zusammenführen geht eigenständig voran, neben der Bestätigung von ${other}.`;
       case "es":
@@ -139568,6 +139962,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `التغيير الذي تعارض معه هذا التغيير غادر دفعته، لذا يعود هذا التغيير إلى الصف بالنسخة الموافَق عليها.`;
+      case "cs":
+        return `Změna, se kterou se tato střetla, opustila svou dávku, takže se tato změna vrací do fronty ve schválené verzi.`;
       case "de":
         return `Die Änderung, mit der diese kollidiert hat, hat ihr Bündel verlassen, deshalb reiht sich diese Änderung mit der bestätigten Version wieder ein.`;
       case "es":
@@ -139601,6 +139997,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج التغيير الذي تعارض معه هذا التغيير مع دفعته، لذا يمكن الآن تحديث هذا التغيير بآخر التغييرات في الفرع الهدف.`;
+      case "cs":
+        return `Změna, se kterou se tato střetla, byla sloučena se svou dávkou, takže tuto změnu teď lze aktualizovat podle větve, do které míří práce.`;
       case "de":
         return `Die Änderung, mit der diese kollidiert hat, wurde mit ihrem Bündel zusammengeführt, deshalb kann diese Änderung jetzt mit dem Ziel-Branch auf den neuesten Stand gebracht werden.`;
       case "es":
@@ -139635,6 +140033,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعلنت تغيير هذه المهمة تصحيحًا للدفعة المعلّقة: ${evidence}`;
+      case "cs":
+        return `Změna tohoto úkolu byla prohlášena za opravu zadržené dávky: ${evidence}`;
       case "de":
         return `Die Änderung dieser Aufgabe als Korrektur des angehaltenen Bündels erklärt: ${evidence}`;
       case "es":
@@ -139669,6 +140069,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سحبت من الدفعة المعلّقة إعلان تغيير هذه المهمة تصحيحًا لها: ${evidence}`;
+      case "cs":
+        return `Prohlášení změny tohoto úkolu za opravu zadržené dávky bylo staženo: ${evidence}`;
       case "de":
         return `Die Erklärung der Änderung dieser Aufgabe als Korrektur des angehaltenen Bündels zurückgezogen: ${evidence}`;
       case "es":
@@ -139703,6 +140105,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تكوّنت دفعة جديدة من دون هذا التغيير. ${note}. لا تحمل أي دفعة هذا التغيير حتى يعود تغيير تلك المهمة إلى الصف أو تُغلق تلك المهمة.`;
+      case "cs":
+        return `Bez této změny vznikla nová dávka. ${note}. Žádná dávka tuto změnu neponese, dokud se změna onoho úkolu nevrátí do fronty nebo se onen úkol neuzavře.`;
       case "de":
         return `Ein neues Bündel wurde ohne diese Änderung gebildet. ${note}. Kein Bündel nimmt diese Änderung mit, bis die Änderung jener Aufgabe wieder eingereiht ist oder jene Aufgabe geschlossen wird.`;
       case "es":
@@ -139737,6 +140141,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `استُبعد هذا التغيير من دفعته لأن ${reason}. المطلوب تحديث الفرع بآخر التغييرات وعرض نسخة جديدة؛ أما التغييرات الأخرى فمضت.`;
+      case "cs":
+        return `Tato změna byla vynechána ze své dávky, protože ${reason}. Aktualizujte větev a ukažte novou verzi; ostatní změny pokračovaly.`;
       case "de":
         return `Diese Änderung wurde aus ihrem Bündel herausgenommen: ${reason}. Bring den Branch auf den neuesten Stand und zeig eine neue Version; die anderen Änderungen sind weitergegangen.`;
       case "es":
@@ -139771,6 +140177,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `استُبعد هذا التغيير من دفعته لأن ${reason}. لا يمكن فعل شيء بعد، لأن الفرع الهدف لا يحوي ذلك التغيير: يمضي دمجه حالما تُدمج تلك الدفعة أو يغادرها ذلك التغيير.`;
+      case "cs":
+        return `Tato změna byla vynechána ze své dávky, protože ${reason}. Zatím nelze nic udělat, protože větev, do které míří práce, tuto změnu neobsahuje: její sloučení pokračuje, jakmile se ta dávka sloučí nebo ji ta změna opustí.`;
       case "de":
         return `Diese Änderung wurde aus ihrem Bündel herausgenommen: ${reason}. Noch lässt sich nichts tun, da der Ziel-Branch jene Änderung noch nicht enthält: Ihr Zusammenführen geht weiter, sobald jenes Bündel zusammengeführt ist oder jene Änderung es verlässt.`;
       case "es":
@@ -139806,6 +140214,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `يتعارض هذا التغيير مع الدفعة المفتوحة: ${reason}. طُلب من فرد طاقمه إعادة بنائه الآن على نسخة الدفعة ${head2}، ليدخل الصف مباشرة خلف تغييرات تلك الدفعة.`;
+      case "cs":
+        return `Tato změna se střetává s otevřenou dávkou: ${reason}. Její člen posádky dostal pokyn, aby ji teď znovu sestavil na verzi dávky ${head2}, takže se zařadí do fronty hned za změny té dávky.`;
       case "de":
         return `Diese Änderung kollidiert mit dem offenen Bündel: ${reason}. Ihr Crewmitglied wurde angewiesen, sie jetzt auf der Version ${head2} des Bündels neu zu bauen, damit sie sich direkt hinter den Änderungen dieses Bündels einreiht.`;
       case "es":
@@ -139841,6 +140251,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ينتظر هذا التغيير في الصف الدفعة التالية، لكن ${reason}. طُلب من فرد طاقمه تحديثه الآن بآخر التغييرات في الفرع الهدف عند ${head2}.`;
+      case "cs":
+        return `Tato změna čeká ve frontě na další dávku, ale ${reason}. Její člen posádky dostal pokyn, aby ji teď aktualizoval podle větve, do které míří práce, ve verzi ${head2}.`;
       case "de":
         return `Diese Änderung wartet in der Reihe auf das nächste Bündel, aber ${reason}. Ihr Crewmitglied wurde angewiesen, sie jetzt mit dem Ziel-Branch bei ${head2} auf den neuesten Stand zu bringen.`;
       case "es":
@@ -139876,6 +140288,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `يتعارض هذا التغيير مع التغييرات المنتظرة قبله للدفعة التالية: ${reason}. طُلب من فرد طاقمه إعادة بنائه الآن على ${head2}، وهي نسخة تجريبية من الدفعة التالية، ليدخل الصف مباشرة خلفها.`;
+      case "cs":
+        return `Tato změna se střetává se změnami, které na další dávku čekají před ní: ${reason}. Její člen posádky dostal pokyn, aby ji teď znovu sestavil na ${head2}, zkušební verzi další dávky, takže se zařadí do fronty hned za ně.`;
       case "de":
         return `Diese Änderung kollidiert mit den Änderungen, die vor ihr auf das nächste Bündel warten: ${reason}. Ihr Crewmitglied wurde angewiesen, sie jetzt auf ${head2} neu zu bauen, einer Probeversion des nächsten Bündels, damit sie sich direkt hinter ihnen einreiht.`;
       case "es":
@@ -139923,6 +140337,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `أرجعت ${count} تغييرًا من الدفعة المعلّقة: ${evidence}`;
           default:
             return `أرجعت ${count} تغيير من الدفعة المعلّقة: ${evidence}`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `Ze zadržené dávky byla vrácena jedna změna: ${evidence}`;
+          case "few":
+            return `Ze zadržené dávky byly vráceny ${count} změny: ${evidence}`;
+          case "many":
+            return `Ze zadržené dávky bylo vráceno ${count} změny: ${evidence}`;
+          default:
+            return `Ze zadržené dávky bylo vráceno ${count} změn: ${evidence}`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -140046,6 +140471,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
           default:
             return `أرجعت ${count} تغيير من الدفعة المعلّقة وأعلنت تغيير هذه المهمة تصحيحًا لها: ${evidence}`;
         }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `Ze zadržené dávky byla vrácena jedna změna a změna tohoto úkolu byla prohlášena za opravu dávky: ${evidence}`;
+          case "few":
+            return `Ze zadržené dávky byly vráceny ${count} změny a změna tohoto úkolu byla prohlášena za opravu dávky: ${evidence}`;
+          case "many":
+            return `Ze zadržené dávky bylo vráceno ${count} změny a změna tohoto úkolu byla prohlášena za opravu dávky: ${evidence}`;
+          default:
+            return `Ze zadržené dávky bylo vráceno ${count} změn a změna tohoto úkolu byla prohlášena za opravu dávky: ${evidence}`;
+        }
       case "de":
         switch (pluralCategory(input2.count)) {
           case "one":
@@ -140154,6 +140590,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُرجع هذا التغيير من دفعته: ${reason}`;
+      case "cs":
+        return `Tato změna byla vrácena ze své dávky: ${reason}`;
       case "de":
         return `Diese Änderung wurde aus ihrem Bündel zurückgeschickt: ${reason}`;
       case "es":
@@ -140189,6 +140627,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم تبدأ فحوصات ${label} مع هذا التصحيح: ${reason}. لم يُدفع شيء، وتبقى الدفعة معلّقة عند نسختها.`;
+      case "cs":
+        return `Kontroly pro ${label} se s touto opravou nespustily: ${reason}. Nic nebylo pushnuto a dávka zůstává zadržena ve své verzi.`;
       case "de":
         return `Die Überprüfungen von ${label} sind mit dieser Korrektur nicht gestartet: ${reason}. Nichts wurde gepusht, und das Bündel bleibt bei seiner Version angehalten.`;
       case "es":
@@ -140223,6 +140663,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعمل فحوصات ${label} الآن مع هذا التصحيح، قبل الموافقة عليه. إذا وُوفق عليه بهذه النسخة بعد نجاحها، تُدمج الدفعة كما هي، دون إعادة تجميع أي شيء.`;
+      case "cs":
+        return `Kontroly pro ${label} teď běží s touto opravou, ještě před jejím schválením. Pokud bude v této verzi schválena, jakmile projdou, dávka se sloučí tak, jak je, a nic se znovu nekombinuje.`;
       case "de":
         return `Die Überprüfungen von ${label} laufen jetzt mit dieser Korrektur, bevor sie bestätigt ist. Sind sie erfolgreich und wird die Korrektur in dieser Version bestätigt, wird das Bündel so zusammengeführt, wie es ist, ohne dass etwas neu kombiniert wird.`;
       case "es":
@@ -140257,6 +140699,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نقرة الدمج المحفوظة لـ «${title}» سبقت هذه النسخة ولا تذكر أي نسخة موافَق عليها، لذا تعذّر نقلها إلى هذه النسخة. يعرض فرد طاقمها بطاقة الدمج من جديد بعد نجاح الفحوصات.`;
+      case "cs":
+        return `Zachované kliknutí na sloučení pro „${title}“ proběhlo před touto verzí a neuvádí žádnou schválenou verzi, takže ho nešlo přenést dál. Jeho člen posádky znovu zobrazí svou kartu sloučení, jakmile kontroly projdou.`;
       case "de":
         return `Der vorgemerkte Klick zum Zusammenführen für „${title}“ wurde vor dieser Version gemacht und nennt keine bestätigte Version, deshalb konnte er nicht übernommen werden. Ihr Crewmitglied zeigt ihre Karte zum Zusammenführen erneut, sobald die Überprüfungen erfolgreich sind.`;
       case "es":
@@ -140291,6 +140735,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر إغلاق طلب السحب: ${error2}`;
+      case "cs":
+        return `Nepodařilo se uzavřít PR: ${error2}`;
       case "de":
         return `PR konnte nicht geschlossen werden: ${error2}`;
       case "es":
@@ -140325,6 +140771,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر إغلاق طلب السحب الخاص بها: ${error2}`;
+      case "cs":
+        return `Nepodařilo se uzavřít jeho PR: ${error2}`;
       case "de":
         return `Ihr PR konnte nicht geschlossen werden: ${error2}`;
       case "es":
@@ -140359,6 +140807,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُغلق طلب السحب ${changes}.`;
+      case "cs":
+        return `Uzavřen PR ${changes}.`;
       case "de":
         return `PR ${changes} geschlossen.`;
       case "es":
@@ -140394,6 +140844,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُغلق طلب السحب ${changes}. ${url}`;
+      case "cs":
+        return `Uzavřen PR ${changes}. ${url}`;
       case "de":
         return `PR ${changes} geschlossen. ${url}`;
       case "es":
@@ -140429,6 +140881,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُغلق طلب السحب ${changes} على ${place}.`;
+      case "cs":
+        return `Uzavřen PR ${changes} ve službě ${place}.`;
       case "de":
         return `PR ${changes} auf ${place} geschlossen.`;
       case "es":
@@ -140465,6 +140919,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُغلق طلب السحب ${changes} على ${place}. ${url}`;
+      case "cs":
+        return `Uzavřen PR ${changes} ve službě ${place}. ${url}`;
       case "de":
         return `PR ${changes} auf ${place} geschlossen. ${url}`;
       case "es":
@@ -140498,6 +140954,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حُذف الفرع المدفوع.`;
+      case "cs":
+        return `Pushnutá větev byla smazána.`;
       case "de":
         return `Den gepushten Branch gelöscht.`;
       case "es":
@@ -140532,6 +140990,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حُذف الفرع المدفوع على ${place}.`;
+      case "cs":
+        return `Pushnutá větev ve službě ${place} byla smazána.`;
       case "de":
         return `Den gepushten Branch auf ${place} gelöscht.`;
       case "es":
@@ -140568,6 +141028,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يستطع دمج آخر، ${key}، تحديث المجلد بآخر التغييرات هو أيضًا: ${why}. يجب أن يبلغ المجلد الآن ${reach}.`;
+      case "cs":
+        return `Ani jiné sloučení, ${key}, nedokázalo složku aktualizovat: ${why}. Složka teď musí dosáhnout: ${reach}.`;
       case "de":
         return `Ein anderes Zusammenführen, ${key}, konnte den Ordner ebenfalls nicht auf den neuesten Stand bringen: ${why}. Der Ordner muss jetzt ${reach} erreichen.`;
       case "es":
@@ -140605,6 +141067,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يستطع دمج آخر، ${key}، تحديث المجلد بآخر التغييرات هو أيضًا: ${why} (${fetch}). يجب أن يبلغ المجلد الآن ${reach}.`;
+      case "cs":
+        return `Ani jiné sloučení, ${key}, nedokázalo složku aktualizovat: ${why} (${fetch}). Složka teď musí dosáhnout: ${reach}.`;
       case "de":
         return `Ein anderes Zusammenführen, ${key}, konnte den Ordner ebenfalls nicht auf den neuesten Stand bringen: ${why} (${fetch}). Der Ordner muss jetzt ${reach} erreichen.`;
       case "es":
@@ -140643,6 +141107,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يستطع دمج آخر، ${key}، تحديث المجلد بآخر التغييرات هو أيضًا: ${why} (${fetch}) (${status}). يجب أن يبلغ المجلد الآن ${reach}.`;
+      case "cs":
+        return `Ani jiné sloučení, ${key}, nedokázalo složku aktualizovat: ${why} (${fetch}) (${status}). Složka teď musí dosáhnout: ${reach}.`;
       case "de":
         return `Ein anderes Zusammenführen, ${key}, konnte den Ordner ebenfalls nicht auf den neuesten Stand bringen: ${why} (${fetch}) (${status}). Der Ordner muss jetzt ${reach} erreichen.`;
       case "es":
@@ -140680,6 +141146,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يستطع دمج آخر، ${key}، تحديث المجلد بآخر التغييرات هو أيضًا: ${why} (${status}). يجب أن يبلغ المجلد الآن ${reach}.`;
+      case "cs":
+        return `Ani jiné sloučení, ${key}, nedokázalo složku aktualizovat: ${why} (${status}). Složka teď musí dosáhnout: ${reach}.`;
       case "de":
         return `Ein anderes Zusammenführen, ${key}, konnte den Ordner ebenfalls nicht auf den neuesten Stand bringen: ${why} (${status}). Der Ordner muss jetzt ${reach} erreichen.`;
       case "es":
@@ -140714,6 +141182,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `عاد مجلد المشروع: نظيف، وعلى ${branch}، ومطابق لـ ${branch} على origin.`;
+      case "cs":
+        return `Složka projektu je zpět v pořádku: čistá, na větvi ${branch} a na stejné úrovni jako ${branch} na originu.`;
       case "de":
         return `Der Ordner des Projekts ist zurück: sauber, auf ${branch} und gleichauf mit ${branch} von origin.`;
       case "es":
@@ -140748,6 +141218,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `عند بدء التطبيق، كان المجلد لا يزال متأخرًا عن مستضيف المشروع: ${why}.`;
+      case "cs":
+        return `Při spuštění aplikace byla složka stále pozadu za tím, kde projekt sídlí: ${why}.`;
       case "de":
         return `Beim Start der App lag der Ordner noch hinter dem Stand dort, wo das Projekt liegt: ${why}.`;
       case "es":
@@ -140781,6 +141253,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تغيّر أثناء تحديثه بآخر التغييرات`;
+      case "cs":
+        return `během aktualizace se změnila`;
       case "de":
         return `Er hat sich geändert, während er auf den neuesten Stand gebracht wurde`;
       case "es":
@@ -140814,6 +141288,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ليس على أي فرع`;
+      case "cs":
+        return `není na žádné větvi`;
       case "de":
         return `Er ist auf keinem Branch`;
       case "es":
@@ -140847,6 +141323,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `فيه تعديلات غير مودَعة`;
+      case "cs":
+        return `obsahuje úpravy, které nejsou commitnuté`;
       case "de":
         return `Er hat nicht übernommene Änderungen`;
       case "es":
@@ -140880,6 +141358,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `في الفرع الهدف إيداعات غير موجودة حيث يُستضاف المشروع`;
+      case "cs":
+        return `větev, do které míří práce, má commity, které nejsou tam, kde projekt sídlí`;
       case "de":
         return `Der Ziel-Branch hat Commits, die dort fehlen, wo das Projekt liegt`;
       case "es":
@@ -140913,6 +141393,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `رفض git تقديم الفرع الهدف إلى الأمام`;
+      case "cs":
+        return `git odmítl posunout větev, do které míří práce, dopředu`;
       case "de":
         return `git hat sich geweigert, den Ziel-Branch vorzurücken`;
       case "es":
@@ -140946,6 +141428,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `فشل الجلب من مستضيف المشروع أو انتهت مهلته`;
+      case "cs":
+        return `stažení z místa, kde projekt sídlí, selhalo nebo vypršel jeho časový limit`;
       case "de":
         return `Das Abrufen von dort, wo das Projekt liegt, ist fehlgeschlagen oder hat zu lange gedauert`;
       case "es":
@@ -140979,6 +141463,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `غير موجود`;
+      case "cs":
+        return `chybí`;
       case "de":
         return `Er fehlt`;
       case "es":
@@ -141012,6 +141498,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لا يحدد مستضيف المشروع فرعه الافتراضي`;
+      case "cs":
+        return `místo, kde projekt sídlí, neuvádí svou výchozí větev`;
       case "de":
         return `Dort, wo das Projekt liegt, ist kein Standardbranch genannt`;
       case "es":
@@ -141045,6 +141533,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لا يعرف أين يُستضاف المشروع`;
+      case "cs":
+        return `neví, kde projekt sídlí`;
       case "de":
         return `Er weiß nicht, wo das Projekt liegt`;
       case "es":
@@ -141078,6 +141568,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّرت قراءة الفرع الهدف من مستضيف المشروع`;
+      case "cs":
+        return `větev, do které míří práce, se nepodařilo načíst z místa, kde projekt sídlí`;
       case "de":
         return `Der Ziel-Branch ließ sich nicht von dort lesen, wo das Projekt liegt`;
       case "es":
@@ -141111,6 +141603,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `على فرع غير الفرع الهدف`;
+      case "cs":
+        return `je na jiné větvi než na té, do které míří práce`;
       case "de":
         return `Er ist auf einem anderen Branch als dem Ziel-Branch`;
       case "es":
@@ -141144,6 +141638,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر على git قراءته`;
+      case "cs":
+        return `git ji nedokázal přečíst`;
       case "de":
         return `git konnte ihn nicht lesen`;
       case "es":
@@ -141178,6 +141674,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج، لكن مجلد مشروعك لم يُحدَّث بآخر التغييرات: ${why}.`;
+      case "cs":
+        return `Sloučeno, ale složka vašeho projektu nebyla aktualizována: ${why}.`;
       case "de":
         return `Zusammengeführt, aber der Ordner deines Projekts wurde nicht auf den neuesten Stand gebracht: ${why}.`;
       case "es":
@@ -141214,6 +141712,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج، لكن مجلد مشروعك لم يُحدَّث بآخر التغييرات: ${why}. بدأ Infinitary المهمة ${key} «${title}» للقيام بذلك.`;
+      case "cs":
+        return `Sloučeno, ale složka vašeho projektu nebyla aktualizována: ${why}. Infinitary to spustilo jako úkol ${key} „${title}“.`;
       case "de":
         return `Zusammengeführt, aber der Ordner deines Projekts wurde nicht auf den neuesten Stand gebracht: ${why}. Infinitary hat ${key} „${title}“ gestartet, um das zu erledigen.`;
       case "es":
@@ -141250,6 +141750,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج، لكن مجلد مشروعك لم يُحدَّث بآخر التغييرات: ${why}. تقوم ${key} «${title}» بذلك بالفعل.`;
+      case "cs":
+        return `Sloučeno, ale složka vašeho projektu nebyla aktualizována: ${why}. Úkol ${key} „${title}“ na tom už pracuje.`;
       case "de":
         return `Zusammengeführt, aber der Ordner deines Projekts wurde nicht auf den neuesten Stand gebracht: ${why}. ${key} „${title}“ kümmert sich bereits darum.`;
       case "es":
@@ -141284,6 +141786,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `المجلد ${path} مفقود الآن: أعِده بدلًا من ذلك. اعرف سبب فقده، ولا تستنسخه من جديد في المسار نفسه إلا إذا كان قد حُذف وكان للمشروع عنوان حيث يُستضاف؛ وإلا فاسأل القبطان في بطاقة.`;
+      case "cs":
+        return `Složka ${path} teď chybí: místo toho ji obnovte. Zjistěte, proč chybí, a znovu ji naklonujte do stejné cesty, jen pokud byla smazána a projekt má adresu, kde sídlí; jinak se zeptejte kapitána na kartě.`;
       case "de":
         return `Der Ordner ${path} fehlt jetzt: Bring ihn stattdessen zurück. Finde heraus, warum er fehlt. Nur wenn er gelöscht wurde und das Projekt eine Adresse hat, unter der es liegt, klonst du ihn erneut in denselben Pfad; sonst frag den Kapitän auf einer Karte.`;
       case "es":
@@ -141318,6 +141822,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${branch} على origin`;
+      case "cs":
+        return `větev ${branch} na originu`;
       case "de":
         return `${branch} von origin`;
       case "es":
@@ -141351,6 +141857,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `الفرع الهدف على origin`;
+      case "cs":
+        return `větev, do které míří práce, na originu`;
       case "de":
         return `den Ziel-Branch von origin`;
       case "es":
@@ -141386,6 +141894,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `مجلد المشروع محدَّث بآخر التغييرات: نظيف، وعلى ${branch}، وعند ${commit} أو بعده.`;
+      case "cs":
+        return `Složka projektu je aktuální: čistá, na větvi ${branch} a na commitu ${commit} nebo za ním.`;
       case "de":
         return `Der Ordner des Projekts ist auf dem neuesten Stand: sauber, auf ${branch} und bei oder nach ${commit}.`;
       case "es":
@@ -141420,6 +141930,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `مجلد المشروع محدَّث بآخر التغييرات: نظيف، وعلى ${branch}، وعند ${branch} على origin أو بعده.`;
+      case "cs":
+        return `Složka projektu je aktuální: čistá, na větvi ${branch} a na úrovni větve ${branch} na originu nebo za ní.`;
       case "de":
         return `Der Ordner des Projekts ist auf dem neuesten Stand: sauber, auf ${branch} und bei oder nach ${branch} von origin.`;
       case "es":
@@ -141454,6 +141966,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تُبقي إرشادات القبطان (العلامة ${mark}) قرار الدمج المحفوظ معلّقًا حتى يعلن فرد طاقمها أثرها.`;
+      case "cs":
+        return `Usměrnění od kapitána (značka ${mark}) zadržuje zachované sloučení, dokud jeho člen posádky neuvede jeho dopad.`;
       case "de":
         return `Die Hinweise des Kapitäns (Markierung ${mark}) halten das vorgemerkte Zusammenführen zurück, bis ihr Crewmitglied ihre Auswirkung erklärt.`;
       case "es":
@@ -141488,6 +142002,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعلن فرد طاقمها أن إرشادات القبطان حتى العلامة ${mark} تُبقي العمل الموافَق عليه كما كان.`;
+      case "cs":
+        return `Jeho člen posádky uvedl, že usměrnění od kapitána až po značku ${mark} ponechává schválenou práci tak, jak byla.`;
       case "de":
         return `Ihr Crewmitglied hat erklärt, dass die Hinweise des Kapitäns bis Markierung ${mark} die bestätigte Arbeit unverändert lassen.`;
       case "es":
@@ -141523,6 +142039,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `عادت إرشادات القبطان التي وُضعت جانبًا إلى مسار المهمة (العلامات ${from}-${to}): ينتظر قرار الدمج المحفوظ حتى يعلن فرد طاقمها أثرها.`;
+      case "cs":
+        return `Odložené usměrnění od kapitána se vrátilo do fronty úkolu (značky ${from}–${to}): zachované sloučení čeká, dokud je jeho člen posádky neuvede.`;
       case "de":
         return `Die zurückgestellten Hinweise des Kapitäns sind wieder in der Warteschlange der Aufgabe (Markierungen ${from}–${to}): Das vorgemerkte Zusammenführen wartet, bis ihr Crewmitglied deren Auswirkung erklärt.`;
       case "es":
@@ -141557,6 +142075,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم تصل إرشادات القبطان (العلامة ${mark}) إلى فرد طاقمها قط: ينتظر قرار الدمج المحفوظ حتى يعيدها نائب القبطان إلى مسار المهمة.`;
+      case "cs":
+        return `Usměrnění od kapitána (značka ${mark}) se k jeho členovi posádky nikdy nedostalo: zachované sloučení čeká, dokud ho první důstojník nevrátí do fronty úkolu.`;
       case "de":
         return `Die Hinweise des Kapitäns (Markierung ${mark}) haben ihr Crewmitglied nie erreicht: Das vorgemerkte Zusammenführen wartet, bis der erste Offizier sie wieder in die Warteschlange der Aufgabe stellt.`;
       case "es":
@@ -141590,6 +142110,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `فرعها المدفوع`;
+      case "cs":
+        return `jeho pushnutá větev`;
       case "de":
         return `ihrem gepushten Branch`;
       case "es":
@@ -141624,6 +142146,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صارت موافقة التطبيق المحفوظة على الدمج تشمل ${head2}: وجد تقييم مستقل أن الإصلاح أبقى العمل الموافَق عليه كما كان.`;
+      case "cs":
+        return `Zachované schválení sloučení od aplikace teď pokrývá verzi ${head2}: nezávislé posouzení zjistilo, že oprava ponechala schválenou práci tak, jak byla.`;
       case "de":
         return `Die vorgemerkte Bestätigung der App zum Zusammenführen gilt jetzt auch für ${head2}: Eine unabhängige Bewertung hat ergeben, dass die Reparatur die bestätigte Arbeit unverändert gelassen hat.`;
       case "es":
@@ -141658,6 +142182,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صارت موافقة القبطان المحفوظة على الدمج تشمل ${head2}: وجد تقييم مستقل أن الإصلاح أبقى العمل الموافَق عليه كما كان.`;
+      case "cs":
+        return `Zachované schválení sloučení od kapitána teď pokrývá verzi ${head2}: nezávislé posouzení zjistilo, že oprava ponechala schválenou práci tak, jak byla.`;
       case "de":
         return `Die vorgemerkte Bestätigung des Kapitäns zum Zusammenführen gilt jetzt auch für ${head2}: Eine unabhängige Bewertung hat ergeben, dass die Reparatur die bestätigte Arbeit unverändert gelassen hat.`;
       case "es":
@@ -141692,6 +142218,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صارت موافقة التطبيق المحفوظة على الدمج وفق توجيه دائم تشمل ${head2}: وجد تقييم مستقل أن الإصلاح أبقى العمل الموافَق عليه كما كان.`;
+      case "cs":
+        return `Zachované schválení sloučení od aplikace podle trvalé zásady teď pokrývá verzi ${head2}: nezávislé posouzení zjistilo, že oprava ponechala schválenou práci tak, jak byla.`;
       case "de":
         return `Die vorgemerkte Bestätigung zum Zusammenführen, die die App gemäß einer dauerhaften Vorgabe erteilt hat, gilt jetzt auch für ${head2}: Eine unabhängige Bewertung hat ergeben, dass die Reparatur die bestätigte Arbeit unverändert gelassen hat.`;
       case "es":
@@ -141726,6 +142254,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صارت موافقة التطبيق المحفوظة على الدمج تشمل ${head2}: أعلن فرد طاقمها أن الإصلاح يُبقي العمل الموافَق عليه كما كان، وتحقق مستضيف المشروع من تسلسل نسخه.`;
+      case "cs":
+        return `Zachované schválení sloučení od aplikace teď pokrývá verzi ${head2}: jeho člen posádky uvedl, že oprava ponechává schválenou práci tak, jak byla, a hostitel ověřil její původ.`;
       case "de":
         return `Die vorgemerkte Bestätigung der App zum Zusammenführen gilt jetzt auch für ${head2}: Ihr Crewmitglied hat erklärt, dass die Reparatur die bestätigte Arbeit unverändert lässt, und der Host hat ihre Abstammung geprüft.`;
       case "es":
@@ -141760,6 +142290,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صارت موافقة القبطان المحفوظة على الدمج تشمل ${head2}: أعلن فرد طاقمها أن الإصلاح يُبقي العمل الموافَق عليه كما كان، وتحقق مستضيف المشروع من تسلسل نسخه.`;
+      case "cs":
+        return `Zachované schválení sloučení od kapitána teď pokrývá verzi ${head2}: jeho člen posádky uvedl, že oprava ponechává schválenou práci tak, jak byla, a hostitel ověřil její původ.`;
       case "de":
         return `Die vorgemerkte Bestätigung des Kapitäns zum Zusammenführen gilt jetzt auch für ${head2}: Ihr Crewmitglied hat erklärt, dass die Reparatur die bestätigte Arbeit unverändert lässt, und der Host hat ihre Abstammung geprüft.`;
       case "es":
@@ -141794,6 +142326,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صارت موافقة التطبيق المحفوظة على الدمج وفق توجيه دائم تشمل ${head2}: أعلن فرد طاقمها أن الإصلاح يُبقي العمل الموافَق عليه كما كان، وتحقق مستضيف المشروع من تسلسل نسخه.`;
+      case "cs":
+        return `Zachované schválení sloučení od aplikace podle trvalé zásady teď pokrývá verzi ${head2}: jeho člen posádky uvedl, že oprava ponechává schválenou práci tak, jak byla, a hostitel ověřil její původ.`;
       case "de":
         return `Die vorgemerkte Bestätigung zum Zusammenführen, die die App gemäß einer dauerhaften Vorgabe erteilt hat, gilt jetzt auch für ${head2}: Ihr Crewmitglied hat erklärt, dass die Reparatur die bestätigte Arbeit unverändert lässt, und der Host hat ihre Abstammung geprüft.`;
       case "es":
@@ -141828,6 +142362,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهت موافقة التطبيق المحفوظة على الدمج: ${why}.`;
+      case "cs":
+        return `Zachované schválení sloučení od aplikace skončilo: ${why}.`;
       case "de":
         return `Die vorgemerkte Bestätigung der App zum Zusammenführen ist beendet: ${why}.`;
       case "es":
@@ -141862,6 +142398,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهت موافقة القبطان المحفوظة على الدمج: ${why}.`;
+      case "cs":
+        return `Zachované schválení sloučení od kapitána skončilo: ${why}.`;
       case "de":
         return `Die vorgemerkte Bestätigung des Kapitäns zum Zusammenführen ist beendet: ${why}.`;
       case "es":
@@ -141896,6 +142434,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهت موافقة التطبيق المحفوظة على الدمج وفق توجيه دائم: ${why}.`;
+      case "cs":
+        return `Zachované schválení sloučení od aplikace podle trvalé zásady skončilo: ${why}.`;
       case "de":
         return `Die vorgemerkte Bestätigung zum Zusammenführen, die die App gemäß einer dauerhaften Vorgabe erteilt hat, ist beendet: ${why}.`;
       case "es":
@@ -141930,6 +142470,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يُنفَّذ قرار الدمج المحفوظ بعد: ${words2}`;
+      case "cs":
+        return `Zachované sloučení zatím neproběhlo: ${words2}`;
       case "de":
         return `Das vorgemerkte Zusammenführen ist noch nicht gelaufen: ${words2}`;
       case "es":
@@ -141965,6 +142507,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمجت «${title}» في ${into}.`;
+      case "cs":
+        return `„${title}“ sloučeno do větve ${into}.`;
       case "de":
         return `„${title}“ in ${into} zusammengeführt.`;
       case "es":
@@ -141999,6 +142543,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تتعذّر قراءة فحوصات الفرع الهدف: ${problem}`;
+      case "cs":
+        return `Kontroly větve, do které míří práce, nelze přečíst: ${problem}`;
       case "de":
         return `Die Überprüfungen des Ziel-Branchs lassen sich nicht lesen: ${problem}`;
       case "es":
@@ -142033,6 +142579,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج ${change} على مستضيف المشروع. تبقى المهمة مفتوحة.`;
+      case "cs":
+        return `Změna ${change} sloučena u hostitele projektu. Úkol zůstává otevřený.`;
       case "de":
         return `${change} beim Host des Projekts zusammengeführt. Die Aufgabe bleibt offen.`;
       case "es":
@@ -142068,6 +142616,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج ${change} على مستضيف المشروع. ${told} تبقى المهمة مفتوحة.`;
+      case "cs":
+        return `Změna ${change} sloučena u hostitele projektu. ${told} Úkol zůstává otevřený.`;
       case "de":
         return `${change} beim Host des Projekts zusammengeführt. ${told} Die Aufgabe bleibt offen.`;
       case "es":
@@ -142103,6 +142653,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج ${change} على ${place}. تبقى المهمة مفتوحة.`;
+      case "cs":
+        return `Změna ${change} sloučena ve službě ${place}. Úkol zůstává otevřený.`;
       case "de":
         return `${change} auf ${place} zusammengeführt. Die Aufgabe bleibt offen.`;
       case "es":
@@ -142139,6 +142691,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دُمج ${change} على ${place}. ${told} تبقى المهمة مفتوحة.`;
+      case "cs":
+        return `Změna ${change} sloučena ve službě ${place}. ${told} Úkol zůstává otevřený.`;
       case "de":
         return `${change} auf ${place} zusammengeführt. ${told} Die Aufgabe bleibt offen.`;
       case "es":
@@ -142175,6 +142729,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ما زال طلب السحب الخاص بها مفتوحًا حيث يُستضاف المشروع: ${problem}. بدأ Infinitary المهمة ${key} «${title}» لإغلاقه.`;
+      case "cs":
+        return `Jeho pull request je tam, kde projekt sídlí, stále otevřený: ${problem}. Infinitary spustilo úkol ${key} „${title}“, aby ho uzavřel.`;
       case "de":
         return `Ihr Pull Request ist dort, wo das Projekt liegt, noch offen: ${problem}. Infinitary hat ${key} „${title}“ gestartet, um ihn zu schließen.`;
       case "es":
@@ -142211,6 +142767,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ما زال طلب السحب الخاص بها مفتوحًا حيث يُستضاف المشروع: ${problem}. تعمل ${key} «${title}» على إغلاقه بالفعل.`;
+      case "cs":
+        return `Jeho pull request je tam, kde projekt sídlí, stále otevřený: ${problem}. Úkol ${key} „${title}“ ho už uzavírá.`;
       case "de":
         return `Ihr Pull Request ist dort, wo das Projekt liegt, noch offen: ${problem}. ${key} „${title}“ schließt ihn bereits.`;
       case "es":
@@ -142245,6 +142803,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `طلب السحب ${label} مغلق حيث يُستضاف المشروع.`;
+      case "cs":
+        return `Pull request ${label} je tam, kde projekt sídlí, uzavřený.`;
       case "de":
         return `Der Pull Request ${label} ist dort, wo das Projekt liegt, geschlossen.`;
       case "es":
@@ -142279,6 +142839,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `طلب السحب ${label} مدموج حيث يُستضاف المشروع.`;
+      case "cs":
+        return `Pull request ${label} je tam, kde projekt sídlí, sloučený.`;
       case "de":
         return `Der Pull Request ${label} ist dort, wo das Projekt liegt, zusammengeführt.`;
       case "es":
@@ -142314,6 +142876,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهت أيضًا موافقات الدمج المحفوظة لـ ${names}: ${why}.`;
+      case "cs":
+        return `Skončila i zachovaná schválení sloučení pro ${names}: ${why}.`;
       case "de":
         return `Die vorgemerkten Bestätigungen zum Zusammenführen von ${names} sind ebenfalls beendet: ${why}.`;
       case "es":
@@ -142349,6 +142913,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تمضي الآن الموافقة المحفوظة على دمج ${change} بعد أن انتهت الموافقة على ${ended}.`;
+      case "cs":
+        return `Zachované schválení sloučení změny ${change} teď pokračuje, protože schválení pro ${ended} skončilo.`;
       case "de":
         return `Die vorgemerkte Bestätigung zum Zusammenführen von ${change} geht jetzt weiter, nachdem die Bestätigung von ${ended} beendet ist.`;
       case "es":
@@ -142383,6 +142949,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّرت إزالة موافقة الدمج المنتظرة: ${error2}`;
+      case "cs":
+        return `Schválení sloučení ve frontě se nepodařilo odebrat: ${error2}`;
       case "de":
         return `Die eingereihte Bestätigung zum Zusammenführen konnte nicht entfernt werden: ${error2}`;
       case "es":
@@ -142417,6 +142985,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `قرار الدمج المحفوظ ينتظر: أُعلن الإصلاح إلى ${head2} بأثر غير معروف، لذا يحسمه تقييم مستقل.`;
+      case "cs":
+        return `Zachované sloučení čeká: oprava na verzi ${head2} byla uvedena s neznámým dopadem, takže o ní rozhodne nezávislé posouzení.`;
       case "de":
         return `Das vorgemerkte Zusammenführen wartet: Die Reparatur bei ${head2} wurde mit unbekannter Auswirkung erklärt, deshalb entscheidet eine unabhängige Bewertung darüber.`;
       case "es":
@@ -142452,6 +143022,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأ التطبيق المراجعة ${key} للنسخة ${at}`;
+      case "cs":
+        return `aplikace spustila posouzení ${key} verze ${at}`;
       case "de":
         return `die App hat Review ${key} von Version ${at} gestartet`;
       case "es":
@@ -142488,6 +143060,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأ التطبيق المراجعة ${key} للنسخة ${at}، وهي أحدث من ${newer} في بطاقة الدمج`;
+      case "cs":
+        return `aplikace spustila posouzení ${key} verze ${at}, novější než ${newer} na kartě sloučení`;
       case "de":
         return `die App hat Review ${key} von Version ${at} gestartet, neuer als ${newer} auf der Karte zum Zusammenführen`;
       case "es":
@@ -142524,6 +143098,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأ التطبيق المراجعة ${key} للنسخة ${at}، وهي أحدث من ${newer} في بطاقة الدمج؛ ولا تتضمن التعديلات غير المودَعة بعد`;
+      case "cs":
+        return `aplikace spustila posouzení ${key} verze ${at}, novější než ${newer} na kartě sloučení; úpravy, které ještě nejsou commitnuté, v něm nejsou`;
       case "de":
         return `die App hat Review ${key} von Version ${at} gestartet, neuer als ${newer} auf der Karte zum Zusammenführen; noch nicht übernommene Änderungen sind nicht enthalten`;
       case "es":
@@ -142559,6 +143135,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأ التطبيق المراجعة ${key} للنسخة ${at}؛ ولا تتضمن التعديلات غير المودَعة بعد`;
+      case "cs":
+        return `aplikace spustila posouzení ${key} verze ${at}; úpravy, které ještě nejsou commitnuté, v něm nejsou`;
       case "de":
         return `die App hat Review ${key} von Version ${at} gestartet; noch nicht übernommene Änderungen sind nicht enthalten`;
       case "es":
@@ -142594,6 +143172,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نجح الدمج الذي أُرسل سابقًا لـ ${change} على ${place}.`;
+      case "cs":
+        return `Dříve odeslané sloučení změny ${change} proběhlo ve službě ${place}.`;
       case "de":
         return `Das zuvor angeforderte Zusammenführen von ${change} ist auf ${place} erfolgt.`;
       case "es":
@@ -142628,6 +143208,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نجح الدمج الذي أُرسل سابقًا لـ ${change} على مستضيف المشروع.`;
+      case "cs":
+        return `Dříve odeslané sloučení změny ${change} proběhlo u hostitele projektu.`;
       case "de":
         return `Das zuvor angeforderte Zusammenführen von ${change} ist beim Host des Projekts erfolgt.`;
       case "es":
@@ -142663,6 +143245,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نجح الدمج الذي أُرسل سابقًا لـ ${change} على مستضيف المشروع. ${told}`;
+      case "cs":
+        return `Dříve odeslané sloučení změny ${change} proběhlo u hostitele projektu. ${told}`;
       case "de":
         return `Das zuvor angeforderte Zusammenführen von ${change} ist beim Host des Projekts erfolgt. ${told}`;
       case "es":
@@ -142699,6 +143283,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نجح الدمج الذي أُرسل سابقًا لـ ${change} على ${place}. ${told}`;
+      case "cs":
+        return `Dříve odeslané sloučení změny ${change} proběhlo ve službě ${place}. ${told}`;
       case "de":
         return `Das zuvor angeforderte Zusammenführen von ${change} ist auf ${place} erfolgt. ${told}`;
       case "es":
@@ -142732,6 +143318,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تغيّرت القصة بعد نقرة الدمج؛ يحمل الدمج أحدث قصة.`;
+      case "cs":
+        return `Příběh se po kliknutí na sloučení změnil; sloučení nese nejnovější příběh.`;
       case "de":
         return `Die Geschichte hat sich nach dem Klick zum Zusammenführen geändert; das Zusammenführen übernimmt die neueste Geschichte.`;
       case "es":
@@ -142767,6 +143355,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دمج مستضيف المشروع النسخة ${newer}، لا النسخة الموافَق عليها ${approved}: وصل دفع بعد الموافقة على الدمج، فدُمج عمله دون موافقة. ويُبلغ سطر الدمج في المهمة القبطان بذلك.`;
+      case "cs":
+        return `Hostitel sloučil verzi ${newer}, ne schválenou verzi ${approved}: po schválení sloučení přišel push a jeho práce je sloučena bez schválení. Řádek sloučení úkolu to kapitánovi oznamuje.`;
       case "de":
         return `Der Host hat Version ${newer} zusammengeführt, nicht die bestätigte Version ${approved}: Nach der Bestätigung des Zusammenführens kam ein Push an, und dessen Arbeit ist ohne Bestätigung zusammengeführt. Die Aufgabe weist den Kapitän in ihrer Zeile zum Zusammenführen darauf hin.`;
       case "es":
@@ -142803,6 +143393,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `دمج ${place} النسخة ${newer}، لا النسخة الموافَق عليها ${approved}: وصل دفع بعد الموافقة على الدمج، فدُمج عمله دون موافقة. ويُبلغ سطر الدمج في المهمة القبطان بذلك.`;
+      case "cs":
+        return `Služba ${place} sloučila verzi ${newer}, ne schválenou verzi ${approved}: po schválení sloučení přišel push a jeho práce je sloučena bez schválení. Řádek sloučení úkolu to kapitánovi oznamuje.`;
       case "de":
         return `${place} hat Version ${newer} zusammengeführt, nicht die bestätigte Version ${approved}: Nach der Bestätigung des Zusammenführens kam ein Push an, und dessen Arbeit ist ohne Bestätigung zusammengeführt. Die Aufgabe weist den Kapitän in ihrer Zeile zum Zusammenführen darauf hin.`;
       case "es":
@@ -142837,6 +143429,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${words2} لم ينجح الدمج الذي أجراه، لذا يعيد قرار الدمج المحفوظ تشغيل كل الفحوصات، ولا يرسله مجددًا إلا حيث تنجح.`;
+      case "cs":
+        return `${words2} Sloučení, které přijal, neproběhlo, takže zachované sloučení znovu spustí všechny kontroly a znovu ho odešle jen tam, kde projdou.`;
       case "de":
         return `${words2} Das vom Host angenommene Zusammenführen ist nicht durchgegangen, deshalb führt das vorgemerkte Zusammenführen alle Überprüfungen erneut aus und sendet es erst erneut, wenn sie erfolgreich sind.`;
       case "es":
@@ -142871,6 +143465,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `${words2}. لم ينجح الدمج الذي أجراه، لذا يعيد قرار الدمج المحفوظ تشغيل كل الفحوصات، ولا يرسله مجددًا إلا حيث تنجح.`;
+      case "cs":
+        return `${words2}. Sloučení, které přijal, neproběhlo, takže zachované sloučení znovu spustí všechny kontroly a znovu ho odešle jen tam, kde projdou.`;
       case "de":
         return `${words2}. Das vom Host angenommene Zusammenführen ist nicht durchgegangen, deshalb führt das vorgemerkte Zusammenführen alle Überprüfungen erneut aus und sendet es erst erneut, wenn sie erfolgreich sind.`;
       case "es":
@@ -142904,6 +143500,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يذكر مستضيف المشروع كيف انتهى الدمج الذي أجراه، لذا يبقى الدمج غير مرسَل حتى يظهر طلب السحب الخاص به مدموجًا أو مغلقًا على المستضيف؛ ولا يُرسل شيء مجددًا.`;
+      case "cs":
+        return `Hostitel neřekl, jak přijaté sloučení skončilo, takže sloučení zůstává neodeslané, dokud jeho pull request u hostitele nebude sloučený nebo uzavřený; nic se znovu neodesílá.`;
       case "de":
         return `Der Host wollte nicht sagen, wie das angenommene Zusammenführen ausgegangen ist, deshalb bleibt das Zusammenführen ungesendet, bis ihr Pull Request beim Host als zusammengeführt oder geschlossen erscheint; nichts wird erneut gesendet.`;
       case "es":
@@ -142937,6 +143535,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعلن فرد طاقمها أن إرشادات القبطان الأحدث تغيّر العمل الموافَق عليه`;
+      case "cs":
+        return `jeho člen posádky uvedl, že novější usměrnění od kapitána mění schválenou práci`;
       case "de":
         return `Ihr Crewmitglied hat erklärt, dass die neueren Hinweise des Kapitäns die bestätigte Arbeit ändern`;
       case "es":
@@ -142972,6 +143572,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سمح القبطان، ردًّا على سؤال مسبق، بـ ${call} على ${place} طوال ما تبقّى من هذه المهمة. لم يُنفَّذ شيء.`;
+      case "cs":
+        return `Kapitán po zbytek tohoto úkolu povolil ${call} ve službě ${place}, na dotaz předem. Nic neproběhlo.`;
       case "de":
         return `Der Kapitän hat ${call} auf ${place} auf eine Vorab-Anfrage hin für den Rest dieser Aufgabe erlaubt. Nichts lief.`;
       case "es":
@@ -143008,6 +143610,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سمح القبطان، ردًّا على سؤال مسبق، بـ ${call} على ${place} طوال ما تبقّى من هذه المهمة، من أجل ${words2}. لم يُنفَّذ شيء.`;
+      case "cs":
+        return `Kapitán po zbytek tohoto úkolu povolil ${call} ve službě ${place}, na dotaz předem, pro ${words2}. Nic neproběhlo.`;
       case "de":
         return `Der Kapitän hat ${call} auf ${place} auf eine Vorab-Anfrage hin für den Rest dieser Aufgabe erlaubt, für ${words2}. Nichts lief.`;
       case "es":
@@ -143044,6 +143648,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سمح القبطان بـ ${action} على ${place} طوال ما تبقّى من هذه المهمة، من أجل ${words2}.`;
+      case "cs":
+        return `Kapitán po zbytek tohoto úkolu povolil ${action} ve službě ${place}, pro ${words2}.`;
       case "de":
         return `Der Kapitän hat ${action} auf ${place} für den Rest dieser Aufgabe erlaubt, für ${words2}.`;
       case "es":
@@ -143080,6 +143686,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُرسل ${call} إلى ${place} مرة واحدة بنقرة من القبطان: فأجاب بـ ${status}.`;
+      case "cs":
+        return `${call} odesláno do služby ${place} jednou, na kliknutí kapitána: odpověď ${status}.`;
       case "de":
         return `${call} auf den Klick des Kapitäns hin einmal an ${place} gesendet: Antwort ${status}.`;
       case "es":
@@ -143115,6 +143723,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نُفّذ ${call} على ${place} مرة واحدة بنقرة من القبطان.`;
+      case "cs":
+        return `${call} proběhlo ve službě ${place} jednou, na kliknutí kapitána.`;
       case "de":
         return `${call} auf den Klick des Kapitäns hin einmal auf ${place} ausgeführt.`;
       case "es":
@@ -143150,6 +143760,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم ترسل نقرة القبطان على ${call} شيئًا: ${why}`;
+      case "cs":
+        return `Kliknutí kapitána na ${call} nic neodeslalo: ${why}`;
       case "de":
         return `Der Klick des Kapitäns auf ${call} hat nichts gesendet: ${why}`;
       case "es":
@@ -143186,6 +143798,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُرسل ${call} إلى ${place} مرة واحدة بنقرة من القبطان؛ ونتيجته غير معروفة (${why}). ولن يُرسل مرة أخرى أبدًا.`;
+      case "cs":
+        return `${call} odesláno do služby ${place} jednou, na kliknutí kapitána; co z toho vzešlo, není známo (${why}). Už se nikdy znovu neodešle.`;
       case "de":
         return `${call} auf den Klick des Kapitäns hin einmal an ${place} gesendet; was daraus wurde, ist unbekannt (${why}). Der Aufruf wird nie erneut gesendet.`;
       case "es":
@@ -143220,6 +143834,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر إغلاق التقييم: ${error2}`;
+      case "cs":
+        return `posouzení se nepodařilo uzavřít: ${error2}`;
       case "de":
         return `konnte die Bewertung nicht schließen: ${error2}`;
       case "es":
@@ -143253,6 +143869,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حاسوب من بنى التغيير`;
+      case "cs":
+        return `počítač autora změny`;
       case "de":
         return `der Computer des Erstellers`;
       case "es":
@@ -143287,6 +143905,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر إغلاق المراجعة: ${error2}`;
+      case "cs":
+        return `posouzení se nepodařilo uzavřít: ${error2}`;
       case "de":
         return `konnte das Review nicht schließen: ${error2}`;
       case "es":
@@ -143320,6 +143940,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `اختيار نموذج القرارات`;
+      case "cs":
+        return `volba modelu pro rozhodování`;
       case "de":
         return `die Wahl des Entscheidungsmodells`;
       case "es":
@@ -143354,6 +143976,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `اختيار نموذج القرارات، أجاب عنه ${source}`;
+      case "cs":
+        return `volba modelu pro rozhodování, zodpovězená zdrojem ${source}`;
       case "de":
         return `die Wahl des Entscheidungsmodells, beantwortet von ${source}`;
       case "es":
@@ -143387,6 +144011,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يستطع تولي المراجعة عند بدئها`;
+      case "cs":
+        return `při spuštění nemohl posouzení převzít`;
       case "de":
         return `es konnte das Review beim Start nicht übernehmen`;
       case "es":
@@ -143424,6 +144050,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يراجع ${model}، النموذج الذي يطلبه توجيه دائم (${by}): ${why}؛ ويراجع ${instead} بدلًا منه`;
+      case "cs":
+        return `${model}, model, který vyžaduje trvalá zásada (${by}), neposuzoval: ${why}; místo něj posuzuje ${instead}`;
       case "de":
         return `${model}, das Modell, das eine dauerhafte Vorgabe verlangt (${by}), hat das Review nicht übernommen: ${why}; stattdessen übernimmt ${instead} das Review`;
       case "es":
@@ -143459,6 +144087,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `يراجع ${model}: يطلبه توجيه دائم (${by})`;
+      case "cs":
+        return `posuzuje ${model}: vyžaduje ho trvalá zásada (${by})`;
       case "de":
         return `${model} übernimmt das Review: eine dauerhafte Vorgabe verlangt es (${by})`;
       case "es":
@@ -143492,6 +144122,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `الاختيار المعتاد`;
+      case "cs":
+        return `obvyklá volba`;
       case "de":
         return `die übliche Wahl`;
       case "es":
@@ -143526,6 +144158,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر إغلاق الانتقاد: ${error2}`;
+      case "cs":
+        return `kritiku se nepodařilo uzavřít: ${error2}`;
       case "de":
         return `konnte die Kritik nicht schließen: ${error2}`;
       case "es":
@@ -143559,6 +144193,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يبدأ الانتقاد`;
+      case "cs":
+        return `kritika se nespustila`;
       case "de":
         return `die Kritik ist nicht gestartet`;
       case "es":
@@ -143594,6 +144230,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهى انتقاد الخطة: جدية ${serious}، تستحق الطرح ${worthRaising}`;
+      case "cs":
+        return `kritika plánu skončila: vážné: ${serious}, stojí za zmínku: ${worthRaising}`;
       case "de":
         return `die Kritik des Plans ist fertig: ${serious} ernst, ${worthRaising} erwähnenswert`;
       case "es":
@@ -143628,6 +144266,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يجرِ انتقاد الخطة: ${why}`;
+      case "cs":
+        return `kritika plánu neproběhla: ${why}`;
       case "de":
         return `die Kritik des Plans lief nicht: ${why}`;
       case "es":
@@ -143662,6 +144302,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأ انتقاد الخطة: ${title}`;
+      case "cs":
+        return `kritika plánu začala: ${title}`;
       case "de":
         return `die Kritik des Plans hat begonnen: ${title}`;
       case "es":
@@ -143697,6 +144339,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأ تقييم مستقل للإصلاح على النسخة ${head2}: ${title}.`;
+      case "cs":
+        return `Začalo nezávislé posouzení opravy na verzi ${head2}: ${title}.`;
       case "de":
         return `Eine unabhängige Bewertung der Reparatur bei ${head2} hat begonnen: ${title}.`;
       case "es":
@@ -143731,6 +144375,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صار ${computer} خارج المتناول أثناء قراءة التصحيح من أجل مراجِعه؛ ويذهب إلى المراجِع حين يعود ${computer}`;
+      case "cs":
+        return `Počítač ${computer} se dostal mimo dosah, zatímco se oprava četla pro posuzovatele; k posuzovateli se dostane, jakmile bude ${computer} zpět`;
       case "de":
         return `Während die Korrektur für den Reviewer gelesen wurde, geriet ${computer} außer Reichweite; sie geht an den Reviewer, sobald ${computer} wieder in Reichweite ist`;
       case "es":
@@ -143766,6 +144412,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `المراجعة عند ${reviewed} تشمل ${head2}: التغيير نفسه`;
+      case "cs":
+        return `posouzení verze ${reviewed} pokrývá verzi ${head2}: stejná změna`;
       case "de":
         return `das Review bei ${reviewed} gilt auch für ${head2}: dieselbe Änderung`;
       case "es":
@@ -143799,6 +144447,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعاد نائب القبطان هذه المهمة التي بدأت إلى المهام المؤجلة. عملها محفوظ، وهي تنتظر كلمتك.`;
+      case "cs":
+        return `Váš první důstojník přesunul tento spuštěný úkol zpět do backlogu. Jeho práce zůstává zachována a úkol čeká na vaše slovo.`;
       case "de":
         return `Dein erster Offizier hat diese gestartete Aufgabe zurück in den Backlog verschoben. Ihre Arbeit bleibt erhalten, und sie wartet auf dein Wort.`;
       case "es":
@@ -143833,6 +144483,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعاد نائب القبطان هذه المهمة التي بدأت إلى المهام المؤجلة. عملها محفوظ، وهي تنتظر كلمتك. ${why}`;
+      case "cs":
+        return `Váš první důstojník přesunul tento spuštěný úkol zpět do backlogu. Jeho práce zůstává zachována a úkol čeká na vaše slovo. ${why}`;
       case "de":
         return `Dein erster Offizier hat diese gestartete Aufgabe zurück in den Backlog verschoben. Ihre Arbeit bleibt erhalten, und sie wartet auf dein Wort. ${why}`;
       case "es":
@@ -143866,6 +144518,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعدتَ هذه المهمة التي بدأت إلى المهام المؤجلة. عملها محفوظ، وهي تنتظر كلمتك.`;
+      case "cs":
+        return `Tento spuštěný úkol byl vámi přesunut zpět do backlogu. Jeho práce zůstává zachována a úkol čeká na vaše slovo.`;
       case "de":
         return `Du hast diese gestartete Aufgabe zurück in den Backlog verschoben. Ihre Arbeit bleibt erhalten, und sie wartet auf dein Wort.`;
       case "es":
@@ -143900,6 +144554,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعدتَ هذه المهمة التي بدأت إلى المهام المؤجلة. عملها محفوظ، وهي تنتظر كلمتك. ${why}`;
+      case "cs":
+        return `Tento spuštěný úkol byl vámi přesunut zpět do backlogu. Jeho práce zůstává zachována a úkol čeká na vaše slovo. ${why}`;
       case "de":
         return `Du hast diese gestartete Aufgabe zurück in den Backlog verschoben. Ihre Arbeit bleibt erhalten, und sie wartet auf dein Wort. ${why}`;
       case "es":
@@ -143933,6 +144589,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سجّل نائب القبطان أنك طلبت أن تنتظر هذه المهمة. تبقى متوقفة حتى تبدأ من جديد.`;
+      case "cs":
+        return `Váš první důstojník zaznamenal vaši žádost, aby tento úkol počkal. Zůstane zastavený, dokud se znovu nespustí.`;
       case "de":
         return `Dein erster Offizier hat festgehalten, dass du darum gebeten hast, diese Aufgabe warten zu lassen. Sie bleibt gestoppt, bis sie wieder startet.`;
       case "es":
@@ -143966,6 +144624,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صحّح القبطان التأكيد السابق. لا يُلغي ذلك العمل الذي استمر بالفعل.`;
+      case "cs":
+        return `Kapitán opravil dřívější potvrzení. Práci, která už pokračovala, to nevrací.`;
       case "de":
         return `Der Kapitän hat die frühere Bestätigung korrigiert. Das macht Arbeit, die schon weitergegangen ist, nicht rückgängig.`;
       case "es":
@@ -143999,6 +144659,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `طُويت محادثتها في ملخص`;
+      case "cs":
+        return `jeho konverzace byla sbalena do shrnutí`;
       case "de":
         return `ihre Unterhaltung wurde zu einer Zusammenfassung verdichtet`;
       case "es":
@@ -144032,6 +144694,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت بعد تقرير من فرد في الطاقم`;
+      case "cs":
+        return `Zařazeno po hlášení člena posádky`;
       case "de":
         return `Nach dem Bericht eines Crewmitglieds abgelegt`;
       case "es":
@@ -144065,6 +144729,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت بعد تقرير من فرد في الطاقم نقل كلماتك`;
+      case "cs":
+        return `Zařazeno po hlášení člena posádky, které předalo vaše slova`;
       case "de":
         return `Nach dem Bericht eines Crewmitglieds abgelegt, der deine Worte weitergegeben hat`;
       case "es":
@@ -144099,6 +144765,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت بعد تقرير ${reporter}`;
+      case "cs":
+        return `Zařazeno po hlášení: ${reporter}`;
       case "de":
         return `Nach dem Bericht von ${reporter} abgelegt`;
       case "es":
@@ -144133,6 +144801,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت بعد تقرير ${reporter}، الذي نقل كلماتك`;
+      case "cs":
+        return `Zařazeno po hlášení, které předalo vaše slova: ${reporter}`;
       case "de":
         return `Nach dem Bericht von ${reporter} abgelegt, der deine Worte weitergegeben hat`;
       case "es":
@@ -144166,6 +144836,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت أثناء الاستجابة لأتمتة`;
+      case "cs":
+        return `Zařazeno při odpovídání automatizaci`;
       case "de":
         return `Beim Beantworten einer Automatisierung abgelegt`;
       case "es":
@@ -144200,6 +144872,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت أثناء الاستجابة للأتمتة «${name}»`;
+      case "cs":
+        return `Zařazeno při odpovídání automatizaci „${name}“`;
       case "de":
         return `Beim Beantworten der Automatisierung „${name}“ abgelegt`;
       case "es":
@@ -144235,6 +144909,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت من اختيارك «${choice}» في «${card}»`;
+      case "cs":
+        return `Zařazeno na základě vaší volby „${choice}“ na kartě „${card}“`;
       case "de":
         return `Aus deiner Wahl „${choice}“ auf „${card}“ abgelegt`;
       case "es":
@@ -144271,6 +144947,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت أثناء العمل على «${title}» (${key}): ${why}`;
+      case "cs":
+        return `zařazeno při práci na úkolu „${title}“ (${key}): ${why}`;
       case "de":
         return `bei der Arbeit an „${title}“ (${key}) abgelegt: ${why}`;
       case "es":
@@ -144304,6 +144982,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `قرأت خبر طيّ محادثتها، مع إعادة قراءة سجلها`;
+      case "cs":
+        return `s novým načtením svého záznamu se dozvěděl, že jeho konverzace byla sbalena`;
       case "de":
         return `sie hat beim erneuten Lesen ihres Protokolls erfahren, dass ihre Unterhaltung zusammengefasst wurde`;
       case "es":
@@ -144337,6 +145017,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُلغي`;
+      case "cs":
+        return `zrušen`;
       case "de":
         return `abgebrochen`;
       case "es":
@@ -144370,6 +145052,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انقضت مهلته`;
+      case "cs":
+        return `propadl`;
       case "de":
         return `verfallen`;
       case "es":
@@ -144403,6 +145087,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `غادر`;
+      case "cs":
+        return `odešel`;
       case "de":
         return `verlassen`;
       case "es":
@@ -144437,6 +145123,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `غادر تشغيل ثقيل طابوره (${how}).`;
+      case "cs":
+        return `Náročný běh opustil svou frontu (${how}).`;
       case "de":
         return `Ein aufwendiger Lauf hat seine Warteschlange verlassen (${how}).`;
       case "es":
@@ -144470,6 +145158,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `رُفض`;
+      case "cs":
+        return `odmítnut`;
       case "de":
         return `abgelehnt`;
       case "es":
@@ -144503,6 +145193,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حُرّر`;
+      case "cs":
+        return `uvolněn`;
       case "de":
         return `freigegeben`;
       case "es":
@@ -144536,6 +145228,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعاد نائب القبطان بدء هذه المهمة من المهام المؤجلة. يواصل فرد طاقمها في المحادثة نفسها.`;
+      case "cs":
+        return `Váš první důstojník znovu spustil tento úkol z backlogu. Jeho člen posádky pokračuje ve stejné konverzaci.`;
       case "de":
         return `Dein erster Offizier hat diese Aufgabe wieder aus dem Backlog gestartet. Ihr Crewmitglied macht in derselben Unterhaltung weiter.`;
       case "es":
@@ -144569,6 +145263,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعدتَ بدء هذه المهمة من المهام المؤجلة. يواصل فرد طاقمها في المحادثة نفسها.`;
+      case "cs":
+        return `Tento úkol byl vámi znovu spuštěn z backlogu. Jeho člen posádky pokračuje ve stejné konverzaci.`;
       case "de":
         return `Du hast diese Aufgabe wieder aus dem Backlog gestartet. Ihr Crewmitglied macht in derselben Unterhaltung weiter.`;
       case "es":
@@ -144602,6 +145298,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر فحص مجلداتها بحثًا عن برامج`;
+      case "cs":
+        return `jeho složky nebylo možné zkontrolovat, zda v nich neběží programy`;
       case "de":
         return `ihre Ordner ließen sich nicht auf Programme prüfen`;
       case "es":
@@ -144636,6 +145334,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تستمر العملية «${label}» في العمل`;
+      case "cs":
+        return `úloha „${label}“ dál běží`;
       case "de":
         return `Job „${label}“ läuft weiter`;
       case "es":
@@ -144670,6 +145370,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّرت إزالة العملية «${label}»`;
+      case "cs":
+        return `úlohu „${label}“ se nepodařilo odebrat`;
       case "de":
         return `Job „${label}“ ließ sich nicht entfernen`;
       case "es":
@@ -144705,6 +145407,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّرت إزالة العملية «${label}» (رمز الخروج ${code})`;
+      case "cs":
+        return `úlohu „${label}“ se nepodařilo odebrat (návratový kód ${code})`;
       case "de":
         return `Job „${label}“ ließ sich nicht entfernen (Exit-Code ${code})`;
       case "es":
@@ -144739,6 +145443,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم تُزَل العملية «${label}» في الوقت المحدد`;
+      case "cs":
+        return `úloha „${label}“ nebyla odebrána včas`;
       case "de":
         return `Job „${label}“ wurde nicht rechtzeitig entfernt`;
       case "es":
@@ -144773,6 +145479,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُزيلت العملية «${label}»`;
+      case "cs":
+        return `úloha „${label}“ byla odebrána`;
       case "de":
         return `Job „${label}“ wurde entfernt`;
       case "es":
@@ -144820,6 +145528,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `انتقلت عملياتها المُبقاة الـ ${count} إلى ${key}`;
           default:
             return `انتقلت عملياتها المُبقاة الـ ${count} إلى ${key}`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `jeho zachovaná úloha přešla na úkol ${key}`;
+          case "few":
+            return `jeho ${count} zachované úlohy přešly na úkol ${key}`;
+          case "many":
+            return `jeho ${count} zachované úlohy přešlo na úkol ${key}`;
+          default:
+            return `jeho ${count} zachovaných úloh přešlo na úkol ${key}`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -144930,6 +145649,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهى ${name} (${pid})`;
+      case "cs":
+        return `${name} (${pid}) skončil`;
       case "de":
         return `${name} (${pid}) hat sich beendet`;
       case "es":
@@ -144965,6 +145686,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `كان ${name} (${pid}) قد انتهى بالفعل`;
+      case "cs":
+        return `${name} (${pid}) už předtím skončil`;
       case "de":
         return `${name} (${pid}) war bereits beendet`;
       case "es":
@@ -145000,6 +145723,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهى ${name} (${pid}) بعد إنهائه قسرًا`;
+      case "cs":
+        return `${name} (${pid}) skončil po vynuceném ukončení`;
       case "de":
         return `${name} (${pid}) wurde zwangsweise beendet`;
       case "es":
@@ -145035,6 +145760,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لا يزال ${name} (${pid}) يعمل`;
+      case "cs":
+        return `${name} (${pid}) stále běží`;
       case "de":
         return `${name} (${pid}) läuft noch`;
       case "es":
@@ -145069,6 +145796,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `فشل أمر الإيقاف «${label}»`;
+      case "cs":
+        return `příkaz k zastavení „${label}“ selhal`;
       case "de":
         return `Stoppbefehl „${label}“ ist fehlgeschlagen`;
       case "es":
@@ -145104,6 +145833,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `فشل أمر الإيقاف «${label}» (رمز الخروج ${code})`;
+      case "cs":
+        return `příkaz k zastavení „${label}“ selhal (návratový kód ${code})`;
       case "de":
         return `Stoppbefehl „${label}“ ist fehlgeschlagen (Exit-Code ${code})`;
       case "es":
@@ -145138,6 +145869,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `نُفّذ أمر الإيقاف «${label}»`;
+      case "cs":
+        return `příkaz k zastavení „${label}“ proběhl`;
       case "de":
         return `Stoppbefehl „${label}“ ist gelaufen`;
       case "es":
@@ -145172,6 +145905,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لم يكتمل أمر الإيقاف «${label}» في الوقت المحدد`;
+      case "cs":
+        return `příkaz k zastavení „${label}“ nedoběhl včas`;
       case "de":
         return `Stoppbefehl „${label}“ wurde nicht rechtzeitig fertig`;
       case "es":
@@ -145219,6 +145954,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `انتقلت أوامر إيقافها الـ ${count} إلى ${key}`;
           default:
             return `انتقلت أوامر إيقافها الـ ${count} إلى ${key}`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `jeho příkaz k zastavení přešel na úkol ${key}`;
+          case "few":
+            return `jeho ${count} příkazy k zastavení přešly na úkol ${key}`;
+          case "many":
+            return `jeho ${count} příkazu k zastavení přešlo na úkol ${key}`;
+          default:
+            return `jeho ${count} příkazů k zastavení přešlo na úkol ${key}`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -145328,6 +146074,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهى برنامج (${pid})`;
+      case "cs":
+        return `program (${pid}) skončil`;
       case "de":
         return `ein Programm (${pid}) hat sich beendet`;
       case "es":
@@ -145362,6 +146110,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `كان برنامج (${pid}) قد انتهى بالفعل`;
+      case "cs":
+        return `program (${pid}) už předtím skončil`;
       case "de":
         return `ein Programm (${pid}) war bereits beendet`;
       case "es":
@@ -145396,6 +146146,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `انتهى برنامج (${pid}) بعد إنهائه قسرًا`;
+      case "cs":
+        return `program (${pid}) skončil po vynuceném ukončení`;
       case "de":
         return `ein Programm (${pid}) wurde zwangsweise beendet`;
       case "es":
@@ -145430,6 +146182,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `لا يزال برنامج (${pid}) يعمل`;
+      case "cs":
+        return `program (${pid}) stále běží`;
       case "de":
         return `ein Programm (${pid}) läuft noch`;
       case "es":
@@ -145464,6 +146218,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `البقايا عند الإغلاق: ${part}.`;
+      case "cs":
+        return `Zbytky při uzavření: ${part}.`;
       case "de":
         return `Überreste beim Schließen: ${part}.`;
       case "es":
@@ -145498,6 +146254,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `عند الإغلاق: ${part}.`;
+      case "cs":
+        return `Při uzavření: ${part}.`;
       case "de":
         return `Beim Schließen: ${part}.`;
       case "es":
@@ -145545,6 +146303,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `أُزيلت الملفات المتبقية: ${count} شيئًا تركه فرد طاقمها، ${size}`;
           default:
             return `أُزيلت الملفات المتبقية: ${count} شيء تركه فرد طاقمها، ${size}`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `zbylé soubory odstraněny: ${count} věc, kterou zanechal jeho člen posádky, ${size}`;
+          case "few":
+            return `zbylé soubory odstraněny: ${count} věci, které zanechal jeho člen posádky, ${size}`;
+          case "many":
+            return `zbylé soubory odstraněny: ${count} věci, které zanechal jeho člen posádky, ${size}`;
+          default:
+            return `zbylé soubory odstraněny: ${count} věcí, které zanechal jeho člen posádky, ${size}`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -145654,6 +146423,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُزيلت الملفات المتبقية: مجلد الأدلة، ${size}`;
+      case "cs":
+        return `zbylé soubory odstraněny: složka s důkazy, ${size}`;
       case "de":
         return `übrig gebliebene Dateien entfernt: der Belegordner, ${size}`;
       case "es":
@@ -145701,6 +146472,17 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
             return `أُزيلت الملفات المتبقية: مجلد الأدلة و${count} شيئًا آخر تركه فرد طاقمها، ${size}`;
           default:
             return `أُزيلت الملفات المتبقية: مجلد الأدلة و${count} شيء آخر تركه فرد طاقمها، ${size}`;
+        }
+      case "cs":
+        switch (pluralCategory(input2.count)) {
+          case "one":
+            return `zbylé soubory odstraněny: složka s důkazy a ${count} další věc, kterou zanechal jeho člen posádky, ${size}`;
+          case "few":
+            return `zbylé soubory odstraněny: složka s důkazy a ${count} další věci, které zanechal jeho člen posádky, ${size}`;
+          case "many":
+            return `zbylé soubory odstraněny: složka s důkazy a ${count} další věci, které zanechal jeho člen posádky, ${size}`;
+          default:
+            return `zbylé soubory odstraněny: složka s důkazy a ${count} dalších věcí, které zanechal jeho člen posádky, ${size}`;
         }
       case "de":
         switch (pluralCategory(input2.count)) {
@@ -145811,6 +146593,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `رُفضت بطاقة الدمج «${title}»: ${why}`;
+      case "cs":
+        return `karta sloučení „${title}“ odmítnuta: ${why}`;
       case "de":
         return `Karte zum Zusammenführen „${title}“ abgelehnt: ${why}`;
       case "es":
@@ -145848,6 +146632,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر الاستمرار في انتظار بقية «${title}» (${key}) في «${carrierTitle}» (${carrierKey})، كما ذكرت بطاقة دمجها: كان الانتظار سيُغلق حلقة`;
+      case "cs":
+        return `nemohl dál čekat na zbytek úkolu „${title}“ (${key}) v úkolu „${carrierTitle}“ (${carrierKey}), jak uváděla jeho karta sloučení: čekání by uzavřelo kruh`;
       case "de":
         return `konnte nicht weiter auf den Rest von „${title}“ (${key}) in „${carrierTitle}“ (${carrierKey}) warten, wie die Karte zum Zusammenführen es vorsah: Das Warten würde einen Kreis schließen`;
       case "es":
@@ -145884,6 +146670,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعذّر انتظار «${title}» (${key}) كما ذكرت بطاقة دمجها: ${error2}`;
+      case "cs":
+        return `nemohl čekat na úkol „${title}“ (${key}), jak uváděla jeho karta sloučení: ${error2}`;
       case "de":
         return `konnte nicht auf „${title}“ (${key}) warten, wie die Karte zum Zusammenführen es vorsah: ${error2}`;
       case "es":
@@ -145920,6 +146708,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُنشئت حين دُمجت «${title}» (${key})، كما ذكرت بطاقة دمجها: ${why}`;
+      case "cs":
+        return `zařazeno po sloučení úkolu „${title}“ (${key}), jak uváděla jeho karta sloučení: ${why}`;
       case "de":
         return `abgelegt, als „${title}“ (${key}) zusammengeführt wurde, wie die Karte zum Zusammenführen es vorsah: ${why}`;
       case "es":
@@ -145955,6 +146745,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ضُبطت لتبدأ تلقائيًا حين دُمجت «${title}» (${key})، كما ذكرت بطاقة دمجها`;
+      case "cs":
+        return `nastaveno, aby se samo spustilo po sloučení úkolu „${title}“ (${key}), jak uváděla jeho karta sloučení`;
       case "de":
         return `so eingestellt, dass sie von selbst startet, als „${title}“ (${key}) zusammengeführt wurde, wie die Karte zum Zusammenführen es vorsah`;
       case "es":
@@ -145991,6 +146783,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ضُبطت لتبدأ تلقائيًا حين دُمجت «${title}» (${key})، كما ذكرت بطاقة دمجها: ${why}`;
+      case "cs":
+        return `nastaveno, aby se samo spustilo po sloučení úkolu „${title}“ (${key}), jak uváděla jeho karta sloučení: ${why}`;
       case "de":
         return `so eingestellt, dass sie von selbst startet, als „${title}“ (${key}) zusammengeführt wurde, wie die Karte zum Zusammenführen es vorsah: ${why}`;
       case "es":
@@ -146024,6 +146818,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ثبّت نائب القبطان هذه المهمة في أعلى المهام.`;
+      case "cs":
+        return `Váš první důstojník připnul tento úkol nahoru v Úkolech.`;
       case "de":
         return `Dein erster Offizier hat diese Aufgabe oben in Aufgaben angeheftet.`;
       case "es":
@@ -146057,6 +146853,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `قمتَ بتثبيت هذه المهمة في أعلى المهام.`;
+      case "cs":
+        return `Tento úkol byl vámi připnut nahoru v Úkolech.`;
       case "de":
         return `Du hast diese Aufgabe oben in Aufgaben angeheftet.`;
       case "es":
@@ -146091,6 +146889,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `اختار التلقائي ${computer}: اختاره نموذج القرارات بعد قراءة توجيهاتك الدائمة.`;
+      case "cs":
+        return `Režim „Automaticky“ vybral počítač ${computer}: zvolil ho model pro rozhodování podle vašich trvalých zásad.`;
       case "de":
         return `Automatisch hat ${computer} gewählt: Das Entscheidungsmodell hat ihn ausgewählt, nachdem es deine dauerhaften Vorgaben gelesen hat.`;
       case "es":
@@ -146126,6 +146926,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `اختار التلقائي ${computer}: اختاره نموذج القرارات بعد قراءة توجيهاتك الدائمة (أجاب عنه ${source}).`;
+      case "cs":
+        return `Režim „Automaticky“ vybral počítač ${computer}: zvolil ho model pro rozhodování podle vašich trvalých zásad (odpověděl zdroj ${source}).`;
       case "de":
         return `Automatisch hat ${computer} gewählt: Das Entscheidungsmodell hat ihn ausgewählt, nachdem es deine dauerhaften Vorgaben gelesen hat (beantwortet von ${source}).`;
       case "es":
@@ -146160,6 +146962,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `اختار التلقائي ${computer}: يستطيع تشغيل هذا المشروع وكان لديه متسع للبدء.`;
+      case "cs":
+        return `Režim „Automaticky“ vybral počítač ${computer}: může spouštět tento projekt a měl volnou kapacitu ke spuštění.`;
       case "de":
         return `Automatisch hat ${computer} gewählt: Er kann dieses Projekt ausführen und hatte Platz zum Starten.`;
       case "es":
@@ -146195,6 +146999,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `اختار التلقائي ${computer}: يستطيع تشغيل هذا المشروع وكان لديه متسع للبدء. أبقى ذلك المهمة بجانب أساسها، ${key}، دون تغيير تفضيل النموذج.`;
+      case "cs":
+        return `Režim „Automaticky“ vybral počítač ${computer}: může spouštět tento projekt a měl volnou kapacitu ke spuštění. Úkol tak zůstal vedle svého základu, úkolu ${key}, beze změny preferovaného modelu.`;
       case "de":
         return `Automatisch hat ${computer} gewählt: Er kann dieses Projekt ausführen und hatte Platz zum Starten. So blieb die Aufgabe bei ihrer Grundlage ${key}, ohne dass sich die Modellvorliebe geändert hat.`;
       case "es":
@@ -146228,6 +147034,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `وضعتَ هذه المهمة في قائمة الانتظار. تبدأ من تلقاء نفسها عندما لا يعيقها شيء.`;
+      case "cs":
+        return `Tento úkol byl vámi zařazen do fronty. Spustí se sám, jakmile ho nic nezadržuje.`;
       case "de":
         return `Du hast diese Aufgabe eingereiht. Sie startet von selbst, sobald nichts sie zurückhält.`;
       case "es":
@@ -146262,6 +147070,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حُفظ التقرير كما قُدّم، ويُحتسب عند انتهاء الدور: ${summary}`;
+      case "cs":
+        return `hlášení uloženo tak, jak bylo podáno, započítá se po skončení kola: ${summary}`;
       case "de":
         return `Bericht beim Erstellen gespeichert, zählt, wenn der Durchgang endet: ${summary}`;
       case "es":
@@ -146298,6 +147108,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `صحّح ${who} حقول الإجراء المطلوب (${fields}): ${reason}`;
+      case "cs":
+        return `${who} opravil u požadovaného kroku pole ${fields}: ${reason}`;
       case "de":
         return `${who} hat ${fields} des erforderlichen Schritts korrigiert: ${reason}`;
       case "es":
@@ -146333,6 +147145,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `إجراء مطلوب من ${key}: ${title}`;
+      case "cs":
+        return `Požadovaný krok z úkolu ${key}: ${title}`;
       case "de":
         return `Erforderlicher Schritt aus ${key}: ${title}`;
       case "es":
@@ -146366,6 +147180,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `مُرّرت نتيجتها.`;
+      case "cs":
+        return `Jeho výsledek byl předán dál.`;
       case "de":
         return `Ihr Ergebnis wurde weitergegeben.`;
       case "es":
@@ -146400,6 +147216,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعمل على: ${computer}، الصف الوحيد الذي يحتفظ به حاسوبها الآن`;
+      case "cs":
+        return `Běží na: ${computer}, jediný řádek, který jeho počítač teď uchovává`;
       case "de":
         return `Läuft auf: ${computer}, jetzt der einzige Eintrag ihres Computers`;
       case "es":
@@ -146433,6 +147251,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تعمل على: أُزيل الحاسوب الذي حددته، لذا تعمل حيث تقول مهمتها الأم أو مشروعها`;
+      case "cs":
+        return `Běží na: počítač, který uváděl, byl odebrán, takže běží tam, kde určí jeho nadřazený úkol nebo projekt`;
       case "de":
         return `Läuft auf: Der genannte Computer wurde entfernt, deshalb läuft sie dort, wo ihre übergeordnete Aufgabe oder ihr Projekt es vorgibt`;
       case "es":
@@ -146467,6 +147287,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأت من جديد باسم ${key}.`;
+      case "cs":
+        return `Znovu spuštěn jako ${key}.`;
       case "de":
         return `Als ${key} erneut gestartet.`;
       case "es":
@@ -146500,6 +147322,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `بدأت من ردّك تحت بطاقة.`;
+      case "cs":
+        return `Spuštěn na základě vaší odpovědi pod kartou.`;
       case "de":
         return `Aus deiner Antwort unter einer Karte gestartet.`;
       case "es":
@@ -146534,6 +147358,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `احتُفظ بالملفات المؤقتة: ${reason}`;
+      case "cs":
+        return `dočasné soubory zachovány: ${reason}`;
       case "de":
         return `temporäre Dateien behalten: ${reason}`;
       case "es":
@@ -146568,6 +147394,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُزيلت الملفات المؤقتة، ${size}`;
+      case "cs":
+        return `dočasné soubory odstraněny, ${size}`;
       case "de":
         return `temporäre Dateien entfernt, ${size}`;
       case "es":
@@ -146601,6 +147429,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ألغى نائب القبطان تثبيت هذه المهمة في أعلى المهام.`;
+      case "cs":
+        return `Váš první důstojník odepnul tento úkol z horní části Úkolů.`;
       case "de":
         return `Dein erster Offizier hat das Anheften dieser Aufgabe oben in Aufgaben aufgehoben.`;
       case "es":
@@ -146634,6 +147464,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `ألغيتَ تثبيت هذه المهمة في أعلى المهام.`;
+      case "cs":
+        return `Tento úkol byl vámi odepnut z horní části Úkolů.`;
       case "de":
         return `Du hast das Anheften dieser Aufgabe oben in Aufgaben aufgehoben.`;
       case "es":
@@ -146667,6 +147499,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أعدتَ هذه المهمة إلى المهام المؤجلة. تنتظر كلمتك.`;
+      case "cs":
+        return `Tento úkol byl vámi přesunut zpět do backlogu. Čeká na vaše slovo.`;
       case "de":
         return `Du hast diese Aufgabe zurück in den Backlog verschoben. Sie wartet auf dein Wort.`;
       case "es":
@@ -146701,6 +147535,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حُدّثت: ${changes}`;
+      case "cs":
+        return `aktualizováno: ${changes}`;
       case "de":
         return `aktualisiert: ${changes}`;
       case "es":
@@ -146735,6 +147571,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `التحقق المباشر: ${kind}`;
+      case "cs":
+        return `Ověření naživo: ${kind}`;
       case "de":
         return `Live-Prüfung: ${kind}`;
       case "es":
@@ -146768,6 +147606,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أجاب القبطان عن طلب تحقق مباشر`;
+      case "cs":
+        return `Kapitán odpověděl na žádost o ověření naživo`;
       case "de":
         return `Der Kapitän hat eine Anfrage zur Live-Prüfung beantwortet`;
       case "es":
@@ -146803,6 +147643,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `التحقق المباشر: ${kind} · ${consent}`;
+      case "cs":
+        return `Ověření naživo: ${kind} · ${consent}`;
       case "de":
         return `Live-Prüfung: ${kind} · ${consent}`;
       case "es":
@@ -146836,6 +147678,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `قرار`;
+      case "cs":
+        return `rozhodnutí`;
       case "de":
         return `Entscheidung`;
       case "es":
@@ -146869,6 +147713,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `حالة الأثر`;
+      case "cs":
+        return `stav efektu`;
       case "de":
         return `Wirkungsstatus`;
       case "es":
@@ -146902,6 +147748,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `خطة`;
+      case "cs":
+        return `plán`;
       case "de":
         return `Plan`;
       case "es":
@@ -146935,6 +147783,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `طلب`;
+      case "cs":
+        return `žádost`;
       case "de":
         return `Anfrage`;
       case "es":
@@ -146968,6 +147818,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `مراجعة`;
+      case "cs":
+        return `posouzení`;
       case "de":
         return `Review`;
       case "es":
@@ -147001,6 +147853,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تشغيل`;
+      case "cs":
+        return `běh`;
       case "de":
         return `Lauf`;
       case "es":
@@ -147034,6 +147888,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `أُزيلت نسخة العمل`;
+      case "cs":
+        return `pracovní kopie odstraněna`;
       case "de":
         return `Arbeitskopie entfernt`;
       case "es":
@@ -147069,6 +147925,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `منحتَ موافقتك: «${words2}». وهي تشمل: «${covers}»`;
+      case "cs":
+        return `Váš souhlas: „${words2}“. Pokrývá: „${covers}“`;
       case "de":
         return `Du hast zugestimmt: „${words2}“. Das gilt für: „${covers}“`;
       case "es":
@@ -147103,6 +147961,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `سحبتَ موافقتك: «${words2}»`;
+      case "cs":
+        return `Váš souhlas byl vzat zpět: „${words2}“`;
       case "de":
         return `Du hast deine Zustimmung zurückgenommen: „${words2}“`;
       case "es":
