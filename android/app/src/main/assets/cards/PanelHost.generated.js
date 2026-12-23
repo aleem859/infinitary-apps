@@ -258000,6 +258000,8 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
     switch (currentLanguage()) {
       case "ar":
         return `تجاهل`;
+      case "cs":
+        return `Skrýt`;
       case "de":
         return `Ausblenden`;
       case "es":
